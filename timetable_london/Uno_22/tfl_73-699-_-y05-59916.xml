@@ -1,0 +1,2329 @@
+<?xml version="1.0" encoding="Windows-1252"?>
+<TransXChange CreationDateTime="2020-01-01T00:00:00" ModificationDateTime="2025-11-24T16:14:28" Modification="revise" FileName="tfl_73-699-_-y05-59916.xml" RevisionNumber="2" SchemaVersion="2.4" xml:lang="en" xsi:schemaLocation="http://www.transxchange.org.uk/ http://www.transxchange.org.uk/schema/2.4/TransXChange_general.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.transxchange.org.uk/">
+	<ServicedOrganisations>
+		<ServicedOrganisation>
+			<OrganisationCode>SOId_XX-school</OrganisationCode>
+			<Name>School vacation in free public holidays regulation</Name>
+			<WorkingDays>
+				<DateRange>
+					<StartDate>2025-12-08</StartDate>
+					<EndDate>2025-12-21</EndDate>
+				</DateRange>
+				<DateRange>
+					<StartDate>2026-01-03</StartDate>
+					<EndDate>2026-02-15</EndDate>
+				</DateRange>
+				<DateRange>
+					<StartDate>2026-02-21</StartDate>
+					<EndDate>2026-03-29</EndDate>
+				</DateRange>
+				<DateRange>
+					<StartDate>2026-04-11</StartDate>
+					<EndDate>2026-05-24</EndDate>
+				</DateRange>
+				<DateRange>
+					<StartDate>2026-05-30</StartDate>
+					<EndDate>2026-07-20</EndDate>
+				</DateRange>
+				<DateRange>
+					<StartDate>2026-09-03</StartDate>
+					<EndDate>2026-10-25</EndDate>
+				</DateRange>
+				<DateRange>
+					<StartDate>2026-10-31</StartDate>
+					<EndDate>2026-12-20</EndDate>
+				</DateRange>
+			</WorkingDays>
+		</ServicedOrganisation>
+	</ServicedOrganisations>
+	<StopPoints>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490000053A</StopPointRef>
+			<CommonName>Cockfosters Station</CommonName>
+			<Indicator>Stop A</Indicator>
+			<LocalityName>Cockfosters</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490000053B</StopPointRef>
+			<CommonName>Cockfosters Station</CommonName>
+			<Indicator>Stop B</Indicator>
+			<LocalityName>Cockfosters</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490000210B</StopPointRef>
+			<CommonName>Southgate</CommonName>
+			<Indicator>Stop B</Indicator>
+			<LocalityName>Southgate (London)</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490000210G</StopPointRef>
+			<CommonName>Southgate</CommonName>
+			<Indicator>Stop G</Indicator>
+			<LocalityName>Southgate (London)</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490003702E</StopPointRef>
+			<CommonName>Bazile Road</CommonName>
+			<Indicator>-&gt;E</Indicator>
+			<LocalityName>Grange Park (London)</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490003702W</StopPointRef>
+			<CommonName>Bazile Road</CommonName>
+			<Indicator>-&gt;W</Indicator>
+			<LocalityName>Grange Park (London)</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490003814B</StopPointRef>
+			<CommonName>Beech Hill</CommonName>
+			<Indicator>Stop B</Indicator>
+			<LocalityName>Hadley Wood</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490003814C</StopPointRef>
+			<CommonName>Beech Hill</CommonName>
+			<Indicator>Stop C</Indicator>
+			<LocalityName>Hadley Wood</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490004243S</StopPointRef>
+			<CommonName>Bramley Road (N14)</CommonName>
+			<Indicator>Stop J</Indicator>
+			<LocalityName>Oakwood (London)</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490004243N</StopPointRef>
+			<CommonName>Bramley Road (N14)</CommonName>
+			<Indicator>Stop K</Indicator>
+			<LocalityName>Oakwood (London)</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490004869S</StopPointRef>
+			<CommonName>Green Road</CommonName>
+			<Indicator>Stop P</Indicator>
+			<LocalityName>Oakwood (London)</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490004869N</StopPointRef>
+			<CommonName>Green Road</CommonName>
+			<Indicator>Stop U</Indicator>
+			<LocalityName>Oakwood (London)</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490005040S</StopPointRef>
+			<CommonName>Avenue Road (N14)</CommonName>
+			<Indicator>Stop R</Indicator>
+			<LocalityName>Southgate (London)</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490005040N</StopPointRef>
+			<CommonName>Avenue Road (N14)</CommonName>
+			<Indicator>Stop S</Indicator>
+			<LocalityName>Southgate (London)</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490005042S</StopPointRef>
+			<CommonName>Chaseville Park Road</CommonName>
+			<Indicator>-&gt;S</Indicator>
+			<LocalityName>Grange Park (London)</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490005265E</StopPointRef>
+			<CommonName>Church Hill</CommonName>
+			<Indicator>E-bound</Indicator>
+			<LocalityName>Winchmore Hill/Lond.</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490005265W</StopPointRef>
+			<CommonName>Church Hill</CommonName>
+			<Indicator>W-bound</Indicator>
+			<LocalityName>Winchmore Hill/Lond.</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490005572N</StopPointRef>
+			<CommonName>Coombehurst Close</CommonName>
+			<Indicator>-&gt;N</Indicator>
+			<LocalityName>Hadley Wood</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490005572S</StopPointRef>
+			<CommonName>Coombehurst Close</CommonName>
+			<Indicator>-&gt;S</Indicator>
+			<LocalityName>Hadley Wood</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>210021085060</StopPointRef>
+			<CommonName>Dame Alice Owen's School</CommonName>
+			<LocalityName>Potters Bar</LocalityName>
+			<LocalityQualifier>Hertfordshire</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490006672N</StopPointRef>
+			<CommonName>Eversley Mount</CommonName>
+			<Indicator>-&gt;N</Indicator>
+			<LocalityName>Winchmore Hill/Lond.</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490006672S</StopPointRef>
+			<CommonName>Eversley Mount</CommonName>
+			<Indicator>-&gt;S</Indicator>
+			<LocalityName>Winchmore Hill/Lond.</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490006868N</StopPointRef>
+			<CommonName>Greenoak Place</CommonName>
+			<Indicator>-&gt;N</Indicator>
+			<LocalityName>Hadley Wood</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490006868S</StopPointRef>
+			<CommonName>Greenoak Place</CommonName>
+			<Indicator>-&gt;S</Indicator>
+			<LocalityName>Hadley Wood</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490007438S1</StopPointRef>
+			<CommonName>Green Dragon Lane</CommonName>
+			<Indicator>Stop F</Indicator>
+			<LocalityName>Winchmore Hill/Lond.</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490007438S2</StopPointRef>
+			<CommonName>Green Dragon Lane</CommonName>
+			<Indicator>Stop T</Indicator>
+			<LocalityName>Winchmore Hill/Lond.</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490007635E</StopPointRef>
+			<CommonName>Hadley Way</CommonName>
+			<Indicator>-&gt;E</Indicator>
+			<LocalityName>Grange Park (London)</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490007635C</StopPointRef>
+			<CommonName>Hadley Way</CommonName>
+			<Indicator>Stop C</Indicator>
+			<LocalityName>Grange Park (London)</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490008170E</StopPointRef>
+			<CommonName>Eversley Park Road</CommonName>
+			<Indicator>-&gt;E</Indicator>
+			<LocalityName>Grange Park (London)</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490008170W</StopPointRef>
+			<CommonName>Eversley Park Road</CommonName>
+			<Indicator>-&gt;W</Indicator>
+			<LocalityName>Grange Park (London)</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>210021000580</StopPointRef>
+			<CommonName>Laurel Avenue</CommonName>
+			<LocalityName>Potters Bar</LocalityName>
+			<LocalityQualifier>Hertfordshire</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490009972S</StopPointRef>
+			<CommonName>Monkfrith Way</CommonName>
+			<Indicator>Stop Q</Indicator>
+			<LocalityName>Oakwood (London)</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490009972N</StopPointRef>
+			<CommonName>Monkfrith Way</CommonName>
+			<Indicator>Stop T</Indicator>
+			<LocalityName>Oakwood (London)</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>210021000560</StopPointRef>
+			<CommonName>Darkes Lane</CommonName>
+			<LocalityName>Potters Bar</LocalityName>
+			<LocalityQualifier>Hertfordshire</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490010575S</StopPointRef>
+			<CommonName>Old Park Ridings</CommonName>
+			<Indicator>Stop X</Indicator>
+			<LocalityName>Grange Park (London)</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490010575E</StopPointRef>
+			<CommonName>Old Park Ridings</CommonName>
+			<Indicator>Stop Z</Indicator>
+			<LocalityName>Grange Park (London)</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490010769E</StopPointRef>
+			<CommonName>Park Gate</CommonName>
+			<Indicator>-&gt;E</Indicator>
+			<LocalityName>Southgate (London)</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490010769W</StopPointRef>
+			<CommonName>Park Gate</CommonName>
+			<Indicator>-&gt;W</Indicator>
+			<LocalityName>Southgate (London)</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>210021001500</StopPointRef>
+			<CommonName>Potters Bar Tesco Store</CommonName>
+			<LocalityName>Potters Bar</LocalityName>
+			<LocalityQualifier>Hertfordshire</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>210021000540</StopPointRef>
+			<CommonName>Potters Bar Tesco Store</CommonName>
+			<LocalityName>Potters Bar</LocalityName>
+			<LocalityQualifier>Hertfordshire</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>210021000520</StopPointRef>
+			<CommonName>Highview Gardens / Potters Bar</CommonName>
+			<LocalityName>Potters Bar</LocalityName>
+			<LocalityQualifier>Hertfordshire</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>210021001520</StopPointRef>
+			<CommonName>Highview Gardens / Potters Bar</CommonName>
+			<LocalityName>Potters Bar</LocalityName>
+			<LocalityQualifier>Hertfordshire</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490011310E</StopPointRef>
+			<CommonName>Queen Elizabeths Drive</CommonName>
+			<Indicator>-&gt;E</Indicator>
+			<LocalityName>Southgate (London)</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490011310W</StopPointRef>
+			<CommonName>Queen Elizabeths Drive</CommonName>
+			<Indicator>Stop P</Indicator>
+			<LocalityName>Southgate (London)</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490012200N</StopPointRef>
+			<CommonName>Slopers Pond Farm</CommonName>
+			<Indicator>-&gt;N</Indicator>
+			<LocalityName>Hadley Wood</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490012200S</StopPointRef>
+			<CommonName>Slopers Pond Farm</CommonName>
+			<Indicator>-&gt;S</Indicator>
+			<LocalityName>Hadley Wood</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490012298S</StopPointRef>
+			<CommonName>Southgate Asda</CommonName>
+			<Indicator>Stop K</Indicator>
+			<LocalityName>Southgate (London)</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490012298N</StopPointRef>
+			<CommonName>Southgate Asda</CommonName>
+			<Indicator>Stop N</Indicator>
+			<LocalityName>Southgate (London)</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490012300L</StopPointRef>
+			<CommonName>Chase Side / Southgate High Street</CommonName>
+			<Indicator>Stop L</Indicator>
+			<LocalityName>Southgate (London)</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490012300M</StopPointRef>
+			<CommonName>Chase Side / Southgate High Street</CommonName>
+			<Indicator>Stop M</Indicator>
+			<LocalityName>Southgate (London)</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>210021000500</StopPointRef>
+			<CommonName>Park Avenue (EN6)</CommonName>
+			<LocalityName>Potters Bar</LocalityName>
+			<LocalityQualifier>Hertfordshire</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>210021001540</StopPointRef>
+			<CommonName>Park Avenue (EN6)</CommonName>
+			<LocalityName>Potters Bar</LocalityName>
+			<LocalityQualifier>Hertfordshire</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>210021000480</StopPointRef>
+			<CommonName>Stagg Hill</CommonName>
+			<LocalityName>Potters Bar</LocalityName>
+			<LocalityQualifier>Hertfordshire</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>210021001560</StopPointRef>
+			<CommonName>Stagg Hill</CommonName>
+			<LocalityName>Potters Bar</LocalityName>
+			<LocalityQualifier>Hertfordshire</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490012955E</StopPointRef>
+			<CommonName>St Thomas Road</CommonName>
+			<Indicator>Stop J</Indicator>
+			<LocalityName>Southgate (London)</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490012955W</StopPointRef>
+			<CommonName>St Thomas Road</CommonName>
+			<Indicator>Stop R</Indicator>
+			<LocalityName>Southgate (London)</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490013787N</StopPointRef>
+			<CommonName>Trent Country Park</CommonName>
+			<Indicator>-&gt;N</Indicator>
+			<LocalityName>Hadley Wood</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490013787S</StopPointRef>
+			<CommonName>Trent Country Park</CommonName>
+			<Indicator>-&gt;S</Indicator>
+			<LocalityName>Hadley Wood</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490013790N</StopPointRef>
+			<CommonName>Freston Gardens</CommonName>
+			<Indicator>Stop C</Indicator>
+			<LocalityName>Oakwood (London)</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490013790D</StopPointRef>
+			<CommonName>Freston Gardens</CommonName>
+			<Indicator>Stop D</Indicator>
+			<LocalityName>Oakwood (London)</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490014115N</StopPointRef>
+			<CommonName>Waggon Road</CommonName>
+			<Indicator>-&gt;N</Indicator>
+			<LocalityName>Hadley Wood</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+		<AnnotatedStopPointRef>
+			<StopPointRef>490014115S</StopPointRef>
+			<CommonName>Waggon Road</CommonName>
+			<Indicator>-&gt;S</Indicator>
+			<LocalityName>Hadley Wood</LocalityName>
+			<LocalityQualifier>Greater London</LocalityQualifier>
+		</AnnotatedStopPointRef>
+	</StopPoints>
+	<RouteSections>
+		<RouteSection id="RS_73-699-_-y05-59916-I-1">
+			<RouteLink id="RL_73-699-_-y05-59916-I-1-1">
+				<From>
+					<StopPointRef>210021085060</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>210021001520</StopPointRef>
+				</To>
+				<Distance>3165</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-I-1-3">
+				<From>
+					<StopPointRef>210021001520</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490000053B</StopPointRef>
+				</To>
+				<Distance>4983</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-I-1-12">
+				<From>
+					<StopPointRef>490000053B</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490000210B</StopPointRef>
+				</To>
+				<Distance>2822</Distance>
+			</RouteLink>
+		</RouteSection>
+		<RouteSection id="RS_73-699-_-y05-59916-I-2">
+			<RouteLink id="RL_73-699-_-y05-59916-I-2-1">
+				<From>
+					<StopPointRef>210021085060</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>210021001500</StopPointRef>
+				</To>
+				<Distance>2804</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-I-2-2">
+				<From>
+					<StopPointRef>210021001500</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>210021001520</StopPointRef>
+				</To>
+				<Distance>327</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-I-2-3">
+				<From>
+					<StopPointRef>210021001520</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>210021001540</StopPointRef>
+				</To>
+				<Distance>544</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-I-2-4">
+				<From>
+					<StopPointRef>210021001540</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>210021001560</StopPointRef>
+				</To>
+				<Distance>535</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-I-2-5">
+				<From>
+					<StopPointRef>210021001560</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490012200S</StopPointRef>
+				</To>
+				<Distance>1129</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-I-2-6">
+				<From>
+					<StopPointRef>490012200S</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490014115S</StopPointRef>
+				</To>
+				<Distance>499</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-I-2-7">
+				<From>
+					<StopPointRef>490014115S</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490003814B</StopPointRef>
+				</To>
+				<Distance>383</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-I-2-8">
+				<From>
+					<StopPointRef>490003814B</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490006868S</StopPointRef>
+				</To>
+				<Distance>737</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-I-2-9">
+				<From>
+					<StopPointRef>490006868S</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490005572S</StopPointRef>
+				</To>
+				<Distance>307</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-I-2-10">
+				<From>
+					<StopPointRef>490005572S</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490013787S</StopPointRef>
+				</To>
+				<Distance>516</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-I-2-11">
+				<From>
+					<StopPointRef>490013787S</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490000053B</StopPointRef>
+				</To>
+				<Distance>367</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-I-2-12">
+				<From>
+					<StopPointRef>490000053B</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490013790D</StopPointRef>
+				</To>
+				<Distance>507</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-I-2-13">
+				<From>
+					<StopPointRef>490013790D</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490004243S</StopPointRef>
+				</To>
+				<Distance>348</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-I-2-14">
+				<From>
+					<StopPointRef>490004243S</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490004869S</StopPointRef>
+				</To>
+				<Distance>454</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-I-2-15">
+				<From>
+					<StopPointRef>490004869S</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490009972S</StopPointRef>
+				</To>
+				<Distance>226</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-I-2-16">
+				<From>
+					<StopPointRef>490009972S</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490005040S</StopPointRef>
+				</To>
+				<Distance>426</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-I-2-17">
+				<From>
+					<StopPointRef>490005040S</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490012298S</StopPointRef>
+				</To>
+				<Distance>228</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-I-2-18">
+				<From>
+					<StopPointRef>490012298S</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490012300L</StopPointRef>
+				</To>
+				<Distance>361</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-I-2-19">
+				<From>
+					<StopPointRef>490012300L</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490000210B</StopPointRef>
+				</To>
+				<Distance>256</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-I-2-20">
+				<From>
+					<StopPointRef>490000210B</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490012955E</StopPointRef>
+				</To>
+				<Distance>522</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-I-2-21">
+				<From>
+					<StopPointRef>490012955E</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490011310E</StopPointRef>
+				</To>
+				<Distance>264</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-I-2-22">
+				<From>
+					<StopPointRef>490011310E</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490010769E</StopPointRef>
+				</To>
+				<Distance>273</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-I-2-23">
+				<From>
+					<StopPointRef>490010769E</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490005265E</StopPointRef>
+				</To>
+				<Distance>346</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-I-2-24">
+				<From>
+					<StopPointRef>490005265E</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490006672N</StopPointRef>
+				</To>
+				<Distance>455</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-I-2-25">
+				<From>
+					<StopPointRef>490006672N</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490008170E</StopPointRef>
+				</To>
+				<Distance>351</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-I-2-26">
+				<From>
+					<StopPointRef>490008170E</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490003702E</StopPointRef>
+				</To>
+				<Distance>485</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-I-2-27">
+				<From>
+					<StopPointRef>490003702E</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490007635E</StopPointRef>
+				</To>
+				<Distance>159</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-I-2-28">
+				<From>
+					<StopPointRef>490007635E</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490010575E</StopPointRef>
+				</To>
+				<Distance>315</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-I-2-29">
+				<From>
+					<StopPointRef>490010575E</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490007438S1</StopPointRef>
+				</To>
+				<Distance>691</Distance>
+			</RouteLink>
+		</RouteSection>
+		<RouteSection id="RS_73-699-_-y05-59916-O-3">
+			<RouteLink id="RL_73-699-_-y05-59916-O-3-12">
+				<From>
+					<StopPointRef>490000210G</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490000053A</StopPointRef>
+				</To>
+				<Distance>2799</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-O-3-20">
+				<From>
+					<StopPointRef>490000053A</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>210021000520</StopPointRef>
+				</To>
+				<Distance>4888</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-O-3-29">
+				<From>
+					<StopPointRef>210021000520</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>210021085060</StopPointRef>
+				</To>
+				<Distance>2871</Distance>
+			</RouteLink>
+		</RouteSection>
+		<RouteSection id="RS_73-699-_-y05-59916-O-4">
+			<RouteLink id="RL_73-699-_-y05-59916-O-4-1">
+				<From>
+					<StopPointRef>490007438S2</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490010575S</StopPointRef>
+				</To>
+				<Distance>437</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-O-4-2">
+				<From>
+					<StopPointRef>490010575S</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490007635C</StopPointRef>
+				</To>
+				<Distance>389</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-O-4-3">
+				<From>
+					<StopPointRef>490007635C</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490003702W</StopPointRef>
+				</To>
+				<Distance>317</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-O-4-4">
+				<From>
+					<StopPointRef>490003702W</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490008170W</StopPointRef>
+				</To>
+				<Distance>358</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-O-4-5">
+				<From>
+					<StopPointRef>490008170W</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490005042S</StopPointRef>
+				</To>
+				<Distance>272</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-O-4-6">
+				<From>
+					<StopPointRef>490005042S</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490006672S</StopPointRef>
+				</To>
+				<Distance>251</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-O-4-7">
+				<From>
+					<StopPointRef>490006672S</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490005265W</StopPointRef>
+				</To>
+				<Distance>390</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-O-4-8">
+				<From>
+					<StopPointRef>490005265W</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490010769W</StopPointRef>
+				</To>
+				<Distance>332</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-O-4-9">
+				<From>
+					<StopPointRef>490010769W</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490011310W</StopPointRef>
+				</To>
+				<Distance>218</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-O-4-10">
+				<From>
+					<StopPointRef>490011310W</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490012955W</StopPointRef>
+				</To>
+				<Distance>340</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-O-4-11">
+				<From>
+					<StopPointRef>490012955W</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490000210G</StopPointRef>
+				</To>
+				<Distance>507</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-O-4-12">
+				<From>
+					<StopPointRef>490000210G</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490012300M</StopPointRef>
+				</To>
+				<Distance>284</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-O-4-13">
+				<From>
+					<StopPointRef>490012300M</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490012298N</StopPointRef>
+				</To>
+				<Distance>183</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-O-4-14">
+				<From>
+					<StopPointRef>490012298N</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490005040N</StopPointRef>
+				</To>
+				<Distance>361</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-O-4-15">
+				<From>
+					<StopPointRef>490005040N</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490009972N</StopPointRef>
+				</To>
+				<Distance>288</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-O-4-16">
+				<From>
+					<StopPointRef>490009972N</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490004869N</StopPointRef>
+				</To>
+				<Distance>440</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-O-4-17">
+				<From>
+					<StopPointRef>490004869N</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490004243N</StopPointRef>
+				</To>
+				<Distance>381</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-O-4-18">
+				<From>
+					<StopPointRef>490004243N</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490013790N</StopPointRef>
+				</To>
+				<Distance>436</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-O-4-19">
+				<From>
+					<StopPointRef>490013790N</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490000053A</StopPointRef>
+				</To>
+				<Distance>450</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-O-4-20">
+				<From>
+					<StopPointRef>490000053A</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490013787N</StopPointRef>
+				</To>
+				<Distance>439</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-O-4-21">
+				<From>
+					<StopPointRef>490013787N</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490005572N</StopPointRef>
+				</To>
+				<Distance>468</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-O-4-22">
+				<From>
+					<StopPointRef>490005572N</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490006868N</StopPointRef>
+				</To>
+				<Distance>345</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-O-4-23">
+				<From>
+					<StopPointRef>490006868N</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490003814C</StopPointRef>
+				</To>
+				<Distance>597</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-O-4-24">
+				<From>
+					<StopPointRef>490003814C</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490014115N</StopPointRef>
+				</To>
+				<Distance>558</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-O-4-25">
+				<From>
+					<StopPointRef>490014115N</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>490012200N</StopPointRef>
+				</To>
+				<Distance>276</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-O-4-26">
+				<From>
+					<StopPointRef>490012200N</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>210021000480</StopPointRef>
+				</To>
+				<Distance>1294</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-O-4-27">
+				<From>
+					<StopPointRef>210021000480</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>210021000500</StopPointRef>
+				</To>
+				<Distance>598</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-O-4-28">
+				<From>
+					<StopPointRef>210021000500</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>210021000520</StopPointRef>
+				</To>
+				<Distance>389</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-O-4-29">
+				<From>
+					<StopPointRef>210021000520</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>210021000540</StopPointRef>
+				</To>
+				<Distance>344</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-O-4-30">
+				<From>
+					<StopPointRef>210021000540</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>210021000560</StopPointRef>
+				</To>
+				<Distance>785</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-O-4-31">
+				<From>
+					<StopPointRef>210021000560</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>210021000580</StopPointRef>
+				</To>
+				<Distance>520</Distance>
+			</RouteLink>
+			<RouteLink id="RL_73-699-_-y05-59916-O-4-32">
+				<From>
+					<StopPointRef>210021000580</StopPointRef>
+				</From>
+				<To>
+					<StopPointRef>210021085060</StopPointRef>
+				</To>
+				<Distance>1190</Distance>
+			</RouteLink>
+		</RouteSection>
+	</RouteSections>
+	<Routes>
+		<Route id="R_73-699-_-y05-59916-I-1">
+			<PrivateCode>R_73-699-_-y05-59916-I-1</PrivateCode>
+			<Description>Dame Alice Owen's School - Southgate</Description>
+			<RouteSectionRef>RS_73-699-_-y05-59916-I-1</RouteSectionRef>
+		</Route>
+		<Route id="R_73-699-_-y05-59916-I-2">
+			<PrivateCode>R_73-699-_-y05-59916-I-2</PrivateCode>
+			<Description>Dame Alice Owen's School - Green Dragon Lane</Description>
+			<RouteSectionRef>RS_73-699-_-y05-59916-I-2</RouteSectionRef>
+		</Route>
+		<Route id="R_73-699-_-y05-59916-O-3">
+			<PrivateCode>R_73-699-_-y05-59916-O-3</PrivateCode>
+			<Description>Southgate - Dame Alice Owen's School</Description>
+			<RouteSectionRef>RS_73-699-_-y05-59916-O-3</RouteSectionRef>
+		</Route>
+		<Route id="R_73-699-_-y05-59916-O-4">
+			<PrivateCode>R_73-699-_-y05-59916-O-4</PrivateCode>
+			<Description>Green Dragon Lane - Dame Alice Owen's School</Description>
+			<RouteSectionRef>RS_73-699-_-y05-59916-O-4</RouteSectionRef>
+		</Route>
+	</Routes>
+	<JourneyPatternSections>
+		<JourneyPatternSection id="JPS_73-699-_-y05-59916-1-I-1">
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-1-I-1-1">
+				<From SequenceNumber="1">
+					<Activity>pickUp</Activity>
+					<StopPointRef>210021085060</StopPointRef>
+					<TimingStatus>PTP</TimingStatus>
+				</From>
+				<To SequenceNumber="3">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>210021001520</StopPointRef>
+					<TimingStatus>PTP</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-I-1-1</RouteLinkRef>
+				<RunTime>PT5M</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-1-I-1-3">
+				<From SequenceNumber="3">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>210021001520</StopPointRef>
+					<TimingStatus>PTP</TimingStatus>
+				</From>
+				<To SequenceNumber="12">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490000053B</StopPointRef>
+					<TimingStatus>PTP</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-I-1-3</RouteLinkRef>
+				<RunTime>PT10M</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-1-I-1-12">
+				<From SequenceNumber="12">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490000053B</StopPointRef>
+					<TimingStatus>PTP</TimingStatus>
+				</From>
+				<To SequenceNumber="20">
+					<Activity>setDown</Activity>
+					<StopPointRef>490000210B</StopPointRef>
+					<TimingStatus>PTP</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-I-1-12</RouteLinkRef>
+				<RunTime>PT8M</RunTime>
+			</JourneyPatternTimingLink>
+		</JourneyPatternSection>
+		<JourneyPatternSection id="JPS_73-699-_-y05-59916-2-I-2">
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-I-2-1">
+				<From SequenceNumber="1">
+					<Activity>pickUp</Activity>
+					<StopPointRef>210021085060</StopPointRef>
+					<TimingStatus>PTP</TimingStatus>
+				</From>
+				<To SequenceNumber="2">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>210021001500</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-I-2-1</RouteLinkRef>
+				<RunTime>PT1M48S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-I-2-2">
+				<From SequenceNumber="2">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>210021001500</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="3">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>210021001520</StopPointRef>
+					<TimingStatus>PTP</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-I-2-2</RouteLinkRef>
+				<RunTime>PT15S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-I-2-3">
+				<From SequenceNumber="3">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>210021001520</StopPointRef>
+					<TimingStatus>PTP</TimingStatus>
+				</From>
+				<To SequenceNumber="4">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>210021001540</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-I-2-3</RouteLinkRef>
+				<RunTime>PT59S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-I-2-4">
+				<From SequenceNumber="4">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>210021001540</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="5">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>210021001560</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-I-2-4</RouteLinkRef>
+				<RunTime>PT1M6S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-I-2-5">
+				<From SequenceNumber="5">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>210021001560</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="6">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490012200S</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-I-2-5</RouteLinkRef>
+				<RunTime>PT2M17S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-I-2-6">
+				<From SequenceNumber="6">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490012200S</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="7">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490014115S</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-I-2-6</RouteLinkRef>
+				<RunTime>PT1M</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-I-2-7">
+				<From SequenceNumber="7">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490014115S</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="8">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490003814B</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-I-2-7</RouteLinkRef>
+				<RunTime>PT45S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-I-2-8">
+				<From SequenceNumber="8">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490003814B</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="9">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490006868S</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-I-2-8</RouteLinkRef>
+				<RunTime>PT1M29S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-I-2-9">
+				<From SequenceNumber="9">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490006868S</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="10">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490005572S</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-I-2-9</RouteLinkRef>
+				<RunTime>PT38S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-I-2-10">
+				<From SequenceNumber="10">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490005572S</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="11">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490013787S</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-I-2-10</RouteLinkRef>
+				<RunTime>PT1M1S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-I-2-11">
+				<From SequenceNumber="11">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490013787S</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="12">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490000053B</StopPointRef>
+					<TimingStatus>PTP</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-I-2-11</RouteLinkRef>
+				<RunTime>PT45S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-I-2-12">
+				<From SequenceNumber="12">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490000053B</StopPointRef>
+					<TimingStatus>PTP</TimingStatus>
+				</From>
+				<To SequenceNumber="13">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490013790D</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-I-2-12</RouteLinkRef>
+				<RunTime>PT1M25S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-I-2-13">
+				<From SequenceNumber="13">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490013790D</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="14">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490004243S</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-I-2-13</RouteLinkRef>
+				<RunTime>PT1M1S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-I-2-14">
+				<From SequenceNumber="14">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490004243S</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="15">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490004869S</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-I-2-14</RouteLinkRef>
+				<RunTime>PT1M18S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-I-2-15">
+				<From SequenceNumber="15">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490004869S</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="16">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490009972S</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-I-2-15</RouteLinkRef>
+				<RunTime>PT39S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-I-2-16">
+				<From SequenceNumber="16">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490009972S</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="17">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490005040S</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-I-2-16</RouteLinkRef>
+				<RunTime>PT1M13S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-I-2-17">
+				<From SequenceNumber="17">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490005040S</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="18">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490012298S</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-I-2-17</RouteLinkRef>
+				<RunTime>PT45S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-I-2-18">
+				<From SequenceNumber="18">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490012298S</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="19">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490012300L</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-I-2-18</RouteLinkRef>
+				<RunTime>PT56S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-I-2-19">
+				<From SequenceNumber="19">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490012300L</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="20">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490000210B</StopPointRef>
+					<TimingStatus>PTP</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-I-2-19</RouteLinkRef>
+				<RunTime>PT43S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-I-2-20">
+				<From SequenceNumber="20">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490000210B</StopPointRef>
+					<TimingStatus>PTP</TimingStatus>
+				</From>
+				<To SequenceNumber="21">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490012955E</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-I-2-20</RouteLinkRef>
+				<RunTime>PT1M25S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-I-2-21">
+				<From SequenceNumber="21">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490012955E</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="22">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490011310E</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-I-2-21</RouteLinkRef>
+				<RunTime>PT43S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-I-2-22">
+				<From SequenceNumber="22">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490011310E</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="23">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490010769E</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-I-2-22</RouteLinkRef>
+				<RunTime>PT44S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-I-2-23">
+				<From SequenceNumber="23">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490010769E</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="24">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490005265E</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-I-2-23</RouteLinkRef>
+				<RunTime>PT57S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-I-2-24">
+				<From SequenceNumber="24">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490005265E</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="25">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490006672N</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-I-2-24</RouteLinkRef>
+				<RunTime>PT1M14S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-I-2-25">
+				<From SequenceNumber="25">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490006672N</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="26">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490008170E</StopPointRef>
+					<TimingStatus>PTP</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-I-2-25</RouteLinkRef>
+				<RunTime>PT57S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-I-2-26">
+				<From SequenceNumber="26">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490008170E</StopPointRef>
+					<TimingStatus>PTP</TimingStatus>
+				</From>
+				<To SequenceNumber="27">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490003702E</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-I-2-26</RouteLinkRef>
+				<RunTime>PT1M10S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-I-2-27">
+				<From SequenceNumber="27">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490003702E</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="28">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490007635E</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-I-2-27</RouteLinkRef>
+				<RunTime>PT23S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-I-2-28">
+				<From SequenceNumber="28">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490007635E</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="29">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490010575E</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-I-2-28</RouteLinkRef>
+				<RunTime>PT46S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-I-2-29">
+				<From SequenceNumber="29">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490010575E</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="30">
+					<Activity>setDown</Activity>
+					<StopPointRef>490007438S1</StopPointRef>
+					<TimingStatus>PTP</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-I-2-29</RouteLinkRef>
+				<RunTime>PT1M41S</RunTime>
+			</JourneyPatternTimingLink>
+		</JourneyPatternSection>
+		<JourneyPatternSection id="JPS_73-699-_-y05-59916-1-O-3">
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-1-O-3-12">
+				<From SequenceNumber="12">
+					<Activity>pickUp</Activity>
+					<StopPointRef>490000210G</StopPointRef>
+					<TimingStatus>PTP</TimingStatus>
+				</From>
+				<To SequenceNumber="20">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490000053A</StopPointRef>
+					<TimingStatus>PTP</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-3-12</RouteLinkRef>
+				<RunTime>PT9M</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-1-O-3-20">
+				<From SequenceNumber="20">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490000053A</StopPointRef>
+					<TimingStatus>PTP</TimingStatus>
+				</From>
+				<To SequenceNumber="29">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>210021000520</StopPointRef>
+					<TimingStatus>PTP</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-3-20</RouteLinkRef>
+				<RunTime>PT12M</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-1-O-3-29">
+				<From SequenceNumber="29">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>210021000520</StopPointRef>
+					<TimingStatus>PTP</TimingStatus>
+				</From>
+				<To SequenceNumber="33">
+					<Activity>setDown</Activity>
+					<StopPointRef>210021085060</StopPointRef>
+					<TimingStatus>PTP</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-3-29</RouteLinkRef>
+				<RunTime>PT10M</RunTime>
+			</JourneyPatternTimingLink>
+		</JourneyPatternSection>
+		<JourneyPatternSection id="JPS_73-699-_-y05-59916-2-O-4">
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-O-4-1">
+				<From SequenceNumber="1">
+					<Activity>pickUp</Activity>
+					<StopPointRef>490007438S2</StopPointRef>
+					<TimingStatus>PTP</TimingStatus>
+				</From>
+				<To SequenceNumber="2">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490010575S</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-4-1</RouteLinkRef>
+				<RunTime>PT1M43S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-O-4-2">
+				<From SequenceNumber="2">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490010575S</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="3">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490007635C</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-4-2</RouteLinkRef>
+				<RunTime>PT1M34S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-O-4-3">
+				<From SequenceNumber="3">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490007635C</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="4">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490003702W</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-4-3</RouteLinkRef>
+				<RunTime>PT1M17S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-O-4-4">
+				<From SequenceNumber="4">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490003702W</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="5">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490008170W</StopPointRef>
+					<TimingStatus>PTP</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-4-4</RouteLinkRef>
+				<RunTime>PT1M26S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-O-4-5">
+				<From SequenceNumber="5">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490008170W</StopPointRef>
+					<TimingStatus>PTP</TimingStatus>
+				</From>
+				<To SequenceNumber="6">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490005042S</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-4-5</RouteLinkRef>
+				<RunTime>PT50S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-O-4-6">
+				<From SequenceNumber="6">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490005042S</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="7">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490006672S</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-4-6</RouteLinkRef>
+				<RunTime>PT45S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-O-4-7">
+				<From SequenceNumber="7">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490006672S</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="8">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490005265W</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-4-7</RouteLinkRef>
+				<RunTime>PT1M11S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-O-4-8">
+				<From SequenceNumber="8">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490005265W</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="9">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490010769W</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-4-8</RouteLinkRef>
+				<RunTime>PT1M</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-O-4-9">
+				<From SequenceNumber="9">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490010769W</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="10">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490011310W</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-4-9</RouteLinkRef>
+				<RunTime>PT40S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-O-4-10">
+				<From SequenceNumber="10">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490011310W</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="11">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490012955W</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-4-10</RouteLinkRef>
+				<RunTime>PT1M2S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-O-4-11">
+				<From SequenceNumber="11">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490012955W</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="12">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490000210G</StopPointRef>
+					<TimingStatus>PTP</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-4-11</RouteLinkRef>
+				<RunTime>PT1M32S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-O-4-12">
+				<From SequenceNumber="12">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490000210G</StopPointRef>
+					<TimingStatus>PTP</TimingStatus>
+				</From>
+				<To SequenceNumber="13">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490012300M</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-4-12</RouteLinkRef>
+				<RunTime>PT49S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-O-4-13">
+				<From SequenceNumber="13">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490012300M</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="14">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490012298N</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-4-13</RouteLinkRef>
+				<RunTime>PT30S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-O-4-14">
+				<From SequenceNumber="14">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490012298N</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="15">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490005040N</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-4-14</RouteLinkRef>
+				<RunTime>PT1M7S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-O-4-15">
+				<From SequenceNumber="15">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490005040N</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="16">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490009972N</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-4-15</RouteLinkRef>
+				<RunTime>PT51S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-O-4-16">
+				<From SequenceNumber="16">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490009972N</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="17">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490004869N</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-4-16</RouteLinkRef>
+				<RunTime>PT1M18S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-O-4-17">
+				<From SequenceNumber="17">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490004869N</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="18">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490004243N</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-4-17</RouteLinkRef>
+				<RunTime>PT1M8S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-O-4-18">
+				<From SequenceNumber="18">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490004243N</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="19">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490013790N</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-4-18</RouteLinkRef>
+				<RunTime>PT1M27S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-O-4-19">
+				<From SequenceNumber="19">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490013790N</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="20">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490000053A</StopPointRef>
+					<TimingStatus>PTP</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-4-19</RouteLinkRef>
+				<RunTime>PT1M50S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-O-4-20">
+				<From SequenceNumber="20">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490000053A</StopPointRef>
+					<TimingStatus>PTP</TimingStatus>
+				</From>
+				<To SequenceNumber="21">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490013787N</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-4-20</RouteLinkRef>
+				<RunTime>PT1M11S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-O-4-21">
+				<From SequenceNumber="21">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490013787N</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="22">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490005572N</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-4-21</RouteLinkRef>
+				<RunTime>PT1M5S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-O-4-22">
+				<From SequenceNumber="22">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490005572N</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="23">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490006868N</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-4-22</RouteLinkRef>
+				<RunTime>PT43S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-O-4-23">
+				<From SequenceNumber="23">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490006868N</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="24">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490003814C</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-4-23</RouteLinkRef>
+				<RunTime>PT1M39S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-O-4-24">
+				<From SequenceNumber="24">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490003814C</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="25">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490014115N</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-4-24</RouteLinkRef>
+				<RunTime>PT1M25S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-O-4-25">
+				<From SequenceNumber="25">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490014115N</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="26">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490012200N</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-4-25</RouteLinkRef>
+				<RunTime>PT39S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-O-4-26">
+				<From SequenceNumber="26">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>490012200N</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="27">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>210021000480</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-4-26</RouteLinkRef>
+				<RunTime>PT3M6S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-O-4-27">
+				<From SequenceNumber="27">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>210021000480</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="28">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>210021000500</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-4-27</RouteLinkRef>
+				<RunTime>PT1M27S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-O-4-28">
+				<From SequenceNumber="28">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>210021000500</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="29">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>210021000520</StopPointRef>
+					<TimingStatus>PTP</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-4-28</RouteLinkRef>
+				<RunTime>PT45S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-O-4-29">
+				<From SequenceNumber="29">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>210021000520</StopPointRef>
+					<TimingStatus>PTP</TimingStatus>
+				</From>
+				<To SequenceNumber="30">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>210021000540</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-4-29</RouteLinkRef>
+				<RunTime>PT53S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-O-4-30">
+				<From SequenceNumber="30">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>210021000540</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="31">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>210021000560</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-4-30</RouteLinkRef>
+				<RunTime>PT1M50S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-O-4-31">
+				<From SequenceNumber="31">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>210021000560</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="32">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>210021000580</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-4-31</RouteLinkRef>
+				<RunTime>PT1M14S</RunTime>
+			</JourneyPatternTimingLink>
+			<JourneyPatternTimingLink id="JPL_73-699-_-y05-59916-2-O-4-32">
+				<From SequenceNumber="32">
+					<Activity>pickUpAndSetDown</Activity>
+					<StopPointRef>210021000580</StopPointRef>
+					<TimingStatus>OTH</TimingStatus>
+				</From>
+				<To SequenceNumber="33">
+					<Activity>setDown</Activity>
+					<StopPointRef>210021085060</StopPointRef>
+					<TimingStatus>PTP</TimingStatus>
+				</To>
+				<RouteLinkRef>RL_73-699-_-y05-59916-O-4-32</RouteLinkRef>
+				<RunTime>PT2M44S</RunTime>
+			</JourneyPatternTimingLink>
+		</JourneyPatternSection>
+	</JourneyPatternSections>
+	<Operators>
+		<Operator id="OId_UN">
+			<NationalOperatorCode>UNIB</NationalOperatorCode>
+			<OperatorCode>UN</OperatorCode>
+			<OperatorShortName>UNO</OperatorShortName>
+			<OperatorNameOnLicence>UNIVERSITYBUS LTD</OperatorNameOnLicence>
+			<TradingName>UNO</TradingName>
+			<LicenceNumber>PF0001449</LicenceNumber>
+		</Operator>
+	</Operators>
+	<Services>
+		<Service RevisionNumber="2" Modification="revise" ModificationDateTime="2025-11-24T16:14:28" Status="active">
+			<ServiceCode>PF0001449:106</ServiceCode>
+			<PrivateCode>73-699-_-y05-59916</PrivateCode>
+			<Lines>
+				<Line id="UNIB:PF0001449:106:699">
+					<LineName>699</LineName>
+					<OutboundDescription>
+						<Description>Winchmore Hill - Southgate - Cockfosters - Potters Bar - Dame Alice Owen's School</Description>
+					</OutboundDescription>
+					<InboundDescription>
+						<Description>Dame Alice Owen's School - Potters Bar - Cockfosters - Southgate - Winchmore Hill</Description>
+					</InboundDescription>
+				</Line>
+			</Lines>
+			<OperatingPeriod>
+				<StartDate>2025-12-08</StartDate>
+			</OperatingPeriod>
+			<OperatingProfile>
+				<RegularDayType>
+					<DaysOfWeek>
+						<Monday />
+						<Tuesday />
+						<Wednesday />
+						<Thursday />
+						<Friday />
+					</DaysOfWeek>
+				</RegularDayType>
+				<ServicedOrganisationDayType>
+					<DaysOfOperation>
+						<WorkingDays>
+							<ServicedOrganisationRef>SOId_XX-school</ServicedOrganisationRef>
+						</WorkingDays>
+					</DaysOfOperation>
+				</ServicedOrganisationDayType>
+				<BankHolidayOperation>
+					<DaysOfNonOperation>
+						<ChristmasDay />
+						<BoxingDay />
+						<GoodFriday />
+						<NewYearsDay />
+						<LateSummerBankHolidayNotScotland />
+						<MayDay />
+						<EasterMonday />
+						<SpringBank />
+						<ChristmasDayHoliday />
+						<BoxingDayHoliday />
+						<NewYearsDayHoliday />
+						<ChristmasEve />
+						<NewYearsEve />
+					</DaysOfNonOperation>
+				</BankHolidayOperation>
+			</OperatingProfile>
+			<RegisteredOperatorRef>OId_UN</RegisteredOperatorRef>
+			<StopRequirements>
+				<NoNewStopsRequired />
+			</StopRequirements>
+			<Mode>bus</Mode>
+			<PublicUse>true</PublicUse>
+			<Description>Winchmore Hill - Southgate - Cockfosters - Potters Bar - Dame Alice Owen's School</Description>
+			<StandardService>
+				<Origin>Green Dragon Lane</Origin>
+				<Destination>Dame Alice Owen's School</Destination>
+				<JourneyPattern id="JP_73-699-_-y05-59916-1-I-1">
+					<DestinationDisplay>Southgate (London)</DestinationDisplay>
+					<OperatorRef>OId_UN</OperatorRef>
+					<Direction>inbound</Direction>
+					<Operational>
+						<VehicleType>
+							<VehicleTypeCode>DD</VehicleTypeCode>
+							<Description>Double Decker Electric Low Floor Wheelchair</Description>
+						</VehicleType>
+					</Operational>
+					<RouteRef>R_73-699-_-y05-59916-I-1</RouteRef>
+					<JourneyPatternSectionRefs>JPS_73-699-_-y05-59916-1-I-1</JourneyPatternSectionRefs>
+				</JourneyPattern>
+				<JourneyPattern id="JP_73-699-_-y05-59916-2-I-2">
+					<DestinationDisplay>Winchmore Hill (London)</DestinationDisplay>
+					<OperatorRef>OId_UN</OperatorRef>
+					<Direction>inbound</Direction>
+					<Operational>
+						<VehicleType>
+							<VehicleTypeCode>DD</VehicleTypeCode>
+							<Description>Double Decker Electric Low Floor Wheelchair</Description>
+						</VehicleType>
+					</Operational>
+					<RouteRef>R_73-699-_-y05-59916-I-2</RouteRef>
+					<JourneyPatternSectionRefs>JPS_73-699-_-y05-59916-2-I-2</JourneyPatternSectionRefs>
+				</JourneyPattern>
+				<JourneyPattern id="JP_73-699-_-y05-59916-1-O-3">
+					<DestinationDisplay>Potters Bar</DestinationDisplay>
+					<OperatorRef>OId_UN</OperatorRef>
+					<Direction>outbound</Direction>
+					<Operational>
+						<VehicleType>
+							<VehicleTypeCode>DD</VehicleTypeCode>
+							<Description>Double Decker Electric Low Floor Wheelchair</Description>
+						</VehicleType>
+					</Operational>
+					<RouteRef>R_73-699-_-y05-59916-O-3</RouteRef>
+					<JourneyPatternSectionRefs>JPS_73-699-_-y05-59916-1-O-3</JourneyPatternSectionRefs>
+				</JourneyPattern>
+				<JourneyPattern id="JP_73-699-_-y05-59916-2-O-4">
+					<DestinationDisplay>Potters Bar</DestinationDisplay>
+					<OperatorRef>OId_UN</OperatorRef>
+					<Direction>outbound</Direction>
+					<Operational>
+						<VehicleType>
+							<VehicleTypeCode>DD</VehicleTypeCode>
+							<Description>Double Decker Electric Low Floor Wheelchair</Description>
+						</VehicleType>
+					</Operational>
+					<RouteRef>R_73-699-_-y05-59916-O-4</RouteRef>
+					<JourneyPatternSectionRefs>JPS_73-699-_-y05-59916-2-O-4</JourneyPatternSectionRefs>
+				</JourneyPattern>
+			</StandardService>
+		</Service>
+	</Services>
+	<VehicleJourneys>
+		<VehicleJourney SequenceNumber="6">
+			<PrivateCode>tfl-73-699-_-y05-59916-1-MFSc</PrivateCode>
+			<DestinationDisplay>Winchmore Hill</DestinationDisplay>
+			<OperatorRef>OId_UN</OperatorRef>
+			<Operational>
+				<VehicleType>
+					<VehicleTypeCode>DD</VehicleTypeCode>
+					<Description>Double Decker Electric Low Floor Wheelchair</Description>
+				</VehicleType>
+				<TicketMachine>
+					<JourneyCode>404</JourneyCode>
+				</TicketMachine>
+			</Operational>
+			<VehicleJourneyCode>VJ_73-699-_-y05-59916-1-MFSc</VehicleJourneyCode>
+			<ServiceRef>PF0001449:106</ServiceRef>
+			<LineRef>UNIB:PF0001449:106:699</LineRef>
+			<JourneyPatternRef>JP_73-699-_-y05-59916-1-I-1</JourneyPatternRef>
+			<DepartureTime>15:51:00</DepartureTime>
+		</VehicleJourney>
+		<VehicleJourney SequenceNumber="5">
+			<PrivateCode>tfl-73-699-_-y05-59916-2-MFSc</PrivateCode>
+			<DestinationDisplay>Winchmore Hill</DestinationDisplay>
+			<OperatorRef>OId_UN</OperatorRef>
+			<Operational>
+				<VehicleType>
+					<VehicleTypeCode>DD</VehicleTypeCode>
+					<Description>Double Decker Electric Low Floor Wheelchair</Description>
+				</VehicleType>
+				<TicketMachine>
+					<JourneyCode>402</JourneyCode>
+				</TicketMachine>
+			</Operational>
+			<VehicleJourneyCode>VJ_73-699-_-y05-59916-2-MFSc</VehicleJourneyCode>
+			<ServiceRef>PF0001449:106</ServiceRef>
+			<LineRef>UNIB:PF0001449:106:699</LineRef>
+			<JourneyPatternRef>JP_73-699-_-y05-59916-2-I-2</JourneyPatternRef>
+			<DepartureTime>15:50:00</DepartureTime>
+		</VehicleJourney>
+		<VehicleJourney SequenceNumber="7">
+			<PrivateCode>tfl-73-699-_-y05-59916-3-MFSc</PrivateCode>
+			<DestinationDisplay>Winchmore Hill</DestinationDisplay>
+			<OperatorRef>OId_UN</OperatorRef>
+			<Operational>
+				<VehicleType>
+					<VehicleTypeCode>DD</VehicleTypeCode>
+					<Description>Double Decker Electric Low Floor Wheelchair</Description>
+				</VehicleType>
+				<TicketMachine>
+					<JourneyCode>406</JourneyCode>
+				</TicketMachine>
+			</Operational>
+			<VehicleJourneyCode>VJ_73-699-_-y05-59916-3-MFSc</VehicleJourneyCode>
+			<ServiceRef>PF0001449:106</ServiceRef>
+			<LineRef>UNIB:PF0001449:106:699</LineRef>
+			<JourneyPatternRef>JP_73-699-_-y05-59916-2-I-2</JourneyPatternRef>
+			<DepartureTime>15:53:00</DepartureTime>
+		</VehicleJourney>
+		<VehicleJourney SequenceNumber="8">
+			<PrivateCode>tfl-73-699-_-y05-59916-4-MFSc</PrivateCode>
+			<DestinationDisplay>Winchmore Hill</DestinationDisplay>
+			<OperatorRef>OId_UN</OperatorRef>
+			<Operational>
+				<VehicleType>
+					<VehicleTypeCode>DD</VehicleTypeCode>
+					<Description>Double Decker Electric Low Floor Wheelchair</Description>
+				</VehicleType>
+				<TicketMachine>
+					<JourneyCode>408</JourneyCode>
+				</TicketMachine>
+			</Operational>
+			<VehicleJourneyCode>VJ_73-699-_-y05-59916-4-MFSc</VehicleJourneyCode>
+			<ServiceRef>PF0001449:106</ServiceRef>
+			<LineRef>UNIB:PF0001449:106:699</LineRef>
+			<JourneyPatternRef>JP_73-699-_-y05-59916-2-I-2</JourneyPatternRef>
+			<DepartureTime>15:55:00</DepartureTime>
+		</VehicleJourney>
+		<VehicleJourney SequenceNumber="4">
+			<PrivateCode>tfl-73-699-_-y05-59916-5-MFSc</PrivateCode>
+			<DestinationDisplay>Dame Alice Owen's School</DestinationDisplay>
+			<OperatorRef>OId_UN</OperatorRef>
+			<Operational>
+				<VehicleType>
+					<VehicleTypeCode>DD</VehicleTypeCode>
+					<Description>Double Decker Electric Low Floor Wheelchair</Description>
+				</VehicleType>
+				<TicketMachine>
+					<JourneyCode>405</JourneyCode>
+				</TicketMachine>
+			</Operational>
+			<VehicleJourneyCode>VJ_73-699-_-y05-59916-5-MFSc</VehicleJourneyCode>
+			<ServiceRef>PF0001449:106</ServiceRef>
+			<LineRef>UNIB:PF0001449:106:699</LineRef>
+			<JourneyPatternRef>JP_73-699-_-y05-59916-1-O-3</JourneyPatternRef>
+			<DepartureTime>07:50:00</DepartureTime>
+		</VehicleJourney>
+		<VehicleJourney SequenceNumber="1">
+			<PrivateCode>tfl-73-699-_-y05-59916-6-MFSc</PrivateCode>
+			<DestinationDisplay>Dame Alice Owen's School</DestinationDisplay>
+			<OperatorRef>OId_UN</OperatorRef>
+			<Operational>
+				<VehicleType>
+					<VehicleTypeCode>DD</VehicleTypeCode>
+					<Description>Double Decker Electric Low Floor Wheelchair</Description>
+				</VehicleType>
+				<TicketMachine>
+					<JourneyCode>401</JourneyCode>
+				</TicketMachine>
+			</Operational>
+			<VehicleJourneyCode>VJ_73-699-_-y05-59916-6-MFSc</VehicleJourneyCode>
+			<ServiceRef>PF0001449:106</ServiceRef>
+			<LineRef>UNIB:PF0001449:106:699</LineRef>
+			<JourneyPatternRef>JP_73-699-_-y05-59916-2-O-4</JourneyPatternRef>
+			<DepartureTime>07:35:00</DepartureTime>
+		</VehicleJourney>
+		<VehicleJourney SequenceNumber="2">
+			<PrivateCode>tfl-73-699-_-y05-59916-7-MFSc</PrivateCode>
+			<DestinationDisplay>Dame Alice Owen's School</DestinationDisplay>
+			<OperatorRef>OId_UN</OperatorRef>
+			<Operational>
+				<VehicleType>
+					<VehicleTypeCode>DD</VehicleTypeCode>
+					<Description>Double Decker Electric Low Floor Wheelchair</Description>
+				</VehicleType>
+				<TicketMachine>
+					<JourneyCode>403</JourneyCode>
+				</TicketMachine>
+			</Operational>
+			<VehicleJourneyCode>VJ_73-699-_-y05-59916-7-MFSc</VehicleJourneyCode>
+			<ServiceRef>PF0001449:106</ServiceRef>
+			<LineRef>UNIB:PF0001449:106:699</LineRef>
+			<JourneyPatternRef>JP_73-699-_-y05-59916-2-O-4</JourneyPatternRef>
+			<DepartureTime>07:37:00</DepartureTime>
+		</VehicleJourney>
+		<VehicleJourney SequenceNumber="3">
+			<PrivateCode>tfl-73-699-_-y05-59916-8-MFSc</PrivateCode>
+			<DestinationDisplay>Dame Alice Owen's School</DestinationDisplay>
+			<OperatorRef>OId_UN</OperatorRef>
+			<Operational>
+				<VehicleType>
+					<VehicleTypeCode>DD</VehicleTypeCode>
+					<Description>Double Decker Electric Low Floor Wheelchair</Description>
+				</VehicleType>
+				<TicketMachine>
+					<JourneyCode>407</JourneyCode>
+				</TicketMachine>
+			</Operational>
+			<VehicleJourneyCode>VJ_73-699-_-y05-59916-8-MFSc</VehicleJourneyCode>
+			<ServiceRef>PF0001449:106</ServiceRef>
+			<LineRef>UNIB:PF0001449:106:699</LineRef>
+			<JourneyPatternRef>JP_73-699-_-y05-59916-2-O-4</JourneyPatternRef>
+			<DepartureTime>07:40:00</DepartureTime>
+		</VehicleJourney>
+	</VehicleJourneys>
+</TransXChange>
