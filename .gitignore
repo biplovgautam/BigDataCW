@@ -1,0 +1,14 @@
+# Datasets
+timetable_london/
+*.zip
+
+# Generated Output
+Falcon_Buses_Master_Dataset.csv
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Mac System Files
+.DS_Store
