@@ -1,14 +1,31 @@
-# Datasets
-timetable_london/
-*.zip
-
 # Generated Output
 Falcon_Buses_Master_Dataset.csv
 *.csv
 
+# Jupyter
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Logs & temp files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
 # Python
 __pycache__/
 *.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+.env
 
 # Mac System Files
 .DS_Store
