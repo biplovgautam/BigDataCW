@@ -1,0 +1,1424 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TransXChange xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" SchemaVersion="2.4" CreationDateTime="2019-11-28T09:36:24" ModificationDateTime="2025-12-30T11:05:19" Modification="revise" RevisionNumber="99" FileName="RRTR_100_RRTRPF0001493139100_20251103_-_2290068.xml" xmlns="http://www.transxchange.org.uk/">
+  <StopPoints>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004659</StopPointRef>
+      <CommonName>Aylesbury Bus Stn</CommonName>
+      <Location>
+        <Longitude>-0.813271</Longitude>
+        <Latitude>51.814830</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000002332</StopPointRef>
+      <CommonName>Exchange Street</CommonName>
+      <Location>
+        <Longitude>-0.809335</Longitude>
+        <Latitude>51.815554</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000002333</StopPointRef>
+      <CommonName>High Street</CommonName>
+      <Location>
+        <Longitude>-0.809490</Longitude>
+        <Latitude>51.816806</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004791</StopPointRef>
+      <CommonName>Cambridge Street</CommonName>
+      <Location>
+        <Longitude>-0.808838</Longitude>
+        <Latitude>51.819541</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004793</StopPointRef>
+      <CommonName>The Weavers PH</CommonName>
+      <Location>
+        <Longitude>-0.805804</Longitude>
+        <Latitude>51.820716</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004795</StopPointRef>
+      <CommonName>Prison</CommonName>
+      <Location>
+        <Longitude>-0.802405</Longitude>
+        <Latitude>51.822497</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004201</StopPointRef>
+      <CommonName>Bierton Road</CommonName>
+      <Location>
+        <Longitude>-0.797583</Longitude>
+        <Latitude>51.824867</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004914</StopPointRef>
+      <CommonName>Friarage Road</CommonName>
+      <Location>
+        <Longitude>-0.818219</Longitude>
+        <Latitude>51.817002</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004908</StopPointRef>
+      <CommonName>White Hill</CommonName>
+      <Location>
+        <Longitude>-0.816305</Longitude>
+        <Latitude>51.819176</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004702</StopPointRef>
+      <CommonName>New Street</CommonName>
+      <Location>
+        <Longitude>-0.812238</Longitude>
+        <Latitude>51.818812</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004792</StopPointRef>
+      <CommonName>Cambridge Street</CommonName>
+      <Location>
+        <Longitude>-0.809986</Longitude>
+        <Latitude>51.818933</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004794</StopPointRef>
+      <CommonName>The Weavers PH</CommonName>
+      <Location>
+        <Longitude>-0.805471</Longitude>
+        <Latitude>51.820676</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004796</StopPointRef>
+      <CommonName>Prison</CommonName>
+      <Location>
+        <Longitude>-0.802143</Longitude>
+        <Latitude>51.822504</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004202</StopPointRef>
+      <CommonName>Bierton Road</CommonName>
+      <Location>
+        <Longitude>-0.798044</Longitude>
+        <Latitude>51.824440</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004204</StopPointRef>
+      <CommonName>Aylesbury Road</CommonName>
+      <Location>
+        <Longitude>-0.792976</Longitude>
+        <Latitude>51.827292</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004203</StopPointRef>
+      <CommonName>Aylesbury Road</CommonName>
+      <Location>
+        <Longitude>-0.792751</Longitude>
+        <Latitude>51.827578</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004205</StopPointRef>
+      <CommonName>The Red Lion PH</CommonName>
+      <Location>
+        <Longitude>-0.788082</Longitude>
+        <Latitude>51.830119</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004206</StopPointRef>
+      <CommonName>The Red Lion PH</CommonName>
+      <Location>
+        <Longitude>-0.789103</Longitude>
+        <Latitude>51.829411</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004208</StopPointRef>
+      <CommonName>Burcott Lane</CommonName>
+      <Location>
+        <Longitude>-0.783097</Longitude>
+        <Latitude>51.833098</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004207</StopPointRef>
+      <CommonName>Burcott Lane</CommonName>
+      <Location>
+        <Longitude>-0.782318</Longitude>
+        <Latitude>51.833477</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004210</StopPointRef>
+      <CommonName>The Bell PH</CommonName>
+      <Location>
+        <Longitude>-0.778304</Longitude>
+        <Latitude>51.834316</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004209</StopPointRef>
+      <CommonName>The Bell PH</CommonName>
+      <Location>
+        <Longitude>-0.778022</Longitude>
+        <Latitude>51.834538</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004212</StopPointRef>
+      <CommonName>Hulcott Lane</CommonName>
+      <Location>
+        <Longitude>-0.774393</Longitude>
+        <Latitude>51.835624</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004211</StopPointRef>
+      <CommonName>Hulcott Lane</CommonName>
+      <Location>
+        <Longitude>-0.775275</Longitude>
+        <Latitude>51.835238</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004259</StopPointRef>
+      <CommonName>Cane End Lane</CommonName>
+      <Location>
+        <Longitude>-0.773893</Longitude>
+        <Latitude>51.843891</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004213</StopPointRef>
+      <CommonName>Main Road</CommonName>
+      <Location>
+        <Longitude>-0.768546</Longitude>
+        <Latitude>51.853106</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004260</StopPointRef>
+      <CommonName>Cane End Lane</CommonName>
+      <Location>
+        <Longitude>-0.773593</Longitude>
+        <Latitude>51.843169</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004214</StopPointRef>
+      <CommonName>Main Road</CommonName>
+      <Location>
+        <Longitude>-0.766743</Longitude>
+        <Latitude>51.854256</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004216</StopPointRef>
+      <CommonName>Crossroads</CommonName>
+      <Location>
+        <Longitude>-0.756021</Longitude>
+        <Latitude>51.868718</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004215</StopPointRef>
+      <CommonName>Crossroads</CommonName>
+      <Location>
+        <Longitude>-0.755864</Longitude>
+        <Latitude>51.869148</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004217</StopPointRef>
+      <CommonName>The Old Mill</CommonName>
+      <Location>
+        <Longitude>-0.727371</Longitude>
+        <Latitude>51.888040</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004218</StopPointRef>
+      <CommonName>The Old Mill</CommonName>
+      <Location>
+        <Longitude>-0.727258</Longitude>
+        <Latitude>51.887904</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004220</StopPointRef>
+      <CommonName>Church Street</CommonName>
+      <Location>
+        <Longitude>-0.719429</Longitude>
+        <Latitude>51.892927</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004219</StopPointRef>
+      <CommonName>Church Street</CommonName>
+      <Location>
+        <Longitude>-0.719204</Longitude>
+        <Latitude>51.893149</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004221</StopPointRef>
+      <CommonName>The Dove</CommonName>
+      <Location>
+        <Longitude>-0.718603</Longitude>
+        <Latitude>51.894374</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004222</StopPointRef>
+      <CommonName>The Dove</CommonName>
+      <Location>
+        <Longitude>-0.718131</Longitude>
+        <Latitude>51.894108</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004224</StopPointRef>
+      <CommonName>Village Hall</CommonName>
+      <Location>
+        <Longitude>-0.715443</Longitude>
+        <Latitude>51.896642</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004223</StopPointRef>
+      <CommonName>Village Hall</CommonName>
+      <Location>
+        <Longitude>-0.714934</Longitude>
+        <Latitude>51.897131</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004228</StopPointRef>
+      <CommonName>Well Lane</CommonName>
+      <Location>
+        <Longitude>-0.710081</Longitude>
+        <Latitude>51.898112</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004227</StopPointRef>
+      <CommonName>Well Lane</CommonName>
+      <Location>
+        <Longitude>-0.709308</Longitude>
+        <Latitude>51.898229</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004230</StopPointRef>
+      <CommonName>Ascott House</CommonName>
+      <Location>
+        <Longitude>-0.706690</Longitude>
+        <Latitude>51.898767</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000004229</StopPointRef>
+      <CommonName>Ascott House</CommonName>
+      <Location>
+        <Longitude>-0.706746</Longitude>
+        <Latitude>51.898866</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000003974</StopPointRef>
+      <CommonName>Tollgate House</CommonName>
+      <Location>
+        <Longitude>-0.696686</Longitude>
+        <Latitude>51.903952</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>040000003975</StopPointRef>
+      <CommonName>Tollgate House</CommonName>
+      <Location>
+        <Longitude>-0.696713</Longitude>
+        <Latitude>51.904043</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049000005878</StopPointRef>
+      <CommonName>St Helena Avenue</CommonName>
+      <Location>
+        <Longitude>-0.733167</Longitude>
+        <Latitude>51.973379</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049000005764</StopPointRef>
+      <CommonName>Lansbury Road</CommonName>
+      <Location>
+        <Longitude>-0.734278</Longitude>
+        <Latitude>51.971162</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049005385133</StopPointRef>
+      <CommonName>Lomond Drive</CommonName>
+      <Location>
+        <Longitude>-0.726563</Longitude>
+        <Latitude>51.974216</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049000005822</StopPointRef>
+      <CommonName>Arrow Place</CommonName>
+      <Location>
+        <Longitude>-0.720893</Longitude>
+        <Latitude>51.975916</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049000005877</StopPointRef>
+      <CommonName>Waterhall Park</CommonName>
+      <Location>
+        <Longitude>-0.719028</Longitude>
+        <Latitude>51.981139</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049005385134</StopPointRef>
+      <CommonName>Arrow Place</CommonName>
+      <Location>
+        <Longitude>-0.720216</Longitude>
+        <Latitude>51.976234</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049000005876</StopPointRef>
+      <CommonName>Waterhall Park</CommonName>
+      <Location>
+        <Longitude>-0.719624</Longitude>
+        <Latitude>51.981667</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049005405016</StopPointRef>
+      <CommonName>Stoke Road</CommonName>
+      <Location>
+        <Longitude>-0.719779</Longitude>
+        <Latitude>51.984420</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049005425015</StopPointRef>
+      <CommonName>Mill Road</CommonName>
+      <Location>
+        <Longitude>-0.721056</Longitude>
+        <Latitude>51.988651</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049005405012</StopPointRef>
+      <CommonName>Stoke Road</CommonName>
+      <Location>
+        <Longitude>-0.719832</Longitude>
+        <Latitude>51.985122</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049005435089</StopPointRef>
+      <CommonName>The Plough</CommonName>
+      <Location>
+        <Longitude>-0.722019</Longitude>
+        <Latitude>51.990127</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049005435009</StopPointRef>
+      <CommonName>The Plough</CommonName>
+      <Location>
+        <Longitude>-0.721788</Longitude>
+        <Latitude>51.990079</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049005435007</StopPointRef>
+      <CommonName>Manor Road Centre</CommonName>
+      <Location>
+        <Longitude>-0.720717</Longitude>
+        <Latitude>51.991866</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049005435090</StopPointRef>
+      <CommonName>Manor Road Centre</CommonName>
+      <Location>
+        <Longitude>-0.720476</Longitude>
+        <Latitude>51.992169</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049005435091</StopPointRef>
+      <CommonName>St Thomas Aquinas Church</CommonName>
+      <Location>
+        <Longitude>-0.718890</Longitude>
+        <Latitude>51.994669</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049005435008</StopPointRef>
+      <CommonName>St Thomas Aquinas Church</CommonName>
+      <Location>
+        <Longitude>-0.718222</Longitude>
+        <Latitude>51.995103</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049005445006</StopPointRef>
+      <CommonName>Aylesbury Street</CommonName>
+      <Location>
+        <Longitude>-0.717310</Longitude>
+        <Latitude>51.996414</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049005445124</StopPointRef>
+      <CommonName>Aylesbury Street</CommonName>
+      <Location>
+        <Longitude>-0.717665</Longitude>
+        <Latitude>51.996238</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049005015266</StopPointRef>
+      <CommonName>Stadium MK</CommonName>
+      <Location>
+        <Longitude>-0.730493</Longitude>
+        <Latitude>52.008740</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049005015265</StopPointRef>
+      <CommonName>Stadium MK</CommonName>
+      <Location>
+        <Longitude>-0.730188</Longitude>
+        <Latitude>52.008728</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049000005069</StopPointRef>
+      <CommonName>Ashland Roundabout South</CommonName>
+      <Location>
+        <Longitude>-0.732086</Longitude>
+        <Latitude>52.015285</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049005005267</StopPointRef>
+      <CommonName>Ashland Roundabout North</CommonName>
+      <Location>
+        <Longitude>-0.732742</Longitude>
+        <Latitude>52.016812</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049004995268</StopPointRef>
+      <CommonName>Dodkin</CommonName>
+      <Location>
+        <Longitude>-0.735090</Longitude>
+        <Latitude>52.019336</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049004625269</StopPointRef>
+      <CommonName>Coffee Hall Roundabout South</CommonName>
+      <Location>
+        <Longitude>-0.738189</Longitude>
+        <Latitude>52.021078</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049000005098</StopPointRef>
+      <CommonName>Ashland Roundabout South</CommonName>
+      <Location>
+        <Longitude>-0.731896</Longitude>
+        <Latitude>52.015310</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049005005264</StopPointRef>
+      <CommonName>Ashland Roundabout North</CommonName>
+      <Location>
+        <Longitude>-0.732536</Longitude>
+        <Latitude>52.016899</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049004625253</StopPointRef>
+      <CommonName>Coffee Hall Roundabout North</CommonName>
+      <Location>
+        <Longitude>-0.740163</Longitude>
+        <Latitude>52.022394</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049004615254</StopPointRef>
+      <CommonName>Golden Drive</CommonName>
+      <Location>
+        <Longitude>-0.742769</Longitude>
+        <Latitude>52.027690</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049004995263</StopPointRef>
+      <CommonName>Dodkin</CommonName>
+      <Location>
+        <Longitude>-0.734884</Longitude>
+        <Latitude>52.019415</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049004625262</StopPointRef>
+      <CommonName>Coffee Hall Roundabout South</CommonName>
+      <Location>
+        <Longitude>-0.737982</Longitude>
+        <Latitude>52.021166</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049004305520</StopPointRef>
+      <CommonName>Eaglestone Roundabout North</CommonName>
+      <Location>
+        <Longitude>-0.746815</Longitude>
+        <Latitude>52.032067</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049004295521</StopPointRef>
+      <CommonName>Jubilee Wood School</CommonName>
+      <Location>
+        <Longitude>-0.749845</Longitude>
+        <Latitude>52.033745</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049004625261</StopPointRef>
+      <CommonName>Coffee Hall Roundabout North</CommonName>
+      <Location>
+        <Longitude>-0.740792</Longitude>
+        <Latitude>52.023354</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049004295522</StopPointRef>
+      <CommonName>South Saxon Roundabout South</CommonName>
+      <Location>
+        <Longitude>-0.754401</Longitude>
+        <Latitude>52.036077</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049003030942</StopPointRef>
+      <CommonName>The Point</CommonName>
+      <Location>
+        <Longitude>-0.755994</Longitude>
+        <Latitude>52.042253</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049004615260</StopPointRef>
+      <CommonName>Golden Drive</CommonName>
+      <Location>
+        <Longitude>-0.742603</Longitude>
+        <Latitude>52.027886</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049004305259</StopPointRef>
+      <CommonName>Eaglestone Roundabout South</CommonName>
+      <Location>
+        <Longitude>-0.744865</Longitude>
+        <Latitude>52.030905</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049004295528</StopPointRef>
+      <CommonName>Jubilee Wood School</CommonName>
+      <Location>
+        <Longitude>-0.751464</Longitude>
+        <Latitude>52.034733</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>049004295527</StopPointRef>
+      <CommonName>South Saxon Roundabout South</CommonName>
+      <Location>
+        <Longitude>-0.754032</Longitude>
+        <Latitude>52.036235</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+  </StopPoints>
+  <RouteSections>
+    <RouteSection id="rsf_0000">
+      <RouteLink id="rl_0000_1">
+        <From>
+          <StopPointRef>049003030942</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>049004295527</StopPointRef>
+        </To>
+      </RouteLink>
+      <RouteLink id="rl_0000_2">
+        <From>
+          <StopPointRef>049004295527</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>049004295528</StopPointRef>
+        </To>
+      </RouteLink>
+      <RouteLink id="rl_0000_3">
+        <From>
+          <StopPointRef>049004295528</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>049004305259</StopPointRef>
+        </To>
+      </RouteLink>
+      <RouteLink id="rl_0000_4">
+        <From>
+          <StopPointRef>049004305259</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>049004615260</StopPointRef>
+        </To>
+      </RouteLink>
+      <RouteLink id="rl_0000_5">
+        <From>
+          <StopPointRef>049004615260</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>049004625261</StopPointRef>
+        </To>
+      </RouteLink>
+      <RouteLink id="rl_0000_6">
+        <From>
+          <StopPointRef>049004625261</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>049004625262</StopPointRef>
+        </To>
+      </RouteLink>
+      <RouteLink id="rl_0000_7">
+        <From>
+          <StopPointRef>049004625262</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>049004995263</StopPointRef>
+        </To>
+      </RouteLink>
+      <RouteLink id="rl_0000_8">
+        <From>
+          <StopPointRef>049004995263</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>049005005264</StopPointRef>
+        </To>
+      </RouteLink>
+      <RouteLink id="rl_0000_9">
+        <From>
+          <StopPointRef>049005005264</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>049000005098</StopPointRef>
+        </To>
+      </RouteLink>
+      <RouteLink id="rl_0000_10">
+        <From>
+          <StopPointRef>049000005098</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>049005015265</StopPointRef>
+        </To>
+      </RouteLink>
+      <RouteLink id="rl_0000_11">
+        <From>
+          <StopPointRef>049005015265</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>040000003974</StopPointRef>
+        </To>
+      </RouteLink>
+      <RouteLink id="rl_0000_12">
+        <From>
+          <StopPointRef>040000003974</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>040000004230</StopPointRef>
+        </To>
+      </RouteLink>
+      <RouteLink id="rl_0000_13">
+        <From>
+          <StopPointRef>040000004230</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>040000004228</StopPointRef>
+        </To>
+      </RouteLink>
+      <RouteLink id="rl_0000_14">
+        <From>
+          <StopPointRef>040000004228</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>040000004224</StopPointRef>
+        </To>
+      </RouteLink>
+      <RouteLink id="rl_0000_15">
+        <From>
+          <StopPointRef>040000004224</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>040000004222</StopPointRef>
+        </To>
+      </RouteLink>
+      <RouteLink id="rl_0000_16">
+        <From>
+          <StopPointRef>040000004222</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>040000004220</StopPointRef>
+        </To>
+      </RouteLink>
+      <RouteLink id="rl_0000_17">
+        <From>
+          <StopPointRef>040000004220</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>040000004218</StopPointRef>
+        </To>
+      </RouteLink>
+      <RouteLink id="rl_0000_18">
+        <From>
+          <StopPointRef>040000004218</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>040000004216</StopPointRef>
+        </To>
+      </RouteLink>
+      <RouteLink id="rl_0000_19">
+        <From>
+          <StopPointRef>040000004216</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>040000004214</StopPointRef>
+        </To>
+      </RouteLink>
+      <RouteLink id="rl_0000_20">
+        <From>
+          <StopPointRef>040000004214</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>040000004260</StopPointRef>
+        </To>
+      </RouteLink>
+      <RouteLink id="rl_0000_21">
+        <From>
+          <StopPointRef>040000004260</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>040000004212</StopPointRef>
+        </To>
+      </RouteLink>
+      <RouteLink id="rl_0000_22">
+        <From>
+          <StopPointRef>040000004212</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>040000004210</StopPointRef>
+        </To>
+      </RouteLink>
+      <RouteLink id="rl_0000_23">
+        <From>
+          <StopPointRef>040000004210</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>040000004208</StopPointRef>
+        </To>
+      </RouteLink>
+      <RouteLink id="rl_0000_24">
+        <From>
+          <StopPointRef>040000004208</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>040000004206</StopPointRef>
+        </To>
+      </RouteLink>
+      <RouteLink id="rl_0000_25">
+        <From>
+          <StopPointRef>040000004206</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>040000004204</StopPointRef>
+        </To>
+      </RouteLink>
+      <RouteLink id="rl_0000_26">
+        <From>
+          <StopPointRef>040000004204</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>040000004202</StopPointRef>
+        </To>
+      </RouteLink>
+      <RouteLink id="rl_0000_27">
+        <From>
+          <StopPointRef>040000004202</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>040000004796</StopPointRef>
+        </To>
+      </RouteLink>
+      <RouteLink id="rl_0000_28">
+        <From>
+          <StopPointRef>040000004796</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>040000004794</StopPointRef>
+        </To>
+      </RouteLink>
+      <RouteLink id="rl_0000_29">
+        <From>
+          <StopPointRef>040000004794</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>040000004792</StopPointRef>
+        </To>
+      </RouteLink>
+      <RouteLink id="rl_0000_30">
+        <From>
+          <StopPointRef>040000004792</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>040000004702</StopPointRef>
+        </To>
+      </RouteLink>
+      <RouteLink id="rl_0000_31">
+        <From>
+          <StopPointRef>040000004702</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>040000004908</StopPointRef>
+        </To>
+      </RouteLink>
+      <RouteLink id="rl_0000_32">
+        <From>
+          <StopPointRef>040000004908</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>040000004914</StopPointRef>
+        </To>
+      </RouteLink>
+      <RouteLink id="rl_0000_33">
+        <From>
+          <StopPointRef>040000004914</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>040000004659</StopPointRef>
+        </To>
+      </RouteLink>
+    </RouteSection>
+  </RouteSections>
+  <Routes>
+    <Route id="rt_0000">
+      <Description>No route description available</Description>
+      <RouteSectionRef>rsf_0000</RouteSectionRef>
+    </Route>
+  </Routes>
+  <JourneyPatternSections>
+    <JourneyPatternSection id="js_1">
+      <JourneyPatternTimingLink id="jptl_1">
+        <From SequenceNumber="1">
+          <Activity>pickUp</Activity>
+          <StopPointRef>049003030942</StopPointRef>
+          <TimingStatus>principalTimingPoint</TimingStatus>
+        </From>
+        <To SequenceNumber="2">
+          <StopPointRef>049004295527</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </To>
+        <RouteLinkRef>rl_0000_1</RouteLinkRef>
+        <RunTime>PT3M</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="jptl_2">
+        <From SequenceNumber="2">
+          <StopPointRef>049004295527</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </From>
+        <To SequenceNumber="3">
+          <StopPointRef>049004295528</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </To>
+        <RouteLinkRef>rl_0000_2</RouteLinkRef>
+        <RunTime>PT0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="jptl_3">
+        <From SequenceNumber="3">
+          <StopPointRef>049004295528</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </From>
+        <To SequenceNumber="4">
+          <StopPointRef>049004305259</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </To>
+        <RouteLinkRef>rl_0000_3</RouteLinkRef>
+        <RunTime>PT2M</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="jptl_4">
+        <From SequenceNumber="4">
+          <StopPointRef>049004305259</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </From>
+        <To SequenceNumber="5">
+          <StopPointRef>049004615260</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </To>
+        <RouteLinkRef>rl_0000_4</RouteLinkRef>
+        <RunTime>PT1M</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="jptl_5">
+        <From SequenceNumber="5">
+          <StopPointRef>049004615260</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </From>
+        <To SequenceNumber="6">
+          <StopPointRef>049004625261</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </To>
+        <RouteLinkRef>rl_0000_5</RouteLinkRef>
+        <RunTime>PT1M</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="jptl_6">
+        <From SequenceNumber="6">
+          <StopPointRef>049004625261</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </From>
+        <To SequenceNumber="7">
+          <StopPointRef>049004625262</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </To>
+        <RouteLinkRef>rl_0000_6</RouteLinkRef>
+        <RunTime>PT1M</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="jptl_7">
+        <From SequenceNumber="7">
+          <StopPointRef>049004625262</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </From>
+        <To SequenceNumber="8">
+          <StopPointRef>049004995263</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </To>
+        <RouteLinkRef>rl_0000_7</RouteLinkRef>
+        <RunTime>PT0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="jptl_8">
+        <From SequenceNumber="8">
+          <StopPointRef>049004995263</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </From>
+        <To SequenceNumber="9">
+          <StopPointRef>049005005264</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </To>
+        <RouteLinkRef>rl_0000_8</RouteLinkRef>
+        <RunTime>PT1M</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="jptl_9">
+        <From SequenceNumber="9">
+          <StopPointRef>049005005264</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </From>
+        <To SequenceNumber="10">
+          <StopPointRef>049000005098</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </To>
+        <RouteLinkRef>rl_0000_9</RouteLinkRef>
+        <RunTime>PT1M</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="jptl_10">
+        <From SequenceNumber="10">
+          <StopPointRef>049000005098</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </From>
+        <To SequenceNumber="11">
+          <StopPointRef>049005015265</StopPointRef>
+          <TimingStatus>principalTimingPoint</TimingStatus>
+        </To>
+        <RouteLinkRef>rl_0000_10</RouteLinkRef>
+        <RunTime>PT2M</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="jptl_11">
+        <From SequenceNumber="11">
+          <StopPointRef>049005015265</StopPointRef>
+          <TimingStatus>principalTimingPoint</TimingStatus>
+        </From>
+        <To SequenceNumber="12">
+          <StopPointRef>040000003974</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </To>
+        <RouteLinkRef>rl_0000_11</RouteLinkRef>
+        <RunTime>PT18M</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="jptl_12">
+        <From SequenceNumber="12">
+          <StopPointRef>040000003974</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </From>
+        <To SequenceNumber="13">
+          <StopPointRef>040000004230</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </To>
+        <RouteLinkRef>rl_0000_12</RouteLinkRef>
+        <RunTime>PT1M</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="jptl_13">
+        <From SequenceNumber="13">
+          <StopPointRef>040000004230</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </From>
+        <To SequenceNumber="14">
+          <StopPointRef>040000004228</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </To>
+        <RouteLinkRef>rl_0000_13</RouteLinkRef>
+        <RunTime>PT0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="jptl_14">
+        <From SequenceNumber="14">
+          <StopPointRef>040000004228</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </From>
+        <To SequenceNumber="15">
+          <StopPointRef>040000004224</StopPointRef>
+          <TimingStatus>principalTimingPoint</TimingStatus>
+        </To>
+        <RouteLinkRef>rl_0000_14</RouteLinkRef>
+        <RunTime>PT1M</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="jptl_15">
+        <From SequenceNumber="15">
+          <StopPointRef>040000004224</StopPointRef>
+          <TimingStatus>principalTimingPoint</TimingStatus>
+        </From>
+        <To SequenceNumber="16">
+          <StopPointRef>040000004222</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </To>
+        <RouteLinkRef>rl_0000_15</RouteLinkRef>
+        <RunTime>PT0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="jptl_16">
+        <From SequenceNumber="16">
+          <StopPointRef>040000004222</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </From>
+        <To SequenceNumber="17">
+          <StopPointRef>040000004220</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </To>
+        <RouteLinkRef>rl_0000_16</RouteLinkRef>
+        <RunTime>PT0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="jptl_17">
+        <From SequenceNumber="17">
+          <StopPointRef>040000004220</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </From>
+        <To SequenceNumber="18">
+          <StopPointRef>040000004218</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </To>
+        <RouteLinkRef>rl_0000_17</RouteLinkRef>
+        <RunTime>PT1M</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="jptl_18">
+        <From SequenceNumber="18">
+          <StopPointRef>040000004218</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </From>
+        <To SequenceNumber="19">
+          <StopPointRef>040000004216</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </To>
+        <RouteLinkRef>rl_0000_18</RouteLinkRef>
+        <RunTime>PT3M</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="jptl_19">
+        <From SequenceNumber="19">
+          <StopPointRef>040000004216</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </From>
+        <To SequenceNumber="20">
+          <StopPointRef>040000004214</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </To>
+        <RouteLinkRef>rl_0000_19</RouteLinkRef>
+        <RunTime>PT3M</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="jptl_20">
+        <From SequenceNumber="20">
+          <StopPointRef>040000004214</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </From>
+        <To SequenceNumber="21">
+          <StopPointRef>040000004260</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </To>
+        <RouteLinkRef>rl_0000_20</RouteLinkRef>
+        <RunTime>PT1M</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="jptl_21">
+        <From SequenceNumber="21">
+          <StopPointRef>040000004260</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </From>
+        <To SequenceNumber="22">
+          <StopPointRef>040000004212</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </To>
+        <RouteLinkRef>rl_0000_21</RouteLinkRef>
+        <RunTime>PT1M</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="jptl_22">
+        <From SequenceNumber="22">
+          <StopPointRef>040000004212</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </From>
+        <To SequenceNumber="23">
+          <StopPointRef>040000004210</StopPointRef>
+          <TimingStatus>principalTimingPoint</TimingStatus>
+        </To>
+        <RouteLinkRef>rl_0000_22</RouteLinkRef>
+        <RunTime>PT1M</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="jptl_23">
+        <From SequenceNumber="23">
+          <StopPointRef>040000004210</StopPointRef>
+          <TimingStatus>principalTimingPoint</TimingStatus>
+        </From>
+        <To SequenceNumber="24">
+          <StopPointRef>040000004208</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </To>
+        <RouteLinkRef>rl_0000_23</RouteLinkRef>
+        <RunTime>PT0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="jptl_24">
+        <From SequenceNumber="24">
+          <StopPointRef>040000004208</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </From>
+        <To SequenceNumber="25">
+          <StopPointRef>040000004206</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </To>
+        <RouteLinkRef>rl_0000_24</RouteLinkRef>
+        <RunTime>PT2M</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="jptl_25">
+        <From SequenceNumber="25">
+          <StopPointRef>040000004206</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </From>
+        <To SequenceNumber="26">
+          <StopPointRef>040000004204</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </To>
+        <RouteLinkRef>rl_0000_25</RouteLinkRef>
+        <RunTime>PT0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="jptl_26">
+        <From SequenceNumber="26">
+          <StopPointRef>040000004204</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </From>
+        <To SequenceNumber="27">
+          <StopPointRef>040000004202</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </To>
+        <RouteLinkRef>rl_0000_26</RouteLinkRef>
+        <RunTime>PT2M</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="jptl_27">
+        <From SequenceNumber="27">
+          <StopPointRef>040000004202</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </From>
+        <To SequenceNumber="28">
+          <StopPointRef>040000004796</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </To>
+        <RouteLinkRef>rl_0000_27</RouteLinkRef>
+        <RunTime>PT0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="jptl_28">
+        <From SequenceNumber="28">
+          <StopPointRef>040000004796</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </From>
+        <To SequenceNumber="29">
+          <StopPointRef>040000004794</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </To>
+        <RouteLinkRef>rl_0000_28</RouteLinkRef>
+        <RunTime>PT1M</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="jptl_29">
+        <From SequenceNumber="29">
+          <StopPointRef>040000004794</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </From>
+        <To SequenceNumber="30">
+          <StopPointRef>040000004792</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </To>
+        <RouteLinkRef>rl_0000_29</RouteLinkRef>
+        <RunTime>PT1M</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="jptl_30">
+        <From SequenceNumber="30">
+          <StopPointRef>040000004792</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </From>
+        <To SequenceNumber="31">
+          <StopPointRef>040000004702</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </To>
+        <RouteLinkRef>rl_0000_30</RouteLinkRef>
+        <RunTime>PT0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="jptl_31">
+        <From SequenceNumber="31">
+          <StopPointRef>040000004702</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </From>
+        <To SequenceNumber="32">
+          <StopPointRef>040000004908</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </To>
+        <RouteLinkRef>rl_0000_31</RouteLinkRef>
+        <RunTime>PT1M</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="jptl_32">
+        <From SequenceNumber="32">
+          <StopPointRef>040000004908</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </From>
+        <To SequenceNumber="33">
+          <StopPointRef>040000004914</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </To>
+        <RouteLinkRef>rl_0000_32</RouteLinkRef>
+        <RunTime>PT1M</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="jptl_33">
+        <From SequenceNumber="33">
+          <StopPointRef>040000004914</StopPointRef>
+          <TimingStatus>otherPoint</TimingStatus>
+        </From>
+        <To SequenceNumber="34">
+          <Activity>setDown</Activity>
+          <StopPointRef>040000004659</StopPointRef>
+          <TimingStatus>principalTimingPoint</TimingStatus>
+        </To>
+        <RouteLinkRef>rl_0000_33</RouteLinkRef>
+        <RunTime>PT1M</RunTime>
+      </JourneyPatternTimingLink>
+    </JourneyPatternSection>
+  </JourneyPatternSections>
+  <Operators>
+    <Operator id="tkt_oid">
+      <NationalOperatorCode>RRTR</NationalOperatorCode>
+      <OperatorCode>RRTR</OperatorCode>
+      <OperatorShortName>Red Rose Travel</OperatorShortName>
+      <LicenceNumber>PF0001493</LicenceNumber>
+    </Operator>
+  </Operators>
+  <Services>
+    <Service>
+      <ServiceCode>PF0001493:139</ServiceCode>
+      <Lines>
+        <Line id="RRTR:PF0001493:139:100">
+          <LineName>100</LineName>
+          <OutboundDescription>
+            <Description>Aylesbury to Wing - Milton Keynes</Description>
+          </OutboundDescription>
+          <InboundDescription>
+            <Description>Wing - Milton Keynes to Aylesbury</Description>
+          </InboundDescription>
+        </Line>
+      </Lines>
+      <OperatingPeriod>
+        <StartDate>2025-11-03</StartDate>
+      </OperatingPeriod>
+      <OperatingProfile>
+        <RegularDayType>
+          <HolidaysOnly />
+        </RegularDayType>
+        <BankHolidayOperation>
+          <DaysOfOperation>
+            <NewYearsEve />
+          </DaysOfOperation>
+          <DaysOfNonOperation>
+            <ChristmasDay />
+            <BoxingDay />
+            <GoodFriday />
+            <NewYearsDay />
+            <LateSummerBankHolidayNotScotland />
+            <MayDay />
+            <EasterMonday />
+            <SpringBank />
+            <ChristmasDayHoliday />
+            <BoxingDayHoliday />
+            <NewYearsDayHoliday />
+            <ChristmasEve />
+          </DaysOfNonOperation>
+        </BankHolidayOperation>
+      </OperatingProfile>
+      <RegisteredOperatorRef>tkt_oid</RegisteredOperatorRef>
+      <PublicUse>true</PublicUse>
+      <StandardService>
+        <Origin>Aylesbury</Origin>
+        <Destination>Wing - Milton Keynes</Destination>
+        <JourneyPattern id="jp_1">
+          <DestinationDisplay>Aylesbury Bus Stn</DestinationDisplay>
+          <OperatorRef>tkt_oid</OperatorRef>
+          <Direction>inbound</Direction>
+          <RouteRef>rt_0000</RouteRef>
+          <JourneyPatternSectionRefs>js_1</JourneyPatternSectionRefs>
+        </JourneyPattern>
+      </StandardService>
+    </Service>
+  </Services>
+  <VehicleJourneys>
+    <VehicleJourney>
+      <OperatorRef>tkt_oid</OperatorRef>
+      <Operational>
+        <TicketMachine>
+          <JourneyCode>1910</JourneyCode>
+        </TicketMachine>
+      </Operational>
+      <VehicleJourneyCode>vj_1</VehicleJourneyCode>
+      <ServiceRef>PF0001493:139</ServiceRef>
+      <LineRef>RRTR:PF0001493:139:100</LineRef>
+      <JourneyPatternRef>jp_1</JourneyPatternRef>
+      <DepartureTime>19:10:00</DepartureTime>
+    </VehicleJourney>
+  </VehicleJourneys>
+</TransXChange>

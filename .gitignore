@@ -1,7 +1,14 @@
 # Generated Output
 Falcon_Buses_Master_Dataset.csv
-*.csv
 
+
+# Parsed data artifacts (keep .csv)
+parsed_data/**/_SUCCESS
+parsed_data/**/*.crc
+parsed_data_new/**/_SUCCESS
+parsed_data_new/**/*.crc
+new_parsed_data/**/_SUCCESS
+new_parsed_data/**/*.crc
 # Jupyter
 .ipynb_checkpoints/
 **/.ipynb_checkpoints/

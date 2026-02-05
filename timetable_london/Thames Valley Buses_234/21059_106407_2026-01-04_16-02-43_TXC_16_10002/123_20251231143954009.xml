@@ -1,0 +1,1842 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TransXChange xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xsi:schemaLocation="http://www.transxchange.org.uk/ http://www.transxchange.org.uk/schema/2.1/TransXChange_general.xsd" CreationDateTime="2025-11-10T11:22:49Z" ModificationDateTime="2025-12-31T14:39:53Z" Modification="revise" RevisionNumber="10" FileName="123_20251231143954009.xml" SchemaVersion="2.4" RegistrationDocument="false" xmlns="http://www.transxchange.org.uk/">
+  <StopPoints>
+    <AnnotatedStopPointRef>
+      <StopPointRef>035075400001</StopPointRef>
+      <CommonName>Wokingham Town Centre, Broad Street</CommonName>
+      <Indicator>E-bound</Indicator>
+      <LocalityName>Wokingham Town Centre</LocalityName>
+      <Location id="L1">
+        <Longitude>-0.8350116756</Longitude>
+        <Latitude>51.4110989338</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>035075400002</StopPointRef>
+      <CommonName>Wokingham Town Centre, Broad Street</CommonName>
+      <Indicator>Stop A</Indicator>
+      <LocalityName>Wokingham Town Centre</LocalityName>
+      <Location id="L2">
+        <Longitude>-0.8353293008</Longitude>
+        <Latitude>51.4110481378</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>035075400003</StopPointRef>
+      <CommonName>Wokingham Town Centre, Broad Street</CommonName>
+      <Indicator>Stop B</Indicator>
+      <LocalityName>Wokingham Town Centre</LocalityName>
+      <Location id="L3">
+        <Longitude>-0.8353858882</Longitude>
+        <Latitude>51.4110846681</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>035079240001</StopPointRef>
+      <CommonName>Woosehill, Dorset Way</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Woosehill</LocalityName>
+      <Location id="L4">
+        <Longitude>-0.8647461232</Longitude>
+        <Latitude>51.4111388841</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>035079260001</StopPointRef>
+      <CommonName>Woosehill, Heron Road</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Woosehill</LocalityName>
+      <Location id="L5">
+        <Longitude>-0.8608770736</Longitude>
+        <Latitude>51.4123422466</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>035079260002</StopPointRef>
+      <CommonName>Woosehill, Heron Road</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Woosehill</LocalityName>
+      <Location id="L6">
+        <Longitude>-0.8612537459</Longitude>
+        <Latitude>51.4122290103</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>035075360001</StopPointRef>
+      <CommonName>Wokingham, Holt Lane</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Wokingham</LocalityName>
+      <Location id="L7">
+        <Longitude>-0.8430050358</Longitude>
+        <Latitude>51.4145680837</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>035075360002</StopPointRef>
+      <CommonName>Wokingham, Holt Lane</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Wokingham</LocalityName>
+      <Location id="L8">
+        <Longitude>-0.8440746482</Longitude>
+        <Latitude>51.4149203313</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>035079300001</StopPointRef>
+      <CommonName>Woosehill, Morrisons</CommonName>
+      <Indicator>Adj</Indicator>
+      <LocalityName>Woosehill</LocalityName>
+      <Location id="L9">
+        <Longitude>-0.8563743993</Longitude>
+        <Latitude>51.4141507577</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>035079300002</StopPointRef>
+      <CommonName>Woosehill, Morrisons</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Woosehill</LocalityName>
+      <Location id="L10">
+        <Longitude>-0.8569573265</Longitude>
+        <Latitude>51.4144172107</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>035079280002</StopPointRef>
+      <CommonName>Woosehill, Northway</CommonName>
+      <Indicator>NE-bound</Indicator>
+      <LocalityName>Woosehill</LocalityName>
+      <Location id="L11">
+        <Longitude>-0.8591828659</Longitude>
+        <Latitude>51.4133958186</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>035075340002</StopPointRef>
+      <CommonName>Wokingham, Oxford Road</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Wokingham</LocalityName>
+      <Location id="L12">
+        <Longitude>-0.8490448663</Longitude>
+        <Latitude>51.4168485605</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>035075340001</StopPointRef>
+      <CommonName>Wokingham, Oxford Road</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Wokingham</LocalityName>
+      <Location id="L13">
+        <Longitude>-0.8475182713</Longitude>
+        <Latitude>51.4163659791</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>035075380001</StopPointRef>
+      <CommonName>Wokingham, Shute End</CommonName>
+      <Indicator>on</Indicator>
+      <LocalityName>Wokingham</LocalityName>
+      <Location id="L14">
+        <Longitude>-0.8401533771</Longitude>
+        <Latitude>51.4130382402</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>035075380002</StopPointRef>
+      <CommonName>Wokingham, Shute End</CommonName>
+      <Indicator>W-bound</Indicator>
+      <LocalityName>Wokingham</LocalityName>
+      <Location id="L15">
+        <Longitude>-0.8395913138</Longitude>
+        <Latitude>51.4125201335</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>035059890002</StopPointRef>
+      <CommonName>Wokingham, Wokingham Station Interchange</CommonName>
+      <Indicator>Stop 2</Indicator>
+      <LocalityName>Wokingham</LocalityName>
+      <Location id="L16">
+        <Longitude>-0.8431190338</Longitude>
+        <Latitude>51.4123302003</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+  </StopPoints>
+  <RouteSections>
+    <RouteSection id="RS23309">
+      <RouteLink id="RL23309_1392">
+        <From>
+          <StopPointRef>035059890002</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035075360002</StopPointRef>
+        </To>
+        <Distance>498</Distance>
+      </RouteLink>
+      <RouteLink id="RL23309_595">
+        <From>
+          <StopPointRef>035075360002</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035075340002</StopPointRef>
+        </To>
+        <Distance>407</Distance>
+      </RouteLink>
+      <RouteLink id="RL23309_869">
+        <From>
+          <StopPointRef>035075340002</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035079300001</StopPointRef>
+        </To>
+        <Distance>787</Distance>
+      </RouteLink>
+      <RouteLink id="RL23309_806">
+        <From>
+          <StopPointRef>035079300001</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035079260001</StopPointRef>
+        </To>
+        <Distance>375</Distance>
+      </RouteLink>
+      <RouteLink id="RL23309_550">
+        <From>
+          <StopPointRef>035079260001</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035079240001</StopPointRef>
+        </To>
+        <Distance>306</Distance>
+      </RouteLink>
+    </RouteSection>
+    <RouteSection id="RS23310">
+      <RouteLink id="RL23310_160">
+        <From>
+          <StopPointRef>035075400003</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035075380002</StopPointRef>
+        </To>
+        <Distance>337</Distance>
+      </RouteLink>
+      <RouteLink id="RL23310_1064">
+        <From>
+          <StopPointRef>035075380002</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035059890002</StopPointRef>
+        </To>
+        <Distance>339</Distance>
+      </RouteLink>
+      <RouteLink id="RL23310_1392">
+        <From>
+          <StopPointRef>035059890002</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035075360002</StopPointRef>
+        </To>
+        <Distance>498</Distance>
+      </RouteLink>
+      <RouteLink id="RL23310_595">
+        <From>
+          <StopPointRef>035075360002</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035075340002</StopPointRef>
+        </To>
+        <Distance>407</Distance>
+      </RouteLink>
+      <RouteLink id="RL23310_869">
+        <From>
+          <StopPointRef>035075340002</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035079300001</StopPointRef>
+        </To>
+        <Distance>787</Distance>
+      </RouteLink>
+      <RouteLink id="RL23310_806">
+        <From>
+          <StopPointRef>035079300001</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035079260001</StopPointRef>
+        </To>
+        <Distance>375</Distance>
+      </RouteLink>
+      <RouteLink id="RL23310_550">
+        <From>
+          <StopPointRef>035079260001</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035079240001</StopPointRef>
+        </To>
+        <Distance>306</Distance>
+      </RouteLink>
+    </RouteSection>
+    <RouteSection id="RS23311">
+      <RouteLink id="RL23311_361">
+        <From>
+          <StopPointRef>035079240001</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035079260002</StopPointRef>
+        </To>
+        <Distance>531</Distance>
+      </RouteLink>
+      <RouteLink id="RL23311_551">
+        <From>
+          <StopPointRef>035079260002</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035079280002</StopPointRef>
+        </To>
+        <Distance>193</Distance>
+      </RouteLink>
+      <RouteLink id="RL23311_843">
+        <From>
+          <StopPointRef>035079280002</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035079300002</StopPointRef>
+        </To>
+        <Distance>191</Distance>
+      </RouteLink>
+      <RouteLink id="RL23311_807">
+        <From>
+          <StopPointRef>035079300002</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035075340001</StopPointRef>
+        </To>
+        <Distance>933</Distance>
+      </RouteLink>
+      <RouteLink id="RL23311_870">
+        <From>
+          <StopPointRef>035075340001</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035075360001</StopPointRef>
+        </To>
+        <Distance>371</Distance>
+      </RouteLink>
+      <RouteLink id="RL23311_594">
+        <From>
+          <StopPointRef>035075360001</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035059890002</StopPointRef>
+        </To>
+        <Distance>268</Distance>
+      </RouteLink>
+      <RouteLink id="RL23311_1392">
+        <From>
+          <StopPointRef>035059890002</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035075380001</StopPointRef>
+        </To>
+        <Distance>419</Distance>
+      </RouteLink>
+      <RouteLink id="RL23311_1063">
+        <From>
+          <StopPointRef>035075380001</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035075400001</StopPointRef>
+        </To>
+        <Distance>425</Distance>
+      </RouteLink>
+    </RouteSection>
+    <RouteSection id="RS23312">
+      <RouteLink id="RL23312_361">
+        <From>
+          <StopPointRef>035079240001</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035079260002</StopPointRef>
+        </To>
+        <Distance>531</Distance>
+      </RouteLink>
+      <RouteLink id="RL23312_551">
+        <From>
+          <StopPointRef>035079260002</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035079280002</StopPointRef>
+        </To>
+        <Distance>193</Distance>
+      </RouteLink>
+      <RouteLink id="RL23312_843">
+        <From>
+          <StopPointRef>035079280002</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035079300002</StopPointRef>
+        </To>
+        <Distance>191</Distance>
+      </RouteLink>
+      <RouteLink id="RL23312_807">
+        <From>
+          <StopPointRef>035079300002</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035075340001</StopPointRef>
+        </To>
+        <Distance>933</Distance>
+      </RouteLink>
+      <RouteLink id="RL23312_870">
+        <From>
+          <StopPointRef>035075340001</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035075360001</StopPointRef>
+        </To>
+        <Distance>371</Distance>
+      </RouteLink>
+      <RouteLink id="RL23312_594">
+        <From>
+          <StopPointRef>035075360001</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035059890002</StopPointRef>
+        </To>
+        <Distance>268</Distance>
+      </RouteLink>
+      <RouteLink id="RL23312_1392">
+        <From>
+          <StopPointRef>035059890002</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035075380001</StopPointRef>
+        </To>
+        <Distance>419</Distance>
+      </RouteLink>
+      <RouteLink id="RL23312_1063">
+        <From>
+          <StopPointRef>035075380001</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035075400001</StopPointRef>
+        </To>
+        <Distance>425</Distance>
+      </RouteLink>
+    </RouteSection>
+    <RouteSection id="RS23313">
+      <RouteLink id="RL23313_361">
+        <From>
+          <StopPointRef>035079240001</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035079260002</StopPointRef>
+        </To>
+        <Distance>531</Distance>
+      </RouteLink>
+      <RouteLink id="RL23313_551">
+        <From>
+          <StopPointRef>035079260002</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035079280002</StopPointRef>
+        </To>
+        <Distance>193</Distance>
+      </RouteLink>
+      <RouteLink id="RL23313_843">
+        <From>
+          <StopPointRef>035079280002</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035079300002</StopPointRef>
+        </To>
+        <Distance>191</Distance>
+      </RouteLink>
+      <RouteLink id="RL23313_807">
+        <From>
+          <StopPointRef>035079300002</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035075340001</StopPointRef>
+        </To>
+        <Distance>933</Distance>
+      </RouteLink>
+      <RouteLink id="RL23313_870">
+        <From>
+          <StopPointRef>035075340001</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035075360001</StopPointRef>
+        </To>
+        <Distance>371</Distance>
+      </RouteLink>
+      <RouteLink id="RL23313_594">
+        <From>
+          <StopPointRef>035075360001</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>035059890002</StopPointRef>
+        </To>
+        <Distance>268</Distance>
+      </RouteLink>
+    </RouteSection>
+  </RouteSections>
+  <Routes>
+    <Route id="RT23309">
+      <Description>Wokingham Town Centre - Woosehill</Description>
+      <RouteSectionRef>RS23309</RouteSectionRef>
+    </Route>
+    <Route id="RT23310">
+      <Description>Wokingham Town Centre - Woosehill</Description>
+      <RouteSectionRef>RS23310</RouteSectionRef>
+    </Route>
+    <Route id="RT23311">
+      <Description>Wokingham Town Centre - Woosehill</Description>
+      <RouteSectionRef>RS23311</RouteSectionRef>
+    </Route>
+    <Route id="RT23312">
+      <Description>Wokingham Town Centre - Woosehill</Description>
+      <RouteSectionRef>RS23312</RouteSectionRef>
+    </Route>
+    <Route id="RT23313">
+      <Description>Wokingham Town Centre - Woosehill</Description>
+      <RouteSectionRef>RS23313</RouteSectionRef>
+    </Route>
+  </Routes>
+  <JourneyPatternSections>
+    <JourneyPatternSection id="JPS23309">
+      <JourneyPatternTimingLink id="JPTL23309_1392">
+        <From SequenceNumber="1">
+          <Activity>pickUp</Activity>
+          <DynamicDestinationDisplay>Woosehill</DynamicDestinationDisplay>
+          <StopPointRef>035059890002</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="2">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Woosehill</DynamicDestinationDisplay>
+          <StopPointRef>035075360002</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23309_1392</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23309_595">
+        <From SequenceNumber="2">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Woosehill</DynamicDestinationDisplay>
+          <StopPointRef>035075360002</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="3">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Woosehill</DynamicDestinationDisplay>
+          <StopPointRef>035075340002</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23309_595</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23309_869">
+        <From SequenceNumber="3">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Woosehill</DynamicDestinationDisplay>
+          <StopPointRef>035075340002</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="4">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Woosehill</DynamicDestinationDisplay>
+          <StopPointRef>035079300001</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23309_869</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23309_806">
+        <From SequenceNumber="4">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Woosehill</DynamicDestinationDisplay>
+          <StopPointRef>035079300001</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="5">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Woosehill</DynamicDestinationDisplay>
+          <StopPointRef>035079260001</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23309_806</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23309_550">
+        <From SequenceNumber="5">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Woosehill</DynamicDestinationDisplay>
+          <StopPointRef>035079260001</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="6">
+          <Activity>setDown</Activity>
+          <DynamicDestinationDisplay>Woosehill</DynamicDestinationDisplay>
+          <StopPointRef>035079240001</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23309_550</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+    </JourneyPatternSection>
+    <JourneyPatternSection id="JPS23310">
+      <JourneyPatternTimingLink id="JPTL23310_160">
+        <From SequenceNumber="1">
+          <Activity>pickUp</Activity>
+          <DynamicDestinationDisplay>Woosehill</DynamicDestinationDisplay>
+          <StopPointRef>035075400003</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="2">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Woosehill</DynamicDestinationDisplay>
+          <StopPointRef>035075380002</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23310_160</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23310_1064">
+        <From SequenceNumber="2">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Woosehill</DynamicDestinationDisplay>
+          <StopPointRef>035075380002</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="3">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Woosehill</DynamicDestinationDisplay>
+          <StopPointRef>035059890002</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23310_1064</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23310_1392">
+        <From SequenceNumber="3">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Woosehill</DynamicDestinationDisplay>
+          <StopPointRef>035059890002</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="4">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Woosehill</DynamicDestinationDisplay>
+          <StopPointRef>035075360002</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23310_1392</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23310_595">
+        <From SequenceNumber="4">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Woosehill</DynamicDestinationDisplay>
+          <StopPointRef>035075360002</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="5">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Woosehill</DynamicDestinationDisplay>
+          <StopPointRef>035075340002</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23310_595</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23310_869">
+        <From SequenceNumber="5">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Woosehill</DynamicDestinationDisplay>
+          <StopPointRef>035075340002</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="6">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Woosehill</DynamicDestinationDisplay>
+          <StopPointRef>035079300001</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23310_869</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23310_806">
+        <From SequenceNumber="6">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Woosehill</DynamicDestinationDisplay>
+          <StopPointRef>035079300001</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="7">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Woosehill</DynamicDestinationDisplay>
+          <StopPointRef>035079260001</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23310_806</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23310_550">
+        <From SequenceNumber="7">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Woosehill</DynamicDestinationDisplay>
+          <StopPointRef>035079260001</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="8">
+          <Activity>setDown</Activity>
+          <DynamicDestinationDisplay>Woosehill</DynamicDestinationDisplay>
+          <StopPointRef>035079240001</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23310_550</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+    </JourneyPatternSection>
+    <JourneyPatternSection id="JPS23311">
+      <JourneyPatternTimingLink id="JPTL23311_361">
+        <From SequenceNumber="1">
+          <Activity>pickUp</Activity>
+          <DynamicDestinationDisplay>Wokingham</DynamicDestinationDisplay>
+          <StopPointRef>035079240001</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="2">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham</DynamicDestinationDisplay>
+          <StopPointRef>035079260002</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23311_361</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23311_551">
+        <From SequenceNumber="2">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham</DynamicDestinationDisplay>
+          <StopPointRef>035079260002</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="3">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham</DynamicDestinationDisplay>
+          <StopPointRef>035079280002</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23311_551</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23311_843">
+        <From SequenceNumber="3">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham</DynamicDestinationDisplay>
+          <StopPointRef>035079280002</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="4">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham</DynamicDestinationDisplay>
+          <StopPointRef>035079300002</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23311_843</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23311_807">
+        <From SequenceNumber="4">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham</DynamicDestinationDisplay>
+          <StopPointRef>035079300002</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="5">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham</DynamicDestinationDisplay>
+          <StopPointRef>035075340001</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23311_807</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23311_870">
+        <From SequenceNumber="5">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham</DynamicDestinationDisplay>
+          <StopPointRef>035075340001</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="6">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham</DynamicDestinationDisplay>
+          <StopPointRef>035075360001</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23311_870</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23311_594">
+        <From SequenceNumber="6">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham</DynamicDestinationDisplay>
+          <StopPointRef>035075360001</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="7">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham</DynamicDestinationDisplay>
+          <StopPointRef>035059890002</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23311_594</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23311_1392">
+        <From SequenceNumber="7">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham</DynamicDestinationDisplay>
+          <StopPointRef>035059890002</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="8">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham</DynamicDestinationDisplay>
+          <StopPointRef>035075380001</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23311_1392</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23311_1063">
+        <From SequenceNumber="8">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham</DynamicDestinationDisplay>
+          <StopPointRef>035075380001</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="9">
+          <Activity>setDown</Activity>
+          <DynamicDestinationDisplay>Wokingham</DynamicDestinationDisplay>
+          <StopPointRef>035075400001</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23311_1063</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+    </JourneyPatternSection>
+    <JourneyPatternSection id="JPS23312">
+      <JourneyPatternTimingLink id="JPTL23312_361">
+        <From SequenceNumber="1">
+          <Activity>pickUp</Activity>
+          <DynamicDestinationDisplay>Wokingham</DynamicDestinationDisplay>
+          <StopPointRef>035079240001</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="2">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham</DynamicDestinationDisplay>
+          <StopPointRef>035079260002</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23312_361</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23312_551">
+        <From SequenceNumber="2">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham</DynamicDestinationDisplay>
+          <StopPointRef>035079260002</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="3">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham</DynamicDestinationDisplay>
+          <StopPointRef>035079280002</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23312_551</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23312_843">
+        <From SequenceNumber="3">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham</DynamicDestinationDisplay>
+          <StopPointRef>035079280002</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="4">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham</DynamicDestinationDisplay>
+          <StopPointRef>035079300002</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23312_843</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23312_807">
+        <From SequenceNumber="4">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham</DynamicDestinationDisplay>
+          <StopPointRef>035079300002</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="5">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham</DynamicDestinationDisplay>
+          <StopPointRef>035075340001</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23312_807</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23312_870">
+        <From SequenceNumber="5">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham</DynamicDestinationDisplay>
+          <StopPointRef>035075340001</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="6">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham</DynamicDestinationDisplay>
+          <StopPointRef>035075360001</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23312_870</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23312_594">
+        <From SequenceNumber="6">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham</DynamicDestinationDisplay>
+          <StopPointRef>035075360001</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="7">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham</DynamicDestinationDisplay>
+          <StopPointRef>035059890002</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23312_594</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23312_1392">
+        <From SequenceNumber="7">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham</DynamicDestinationDisplay>
+          <StopPointRef>035059890002</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="8">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham</DynamicDestinationDisplay>
+          <StopPointRef>035075380001</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23312_1392</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23312_1063">
+        <From SequenceNumber="8">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham</DynamicDestinationDisplay>
+          <StopPointRef>035075380001</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="9">
+          <Activity>setDown</Activity>
+          <DynamicDestinationDisplay>Wokingham</DynamicDestinationDisplay>
+          <StopPointRef>035075400001</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23312_1063</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+    </JourneyPatternSection>
+    <JourneyPatternSection id="JPS23313">
+      <JourneyPatternTimingLink id="JPTL23313_361">
+        <From SequenceNumber="1">
+          <Activity>pickUp</Activity>
+          <DynamicDestinationDisplay>Wokingham Stn</DynamicDestinationDisplay>
+          <StopPointRef>035079240001</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="2">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham Stn</DynamicDestinationDisplay>
+          <StopPointRef>035079260002</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23313_361</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23313_551">
+        <From SequenceNumber="2">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham Stn</DynamicDestinationDisplay>
+          <StopPointRef>035079260002</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="3">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham Stn</DynamicDestinationDisplay>
+          <StopPointRef>035079280002</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23313_551</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23313_843">
+        <From SequenceNumber="3">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham Stn</DynamicDestinationDisplay>
+          <StopPointRef>035079280002</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="4">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham Stn</DynamicDestinationDisplay>
+          <StopPointRef>035079300002</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23313_843</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23313_807">
+        <From SequenceNumber="4">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham Stn</DynamicDestinationDisplay>
+          <StopPointRef>035079300002</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="5">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham Stn</DynamicDestinationDisplay>
+          <StopPointRef>035075340001</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23313_807</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23313_870">
+        <From SequenceNumber="5">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham Stn</DynamicDestinationDisplay>
+          <StopPointRef>035075340001</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="6">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham Stn</DynamicDestinationDisplay>
+          <StopPointRef>035075360001</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23313_870</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23313_594">
+        <From SequenceNumber="6">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Wokingham Stn</DynamicDestinationDisplay>
+          <StopPointRef>035075360001</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="7">
+          <Activity>setDown</Activity>
+          <DynamicDestinationDisplay>Wokingham Stn</DynamicDestinationDisplay>
+          <StopPointRef>035059890002</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23313_594</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+    </JourneyPatternSection>
+  </JourneyPatternSections>
+  <Operators>
+    <Operator id="OP93">
+      <NationalOperatorCode>CTNY</NationalOperatorCode>
+      <OperatorShortName>Thames Valley Buses</OperatorShortName>
+      <LicenceNumber>PH0005994</LicenceNumber>
+      <Garages>
+        <Garage>
+          <GarageCode>2</GarageCode>
+          <GarageName>Thames Valley Buses</GarageName>
+        </Garage>
+      </Garages>
+    </Operator>
+  </Operators>
+  <Services>
+    <Service>
+      <ServiceCode>PH0005994:107</ServiceCode>
+      <Lines>
+        <Line id="CTNY:PH0005994:107:123">
+          <LineName>123</LineName>
+          <OutboundDescription>
+            <Description>Wokingham Town Centre - Woosehill</Description>
+          </OutboundDescription>
+          <InboundDescription>
+            <Description>Woosehill - Wokingham Town Centre</Description>
+          </InboundDescription>
+        </Line>
+      </Lines>
+      <OperatingPeriod>
+        <StartDate>2026-01-04</StartDate>
+      </OperatingPeriod>
+      <RegisteredOperatorRef>OP93</RegisteredOperatorRef>
+      <Mode>bus</Mode>
+      <PublicUse>true</PublicUse>
+      <StandardService>
+        <Origin>Wokingham Town Centre</Origin>
+        <Destination>Woosehill</Destination>
+        <JourneyPattern id="JP23309">
+          <DestinationDisplay>Woosehill</DestinationDisplay>
+          <OperatorRef>OP93</OperatorRef>
+          <Direction>outbound</Direction>
+          <RouteRef>RT23309</RouteRef>
+          <JourneyPatternSectionRefs>JPS23309</JourneyPatternSectionRefs>
+        </JourneyPattern>
+        <JourneyPattern id="JP23310">
+          <DestinationDisplay>Woosehill</DestinationDisplay>
+          <OperatorRef>OP93</OperatorRef>
+          <Direction>outbound</Direction>
+          <RouteRef>RT23310</RouteRef>
+          <JourneyPatternSectionRefs>JPS23310</JourneyPatternSectionRefs>
+        </JourneyPattern>
+        <JourneyPattern id="JP23311">
+          <DestinationDisplay>Wokingham</DestinationDisplay>
+          <OperatorRef>OP93</OperatorRef>
+          <Direction>inbound</Direction>
+          <RouteRef>RT23311</RouteRef>
+          <JourneyPatternSectionRefs>JPS23311</JourneyPatternSectionRefs>
+        </JourneyPattern>
+        <JourneyPattern id="JP23312">
+          <DestinationDisplay>Wokingham</DestinationDisplay>
+          <OperatorRef>OP93</OperatorRef>
+          <Direction>inbound</Direction>
+          <RouteRef>RT23312</RouteRef>
+          <JourneyPatternSectionRefs>JPS23312</JourneyPatternSectionRefs>
+        </JourneyPattern>
+        <JourneyPattern id="JP23313">
+          <DestinationDisplay>Wokingham Stn</DestinationDisplay>
+          <OperatorRef>OP93</OperatorRef>
+          <Direction>inbound</Direction>
+          <RouteRef>RT23313</RouteRef>
+          <JourneyPatternSectionRefs>JPS23313</JourneyPatternSectionRefs>
+        </JourneyPattern>
+      </StandardService>
+    </Service>
+  </Services>
+  <VehicleJourneys>
+    <VehicleJourney>
+      <OperatorRef>OP93</OperatorRef>
+      <Operational>
+        <Block>
+          <Description>202</Description>
+          <BlockNumber>202</BlockNumber>
+        </Block>
+        <TicketMachine>
+          <TicketMachineServiceCode>123</TicketMachineServiceCode>
+          <JourneyCode>2</JourneyCode>
+        </TicketMachine>
+      </Operational>
+      <OperatingProfile>
+        <RegularDayType>
+          <DaysOfWeek>
+            <Monday />
+            <Tuesday />
+            <Wednesday />
+            <Thursday />
+            <Friday />
+          </DaysOfWeek>
+        </RegularDayType>
+        <BankHolidayOperation>
+          <DaysOfNonOperation>
+            <ChristmasDay />
+            <BoxingDay />
+            <GoodFriday />
+            <NewYearsDay />
+            <LateSummerBankHolidayNotScotland />
+            <MayDay />
+            <EasterMonday />
+            <SpringBank />
+            <ChristmasDayHoliday />
+            <BoxingDayHoliday />
+            <NewYearsDayHoliday />
+            <ChristmasEve />
+            <NewYearsEve />
+          </DaysOfNonOperation>
+        </BankHolidayOperation>
+      </OperatingProfile>
+      <GarageRef>2</GarageRef>
+      <VehicleJourneyCode>67763</VehicleJourneyCode>
+      <ServiceRef>PH0005994:107</ServiceRef>
+      <LineRef>CTNY:PH0005994:107:123</LineRef>
+      <JourneyPatternRef>JP23309</JourneyPatternRef>
+      <DepartureTime>06:51:00</DepartureTime>
+    </VehicleJourney>
+    <VehicleJourney>
+      <OperatorRef>OP93</OperatorRef>
+      <Operational>
+        <Block>
+          <Description>202</Description>
+          <BlockNumber>202</BlockNumber>
+        </Block>
+        <TicketMachine>
+          <TicketMachineServiceCode>123</TicketMachineServiceCode>
+          <JourneyCode>4</JourneyCode>
+        </TicketMachine>
+      </Operational>
+      <OperatingProfile>
+        <RegularDayType>
+          <DaysOfWeek>
+            <Monday />
+            <Tuesday />
+            <Wednesday />
+            <Thursday />
+            <Friday />
+          </DaysOfWeek>
+        </RegularDayType>
+        <BankHolidayOperation>
+          <DaysOfNonOperation>
+            <ChristmasDay />
+            <BoxingDay />
+            <GoodFriday />
+            <NewYearsDay />
+            <LateSummerBankHolidayNotScotland />
+            <MayDay />
+            <EasterMonday />
+            <SpringBank />
+            <ChristmasDayHoliday />
+            <BoxingDayHoliday />
+            <NewYearsDayHoliday />
+            <ChristmasEve />
+            <NewYearsEve />
+          </DaysOfNonOperation>
+        </BankHolidayOperation>
+      </OperatingProfile>
+      <GarageRef>2</GarageRef>
+      <VehicleJourneyCode>67764</VehicleJourneyCode>
+      <ServiceRef>PH0005994:107</ServiceRef>
+      <LineRef>CTNY:PH0005994:107:123</LineRef>
+      <JourneyPatternRef>JP23309</JourneyPatternRef>
+      <DepartureTime>07:21:00</DepartureTime>
+    </VehicleJourney>
+    <VehicleJourney>
+      <OperatorRef>OP93</OperatorRef>
+      <Operational>
+        <Block>
+          <Description>202</Description>
+          <BlockNumber>202</BlockNumber>
+        </Block>
+        <TicketMachine>
+          <TicketMachineServiceCode>123</TicketMachineServiceCode>
+          <JourneyCode>6</JourneyCode>
+        </TicketMachine>
+      </Operational>
+      <OperatingProfile>
+        <RegularDayType>
+          <DaysOfWeek>
+            <Monday />
+            <Tuesday />
+            <Wednesday />
+            <Thursday />
+            <Friday />
+          </DaysOfWeek>
+        </RegularDayType>
+        <BankHolidayOperation>
+          <DaysOfNonOperation>
+            <ChristmasDay />
+            <BoxingDay />
+            <GoodFriday />
+            <NewYearsDay />
+            <LateSummerBankHolidayNotScotland />
+            <MayDay />
+            <EasterMonday />
+            <SpringBank />
+            <ChristmasDayHoliday />
+            <BoxingDayHoliday />
+            <NewYearsDayHoliday />
+            <ChristmasEve />
+            <NewYearsEve />
+          </DaysOfNonOperation>
+        </BankHolidayOperation>
+      </OperatingProfile>
+      <GarageRef>2</GarageRef>
+      <VehicleJourneyCode>67765</VehicleJourneyCode>
+      <ServiceRef>PH0005994:107</ServiceRef>
+      <LineRef>CTNY:PH0005994:107:123</LineRef>
+      <JourneyPatternRef>JP23309</JourneyPatternRef>
+      <DepartureTime>08:21:00</DepartureTime>
+    </VehicleJourney>
+    <VehicleJourney>
+      <OperatorRef>OP93</OperatorRef>
+      <Operational>
+        <Block>
+          <Description>202</Description>
+          <BlockNumber>202</BlockNumber>
+        </Block>
+        <TicketMachine>
+          <TicketMachineServiceCode>123</TicketMachineServiceCode>
+          <JourneyCode>8</JourneyCode>
+        </TicketMachine>
+      </Operational>
+      <OperatingProfile>
+        <RegularDayType>
+          <DaysOfWeek>
+            <Monday />
+            <Tuesday />
+            <Wednesday />
+            <Thursday />
+            <Friday />
+          </DaysOfWeek>
+        </RegularDayType>
+        <BankHolidayOperation>
+          <DaysOfNonOperation>
+            <ChristmasDay />
+            <BoxingDay />
+            <GoodFriday />
+            <NewYearsDay />
+            <LateSummerBankHolidayNotScotland />
+            <MayDay />
+            <EasterMonday />
+            <SpringBank />
+            <ChristmasDayHoliday />
+            <BoxingDayHoliday />
+            <NewYearsDayHoliday />
+            <ChristmasEve />
+            <NewYearsEve />
+          </DaysOfNonOperation>
+        </BankHolidayOperation>
+      </OperatingProfile>
+      <GarageRef>2</GarageRef>
+      <VehicleJourneyCode>67766</VehicleJourneyCode>
+      <ServiceRef>PH0005994:107</ServiceRef>
+      <LineRef>CTNY:PH0005994:107:123</LineRef>
+      <JourneyPatternRef>JP23309</JourneyPatternRef>
+      <DepartureTime>08:56:00</DepartureTime>
+    </VehicleJourney>
+    <VehicleJourney>
+      <OperatorRef>OP93</OperatorRef>
+      <Operational>
+        <Block>
+          <Description>201</Description>
+          <BlockNumber>201</BlockNumber>
+        </Block>
+        <TicketMachine>
+          <TicketMachineServiceCode>123</TicketMachineServiceCode>
+          <JourneyCode>22</JourneyCode>
+        </TicketMachine>
+      </Operational>
+      <OperatingProfile>
+        <RegularDayType>
+          <DaysOfWeek>
+            <Monday />
+            <Tuesday />
+            <Wednesday />
+            <Thursday />
+            <Friday />
+          </DaysOfWeek>
+        </RegularDayType>
+        <BankHolidayOperation>
+          <DaysOfNonOperation>
+            <ChristmasDay />
+            <BoxingDay />
+            <GoodFriday />
+            <NewYearsDay />
+            <LateSummerBankHolidayNotScotland />
+            <MayDay />
+            <EasterMonday />
+            <SpringBank />
+            <ChristmasDayHoliday />
+            <BoxingDayHoliday />
+            <NewYearsDayHoliday />
+            <ChristmasEve />
+            <NewYearsEve />
+          </DaysOfNonOperation>
+        </BankHolidayOperation>
+      </OperatingProfile>
+      <GarageRef>2</GarageRef>
+      <VehicleJourneyCode>67767</VehicleJourneyCode>
+      <ServiceRef>PH0005994:107</ServiceRef>
+      <LineRef>CTNY:PH0005994:107:123</LineRef>
+      <JourneyPatternRef>JP23310</JourneyPatternRef>
+      <DepartureTime>15:57:00</DepartureTime>
+    </VehicleJourney>
+    <VehicleJourney>
+      <OperatorRef>OP93</OperatorRef>
+      <Operational>
+        <Block>
+          <Description>201</Description>
+          <BlockNumber>201</BlockNumber>
+        </Block>
+        <TicketMachine>
+          <TicketMachineServiceCode>123</TicketMachineServiceCode>
+          <JourneyCode>24</JourneyCode>
+        </TicketMachine>
+      </Operational>
+      <OperatingProfile>
+        <RegularDayType>
+          <DaysOfWeek>
+            <Monday />
+            <Tuesday />
+            <Wednesday />
+            <Thursday />
+            <Friday />
+          </DaysOfWeek>
+        </RegularDayType>
+        <BankHolidayOperation>
+          <DaysOfNonOperation>
+            <ChristmasDay />
+            <BoxingDay />
+            <GoodFriday />
+            <NewYearsDay />
+            <LateSummerBankHolidayNotScotland />
+            <MayDay />
+            <EasterMonday />
+            <SpringBank />
+            <ChristmasDayHoliday />
+            <BoxingDayHoliday />
+            <NewYearsDayHoliday />
+            <ChristmasEve />
+            <NewYearsEve />
+          </DaysOfNonOperation>
+        </BankHolidayOperation>
+      </OperatingProfile>
+      <GarageRef>2</GarageRef>
+      <VehicleJourneyCode>67768</VehicleJourneyCode>
+      <ServiceRef>PH0005994:107</ServiceRef>
+      <LineRef>CTNY:PH0005994:107:123</LineRef>
+      <JourneyPatternRef>JP23310</JourneyPatternRef>
+      <DepartureTime>16:57:00</DepartureTime>
+    </VehicleJourney>
+    <VehicleJourney>
+      <OperatorRef>OP93</OperatorRef>
+      <Operational>
+        <Block>
+          <Description>201</Description>
+          <BlockNumber>201</BlockNumber>
+        </Block>
+        <TicketMachine>
+          <TicketMachineServiceCode>123</TicketMachineServiceCode>
+          <JourneyCode>26</JourneyCode>
+        </TicketMachine>
+      </Operational>
+      <OperatingProfile>
+        <RegularDayType>
+          <DaysOfWeek>
+            <Monday />
+            <Tuesday />
+            <Wednesday />
+            <Thursday />
+            <Friday />
+          </DaysOfWeek>
+        </RegularDayType>
+        <BankHolidayOperation>
+          <DaysOfNonOperation>
+            <ChristmasDay />
+            <BoxingDay />
+            <GoodFriday />
+            <NewYearsDay />
+            <LateSummerBankHolidayNotScotland />
+            <MayDay />
+            <EasterMonday />
+            <SpringBank />
+            <ChristmasDayHoliday />
+            <BoxingDayHoliday />
+            <NewYearsDayHoliday />
+            <ChristmasEve />
+            <NewYearsEve />
+          </DaysOfNonOperation>
+        </BankHolidayOperation>
+      </OperatingProfile>
+      <GarageRef>2</GarageRef>
+      <VehicleJourneyCode>67769</VehicleJourneyCode>
+      <ServiceRef>PH0005994:107</ServiceRef>
+      <LineRef>CTNY:PH0005994:107:123</LineRef>
+      <JourneyPatternRef>JP23310</JourneyPatternRef>
+      <DepartureTime>17:57:00</DepartureTime>
+    </VehicleJourney>
+    <VehicleJourney>
+      <OperatorRef>OP93</OperatorRef>
+      <Operational>
+        <Block>
+          <Description>201</Description>
+          <BlockNumber>201</BlockNumber>
+        </Block>
+        <TicketMachine>
+          <TicketMachineServiceCode>123</TicketMachineServiceCode>
+          <JourneyCode>28</JourneyCode>
+        </TicketMachine>
+      </Operational>
+      <OperatingProfile>
+        <RegularDayType>
+          <DaysOfWeek>
+            <Monday />
+            <Tuesday />
+            <Wednesday />
+            <Thursday />
+            <Friday />
+          </DaysOfWeek>
+        </RegularDayType>
+        <BankHolidayOperation>
+          <DaysOfNonOperation>
+            <ChristmasDay />
+            <BoxingDay />
+            <GoodFriday />
+            <NewYearsDay />
+            <LateSummerBankHolidayNotScotland />
+            <MayDay />
+            <EasterMonday />
+            <SpringBank />
+            <ChristmasDayHoliday />
+            <BoxingDayHoliday />
+            <NewYearsDayHoliday />
+            <ChristmasEve />
+            <NewYearsEve />
+          </DaysOfNonOperation>
+        </BankHolidayOperation>
+      </OperatingProfile>
+      <GarageRef>2</GarageRef>
+      <VehicleJourneyCode>67770</VehicleJourneyCode>
+      <ServiceRef>PH0005994:107</ServiceRef>
+      <LineRef>CTNY:PH0005994:107:123</LineRef>
+      <JourneyPatternRef>JP23310</JourneyPatternRef>
+      <DepartureTime>18:57:00</DepartureTime>
+    </VehicleJourney>
+    <VehicleJourney>
+      <OperatorRef>OP93</OperatorRef>
+      <Operational>
+        <Block>
+          <Description>202</Description>
+          <BlockNumber>202</BlockNumber>
+        </Block>
+        <TicketMachine>
+          <TicketMachineServiceCode>123</TicketMachineServiceCode>
+          <JourneyCode>1</JourneyCode>
+        </TicketMachine>
+      </Operational>
+      <OperatingProfile>
+        <RegularDayType>
+          <DaysOfWeek>
+            <Monday />
+            <Tuesday />
+            <Wednesday />
+            <Thursday />
+            <Friday />
+          </DaysOfWeek>
+        </RegularDayType>
+        <BankHolidayOperation>
+          <DaysOfNonOperation>
+            <ChristmasDay />
+            <BoxingDay />
+            <GoodFriday />
+            <NewYearsDay />
+            <LateSummerBankHolidayNotScotland />
+            <MayDay />
+            <EasterMonday />
+            <SpringBank />
+            <ChristmasDayHoliday />
+            <BoxingDayHoliday />
+            <NewYearsDayHoliday />
+            <ChristmasEve />
+            <NewYearsEve />
+          </DaysOfNonOperation>
+        </BankHolidayOperation>
+      </OperatingProfile>
+      <GarageRef>2</GarageRef>
+      <VehicleJourneyCode>67771</VehicleJourneyCode>
+      <ServiceRef>PH0005994:107</ServiceRef>
+      <LineRef>CTNY:PH0005994:107:123</LineRef>
+      <JourneyPatternRef>JP23311</JourneyPatternRef>
+      <DepartureTime>06:55:00</DepartureTime>
+    </VehicleJourney>
+    <VehicleJourney>
+      <OperatorRef>OP93</OperatorRef>
+      <Operational>
+        <Block>
+          <Description>202</Description>
+          <BlockNumber>202</BlockNumber>
+        </Block>
+        <TicketMachine>
+          <TicketMachineServiceCode>123</TicketMachineServiceCode>
+          <JourneyCode>3</JourneyCode>
+        </TicketMachine>
+      </Operational>
+      <OperatingProfile>
+        <RegularDayType>
+          <DaysOfWeek>
+            <Monday />
+            <Tuesday />
+            <Wednesday />
+            <Thursday />
+            <Friday />
+          </DaysOfWeek>
+        </RegularDayType>
+        <BankHolidayOperation>
+          <DaysOfNonOperation>
+            <ChristmasDay />
+            <BoxingDay />
+            <GoodFriday />
+            <NewYearsDay />
+            <LateSummerBankHolidayNotScotland />
+            <MayDay />
+            <EasterMonday />
+            <SpringBank />
+            <ChristmasDayHoliday />
+            <BoxingDayHoliday />
+            <NewYearsDayHoliday />
+            <ChristmasEve />
+            <NewYearsEve />
+          </DaysOfNonOperation>
+        </BankHolidayOperation>
+      </OperatingProfile>
+      <GarageRef>2</GarageRef>
+      <VehicleJourneyCode>67772</VehicleJourneyCode>
+      <ServiceRef>PH0005994:107</ServiceRef>
+      <LineRef>CTNY:PH0005994:107:123</LineRef>
+      <JourneyPatternRef>JP23311</JourneyPatternRef>
+      <DepartureTime>07:25:00</DepartureTime>
+    </VehicleJourney>
+    <VehicleJourney>
+      <OperatorRef>OP93</OperatorRef>
+      <Operational>
+        <Block>
+          <Description>202</Description>
+          <BlockNumber>202</BlockNumber>
+        </Block>
+        <TicketMachine>
+          <TicketMachineServiceCode>123</TicketMachineServiceCode>
+          <JourneyCode>5</JourneyCode>
+        </TicketMachine>
+      </Operational>
+      <OperatingProfile>
+        <RegularDayType>
+          <DaysOfWeek>
+            <Monday />
+            <Tuesday />
+            <Wednesday />
+            <Thursday />
+            <Friday />
+          </DaysOfWeek>
+        </RegularDayType>
+        <BankHolidayOperation>
+          <DaysOfNonOperation>
+            <ChristmasDay />
+            <BoxingDay />
+            <GoodFriday />
+            <NewYearsDay />
+            <LateSummerBankHolidayNotScotland />
+            <MayDay />
+            <EasterMonday />
+            <SpringBank />
+            <ChristmasDayHoliday />
+            <BoxingDayHoliday />
+            <NewYearsDayHoliday />
+            <ChristmasEve />
+            <NewYearsEve />
+          </DaysOfNonOperation>
+        </BankHolidayOperation>
+      </OperatingProfile>
+      <GarageRef>2</GarageRef>
+      <VehicleJourneyCode>67773</VehicleJourneyCode>
+      <ServiceRef>PH0005994:107</ServiceRef>
+      <LineRef>CTNY:PH0005994:107:123</LineRef>
+      <JourneyPatternRef>JP23312</JourneyPatternRef>
+      <DepartureTime>08:25:00</DepartureTime>
+    </VehicleJourney>
+    <VehicleJourney>
+      <OperatorRef>OP93</OperatorRef>
+      <Operational>
+        <Block>
+          <Description>201</Description>
+          <BlockNumber>201</BlockNumber>
+        </Block>
+        <TicketMachine>
+          <TicketMachineServiceCode>123</TicketMachineServiceCode>
+          <JourneyCode>21</JourneyCode>
+        </TicketMachine>
+      </Operational>
+      <OperatingProfile>
+        <RegularDayType>
+          <DaysOfWeek>
+            <Monday />
+            <Tuesday />
+            <Wednesday />
+            <Thursday />
+            <Friday />
+          </DaysOfWeek>
+        </RegularDayType>
+        <BankHolidayOperation>
+          <DaysOfNonOperation>
+            <ChristmasDay />
+            <BoxingDay />
+            <GoodFriday />
+            <NewYearsDay />
+            <LateSummerBankHolidayNotScotland />
+            <MayDay />
+            <EasterMonday />
+            <SpringBank />
+            <ChristmasDayHoliday />
+            <BoxingDayHoliday />
+            <NewYearsDayHoliday />
+            <ChristmasEve />
+            <NewYearsEve />
+          </DaysOfNonOperation>
+        </BankHolidayOperation>
+      </OperatingProfile>
+      <GarageRef>2</GarageRef>
+      <VehicleJourneyCode>67774</VehicleJourneyCode>
+      <ServiceRef>PH0005994:107</ServiceRef>
+      <LineRef>CTNY:PH0005994:107:123</LineRef>
+      <JourneyPatternRef>JP23313</JourneyPatternRef>
+      <DepartureTime>16:04:00</DepartureTime>
+    </VehicleJourney>
+    <VehicleJourney>
+      <OperatorRef>OP93</OperatorRef>
+      <Operational>
+        <Block>
+          <Description>201</Description>
+          <BlockNumber>201</BlockNumber>
+        </Block>
+        <TicketMachine>
+          <TicketMachineServiceCode>123</TicketMachineServiceCode>
+          <JourneyCode>23</JourneyCode>
+        </TicketMachine>
+      </Operational>
+      <OperatingProfile>
+        <RegularDayType>
+          <DaysOfWeek>
+            <Monday />
+            <Tuesday />
+            <Wednesday />
+            <Thursday />
+            <Friday />
+          </DaysOfWeek>
+        </RegularDayType>
+        <BankHolidayOperation>
+          <DaysOfNonOperation>
+            <ChristmasDay />
+            <BoxingDay />
+            <GoodFriday />
+            <NewYearsDay />
+            <LateSummerBankHolidayNotScotland />
+            <MayDay />
+            <EasterMonday />
+            <SpringBank />
+            <ChristmasDayHoliday />
+            <BoxingDayHoliday />
+            <NewYearsDayHoliday />
+            <ChristmasEve />
+            <NewYearsEve />
+          </DaysOfNonOperation>
+        </BankHolidayOperation>
+      </OperatingProfile>
+      <GarageRef>2</GarageRef>
+      <VehicleJourneyCode>67775</VehicleJourneyCode>
+      <ServiceRef>PH0005994:107</ServiceRef>
+      <LineRef>CTNY:PH0005994:107:123</LineRef>
+      <JourneyPatternRef>JP23313</JourneyPatternRef>
+      <DepartureTime>17:04:00</DepartureTime>
+    </VehicleJourney>
+    <VehicleJourney>
+      <OperatorRef>OP93</OperatorRef>
+      <Operational>
+        <Block>
+          <Description>201</Description>
+          <BlockNumber>201</BlockNumber>
+        </Block>
+        <TicketMachine>
+          <TicketMachineServiceCode>123</TicketMachineServiceCode>
+          <JourneyCode>25</JourneyCode>
+        </TicketMachine>
+      </Operational>
+      <OperatingProfile>
+        <RegularDayType>
+          <DaysOfWeek>
+            <Monday />
+            <Tuesday />
+            <Wednesday />
+            <Thursday />
+            <Friday />
+          </DaysOfWeek>
+        </RegularDayType>
+        <BankHolidayOperation>
+          <DaysOfNonOperation>
+            <ChristmasDay />
+            <BoxingDay />
+            <GoodFriday />
+            <NewYearsDay />
+            <LateSummerBankHolidayNotScotland />
+            <MayDay />
+            <EasterMonday />
+            <SpringBank />
+            <ChristmasDayHoliday />
+            <BoxingDayHoliday />
+            <NewYearsDayHoliday />
+            <ChristmasEve />
+            <NewYearsEve />
+          </DaysOfNonOperation>
+        </BankHolidayOperation>
+      </OperatingProfile>
+      <GarageRef>2</GarageRef>
+      <VehicleJourneyCode>67776</VehicleJourneyCode>
+      <ServiceRef>PH0005994:107</ServiceRef>
+      <LineRef>CTNY:PH0005994:107:123</LineRef>
+      <JourneyPatternRef>JP23313</JourneyPatternRef>
+      <DepartureTime>18:04:00</DepartureTime>
+    </VehicleJourney>
+    <VehicleJourney>
+      <OperatorRef>OP93</OperatorRef>
+      <Operational>
+        <Block>
+          <Description>201</Description>
+          <BlockNumber>201</BlockNumber>
+        </Block>
+        <TicketMachine>
+          <TicketMachineServiceCode>123</TicketMachineServiceCode>
+          <JourneyCode>27</JourneyCode>
+        </TicketMachine>
+      </Operational>
+      <OperatingProfile>
+        <RegularDayType>
+          <DaysOfWeek>
+            <Monday />
+            <Tuesday />
+            <Wednesday />
+            <Thursday />
+            <Friday />
+          </DaysOfWeek>
+        </RegularDayType>
+        <BankHolidayOperation>
+          <DaysOfNonOperation>
+            <ChristmasDay />
+            <BoxingDay />
+            <GoodFriday />
+            <NewYearsDay />
+            <LateSummerBankHolidayNotScotland />
+            <MayDay />
+            <EasterMonday />
+            <SpringBank />
+            <ChristmasDayHoliday />
+            <BoxingDayHoliday />
+            <NewYearsDayHoliday />
+            <ChristmasEve />
+            <NewYearsEve />
+          </DaysOfNonOperation>
+        </BankHolidayOperation>
+      </OperatingProfile>
+      <GarageRef>2</GarageRef>
+      <VehicleJourneyCode>67777</VehicleJourneyCode>
+      <ServiceRef>PH0005994:107</ServiceRef>
+      <LineRef>CTNY:PH0005994:107:123</LineRef>
+      <JourneyPatternRef>JP23313</JourneyPatternRef>
+      <DepartureTime>19:04:00</DepartureTime>
+    </VehicleJourney>
+  </VehicleJourneys>
+</TransXChange>

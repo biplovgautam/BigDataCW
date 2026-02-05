@@ -1,0 +1,4525 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TransXChange xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xsi:schemaLocation="http://www.transxchange.org.uk/ http://www.transxchange.org.uk/schema/2.1/TransXChange_general.xsd" CreationDateTime="2025-11-10T11:23:01Z" ModificationDateTime="2025-12-31T14:39:58Z" Modification="revise" RevisionNumber="7" FileName="1A_20251231143959110.xml" SchemaVersion="2.4" RegistrationDocument="false" xmlns="http://www.transxchange.org.uk/">
+  <StopPoints>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006239240</StopPointRef>
+      <CommonName>Clewer, Addington Close</CommonName>
+      <Indicator>nr</Indicator>
+      <LocalityName>Clewer</LocalityName>
+      <Location id="L1">
+        <Longitude>-0.6318407931</Longitude>
+        <Latitude>51.4716417042</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006239239</StopPointRef>
+      <CommonName>Clewer, Addington Close</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Clewer</LocalityName>
+      <Location id="L2">
+        <Longitude>-0.6307326611</Longitude>
+        <Latitude>51.4711431988</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006374375</StopPointRef>
+      <CommonName>Windsor, All Saints' Church</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Windsor</LocalityName>
+      <Location id="L3">
+        <Longitude>-0.6109624108</Longitude>
+        <Latitude>51.4754696876</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006374374</StopPointRef>
+      <CommonName>Windsor, All Saints' Church</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Windsor</LocalityName>
+      <Location id="L4">
+        <Longitude>-0.6116664299</Longitude>
+        <Latitude>51.4750464036</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006212213</StopPointRef>
+      <CommonName>Windsor, Arthur Road</CommonName>
+      <Indicator>o/s 53</Indicator>
+      <LocalityName>Windsor</LocalityName>
+      <Location id="L5">
+        <Longitude>-0.6136227084</Longitude>
+        <Latitude>51.4827128171</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006212212</StopPointRef>
+      <CommonName>Windsor, Arthur Road</CommonName>
+      <Indicator>opp 53</Indicator>
+      <LocalityName>Windsor</LocalityName>
+      <Location id="L6">
+        <Longitude>-0.6136691684</Longitude>
+        <Latitude>51.4826054613</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380N568F013</StopPointRef>
+      <CommonName>Woodend, Ascot Gate</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Woodend</LocalityName>
+      <Location id="L7">
+        <Longitude>-0.6413423344</Longitude>
+        <Latitude>51.4212524924</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380N578F014</StopPointRef>
+      <CommonName>Woodend, Ascot Gate</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Woodend</LocalityName>
+      <Location id="L8">
+        <Longitude>-0.6411982945</Longitude>
+        <Latitude>51.4212598150</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006654654</StopPointRef>
+      <CommonName>Ascot, Ascot Station</CommonName>
+      <Indicator>Adj</Indicator>
+      <LocalityName>Ascot</LocalityName>
+      <Location id="L9">
+        <Longitude>-0.6755523865</Longitude>
+        <Latitude>51.4070048114</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006654655</StopPointRef>
+      <CommonName>Ascot, Ascot Station</CommonName>
+      <Indicator>Opp</Indicator>
+      <LocalityName>Ascot</LocalityName>
+      <Location id="L10">
+        <Longitude>-0.6754160168</Longitude>
+        <Latitude>51.4072460581</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006630630</StopPointRef>
+      <CommonName>Sunninghill, Bagshot Road</CommonName>
+      <Indicator>N-bound</Indicator>
+      <LocalityName>Sunninghill</LocalityName>
+      <Location id="L11">
+        <Longitude>-0.6595984679</Longitude>
+        <Latitude>51.3964914665</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006630631</StopPointRef>
+      <CommonName>Sunninghill, Bagshot Road</CommonName>
+      <Indicator>S-bound</Indicator>
+      <LocalityName>Sunninghill</LocalityName>
+      <Location id="L12">
+        <Longitude>-0.6593243929</Longitude>
+        <Latitude>51.3965243003</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006218218</StopPointRef>
+      <CommonName>Windsor Town Centre, Barclays Bank</CommonName>
+      <Indicator>Stop C</Indicator>
+      <LocalityName>Windsor Town Centre</LocalityName>
+      <Location id="L13">
+        <Longitude>-0.6078491806</Longitude>
+        <Latitude>51.4826624116</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006001463</StopPointRef>
+      <CommonName>Dedworth, Basford Way</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Dedworth</LocalityName>
+      <Location id="L14">
+        <Longitude>-0.6527953407</Longitude>
+        <Latitude>51.4753732133</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>40004401003A</StopPointRef>
+      <CommonName>Runnymede, Beaumont Farm</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Runnymede</LocalityName>
+      <Location id="L15">
+        <Longitude>-0.5743897933</Longitude>
+        <Latitude>51.4449161167</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>40004401003B</StopPointRef>
+      <CommonName>Runnymede, Beaumont Farm</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Runnymede</LocalityName>
+      <Location id="L16">
+        <Longitude>-0.5742881541</Longitude>
+        <Latitude>51.4444832568</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006243244</StopPointRef>
+      <CommonName>Clewer, Bell View</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Clewer</LocalityName>
+      <Location id="L17">
+        <Longitude>-0.6393932246</Longitude>
+        <Latitude>51.4742833184</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006389389</StopPointRef>
+      <CommonName>Old Windsor, Bells of Ouzeley</CommonName>
+      <Indicator>o/s</Indicator>
+      <LocalityName>Old Windsor</LocalityName>
+      <Location id="L18">
+        <Longitude>-0.5739350896</Longitude>
+        <Latitude>51.4521223006</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006389390</StopPointRef>
+      <CommonName>Old Windsor, Bells of Ouzeley</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Old Windsor</LocalityName>
+      <Location id="L19">
+        <Longitude>-0.5738727820</Longitude>
+        <Latitude>51.4522744095</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006001272</StopPointRef>
+      <CommonName>Windsor, Bolton Road</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Windsor</LocalityName>
+      <Location id="L20">
+        <Longitude>-0.6079116367</Longitude>
+        <Latitude>51.4706766948</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036000000025</StopPointRef>
+      <CommonName>Windsor, Bolton Road</CommonName>
+      <Indicator>Stop BL</Indicator>
+      <LocalityName>Windsor</LocalityName>
+      <Location id="L21">
+        <Longitude>-0.6119003098306931</Longitude>
+        <Latitude>51.47097312065076</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036000000026</StopPointRef>
+      <CommonName>Windsor, Bolton Road</CommonName>
+      <Indicator>Stop BN</Indicator>
+      <LocalityName>Windsor</LocalityName>
+      <Location id="L22">
+        <Longitude>-0.6117606286544075</Longitude>
+        <Latitude>51.47086953232196</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006209209</StopPointRef>
+      <CommonName>Windsor, Boys School</CommonName>
+      <Indicator>Adj</Indicator>
+      <LocalityName>Windsor</LocalityName>
+      <Location id="L23">
+        <Longitude>-0.6224318036</Longitude>
+        <Latitude>51.4833471483</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006001251</StopPointRef>
+      <CommonName>Windsor, Boys School</CommonName>
+      <Indicator>Opp</Indicator>
+      <LocalityName>Windsor</LocalityName>
+      <Location id="L24">
+        <Longitude>-0.6221101992</Longitude>
+        <Latitude>51.4835052277</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006617617</StopPointRef>
+      <CommonName>Sunningdale, Broomhall Lane</CommonName>
+      <Indicator>southbound</Indicator>
+      <LocalityName>Sunningdale</LocalityName>
+      <Location id="L25">
+        <Longitude>-0.6302759482</Longitude>
+        <Latitude>51.3925915404</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006873873</StopPointRef>
+      <CommonName>Sunningdale, Broomhall Lane Recreation Ground</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Sunningdale</LocalityName>
+      <Location id="L26">
+        <Longitude>-0.6348289736</Longitude>
+        <Latitude>51.3951175162</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006873874</StopPointRef>
+      <CommonName>Sunningdale, Broomhall Lane Recreation Ground</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Sunningdale</LocalityName>
+      <Location id="L27">
+        <Longitude>-0.6347560579</Longitude>
+        <Latitude>51.3951526356</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006249249</StopPointRef>
+      <CommonName>Clewer, Camm Avenue</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Clewer</LocalityName>
+      <Location id="L28">
+        <Longitude>-0.6450210190</Longitude>
+        <Latitude>51.4743574673</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006638638</StopPointRef>
+      <CommonName>Sunningdale, Cannon Corner</CommonName>
+      <Indicator>N-bound</Indicator>
+      <LocalityName>Sunningdale</LocalityName>
+      <Location id="L29">
+        <Longitude>-0.6375900560</Longitude>
+        <Latitude>51.4071721851</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006002306</StopPointRef>
+      <CommonName>Sunningdale, Cannon Corner</CommonName>
+      <Indicator>S-bound</Indicator>
+      <LocalityName>Sunningdale</LocalityName>
+      <Location id="L30">
+        <Longitude>-0.6374484642</Longitude>
+        <Latitude>51.4070986019</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036000000019</StopPointRef>
+      <CommonName>Sunninghill, Cavendish Meads</CommonName>
+      <Indicator>Stop VA</Indicator>
+      <LocalityName>Sunninghill</LocalityName>
+      <Location id="L31">
+        <Longitude>-0.6582008081532799</Longitude>
+        <Latitude>51.39808355236356</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036000000020</StopPointRef>
+      <CommonName>Sunninghill, Cavendish Meads</CommonName>
+      <Indicator>Stop VB</Indicator>
+      <LocalityName>Sunninghill</LocalityName>
+      <Location id="L32">
+        <Longitude>-0.6580879014478349</Longitude>
+        <Latitude>51.398005667392894</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006872872</StopPointRef>
+      <CommonName>Sunningdale, Chobham Road</CommonName>
+      <LocalityName>Sunningdale</LocalityName>
+      <Location id="L33">
+        <Longitude>-0.627837</Longitude>
+        <Latitude>51.393372</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006381382</StopPointRef>
+      <CommonName>Old Windsor, Clayhall Lane roundabout</CommonName>
+      <Indicator>S-bound</Indicator>
+      <LocalityName>Old Windsor</LocalityName>
+      <Location id="L34">
+        <Longitude>-0.5863876070</Longitude>
+        <Latitude>51.4650599087</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006381381</StopPointRef>
+      <CommonName>Old Windsor, Clayhall Lane roundabout</CommonName>
+      <Indicator>W-bound</Indicator>
+      <LocalityName>Old Windsor</LocalityName>
+      <Location id="L35">
+        <Longitude>-0.5882670060</Longitude>
+        <Latitude>51.4648037936</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>40004401004A</StopPointRef>
+      <CommonName>Englefield Green, Cooper's Hill Lane</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Englefield Green</LocalityName>
+      <Location id="L36">
+        <Longitude>-0.5755840263</Longitude>
+        <Latitude>51.4398320716</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006661662</StopPointRef>
+      <CommonName>South Ascot, Coronation Road</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>South Ascot</LocalityName>
+      <Location id="L37">
+        <Longitude>-0.6696373457</Longitude>
+        <Latitude>51.3997710845</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006661661</StopPointRef>
+      <CommonName>South Ascot, Coronation Road</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>South Ascot</LocalityName>
+      <Location id="L38">
+        <Longitude>-0.6693248404</Longitude>
+        <Latitude>51.3996416468</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006004301</StopPointRef>
+      <CommonName>Sunningdale, Coworth Close</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Sunningdale</LocalityName>
+      <Location id="L39">
+        <Longitude>-0.6264854013</Longitude>
+        <Latitude>51.3986978388</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006625625</StopPointRef>
+      <CommonName>Sunningdale, Coworth Close</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Sunningdale</LocalityName>
+      <Location id="L40">
+        <Longitude>-0.6264598916</Longitude>
+        <Latitude>51.3985896336</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036000005392</StopPointRef>
+      <CommonName>Windsor Great Park, Cumberland Lodge</CommonName>
+      <Indicator>Eastbound</Indicator>
+      <LocalityName>Windsor Great Park</LocalityName>
+      <Location id="L41">
+        <Longitude>-0.6107419560</Longitude>
+        <Latitude>51.4362614356</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036000006392</StopPointRef>
+      <CommonName>Windsor Great Park, Cumberland Lodge</CommonName>
+      <Indicator>Westbound</Indicator>
+      <LocalityName>Windsor Great Park</LocalityName>
+      <Location id="L42">
+        <Longitude>-0.6108467187</Longitude>
+        <Latitude>51.4361277948</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006867867</StopPointRef>
+      <CommonName>Cheapside, Dorian Drive</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Cheapside</LocalityName>
+      <Location id="L43">
+        <Longitude>-0.6446777971</Longitude>
+        <Latitude>51.4193488002</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006770770</StopPointRef>
+      <CommonName>Cheapside, Dorian Drive</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Cheapside</LocalityName>
+      <Location id="L44">
+        <Longitude>-0.6449371104</Longitude>
+        <Latitude>51.4193338137</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006247247</StopPointRef>
+      <CommonName>Clewer, Foster Avenue</CommonName>
+      <Indicator>o/s 2</Indicator>
+      <LocalityName>Clewer</LocalityName>
+      <Location id="L45">
+        <Longitude>-0.6432086865</Longitude>
+        <Latitude>51.4757482683</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006376377</StopPointRef>
+      <CommonName>Windsor, Grove Road</CommonName>
+      <Indicator>N-bound</Indicator>
+      <LocalityName>Windsor</LocalityName>
+      <Location id="L46">
+        <Longitude>-0.6074197873</Longitude>
+        <Latitude>51.4778465474</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006376376</StopPointRef>
+      <CommonName>Windsor, Grove Road</CommonName>
+      <Indicator>Opp</Indicator>
+      <LocalityName>Windsor</LocalityName>
+      <Location id="L47">
+        <Longitude>-0.6080592889</Longitude>
+        <Latitude>51.4771797324</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006241242</StopPointRef>
+      <CommonName>Clewer, Hatch Lane</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Clewer</LocalityName>
+      <Location id="L48">
+        <Longitude>-0.6343479507</Longitude>
+        <Latitude>51.4725431582</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006241241</StopPointRef>
+      <CommonName>Clewer, Hatch Lane</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Clewer</LocalityName>
+      <Location id="L49">
+        <Longitude>-0.6346227672</Longitude>
+        <Latitude>51.4725013977</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006650651</StopPointRef>
+      <CommonName>Ascot, Heatherwood Hospital - east</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Ascot</LocalityName>
+      <Location id="L50">
+        <Longitude>-0.6863916368</Longitude>
+        <Latitude>51.4110743295</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006650650</StopPointRef>
+      <CommonName>Ascot, Heatherwood Hospital - east</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Ascot</LocalityName>
+      <Location id="L51">
+        <Longitude>-0.6863133247</Longitude>
+        <Latitude>51.4112982550</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006003016</StopPointRef>
+      <CommonName>Ascot, Heatherwood Hospital New Wing</CommonName>
+      <Indicator>Stop B</Indicator>
+      <LocalityName>Ascot</LocalityName>
+      <Location id="L52">
+        <Longitude>-0.686997</Longitude>
+        <Latitude>51.407586</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006002301</StopPointRef>
+      <CommonName>Sunningdale, Herne Place</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Sunningdale</LocalityName>
+      <Location id="L53">
+        <Longitude>-0.6214791345</Longitude>
+        <Latitude>51.3983423210</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006624624</StopPointRef>
+      <CommonName>Sunningdale, Herne Place</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Sunningdale</LocalityName>
+      <Location id="L54">
+        <Longitude>-0.6214680068</Longitude>
+        <Latitude>51.3982342838</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006636636</StopPointRef>
+      <CommonName>Cheapside, Heronsbrook</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Cheapside</LocalityName>
+      <Location id="L55">
+        <Longitude>-0.6418365901</Longitude>
+        <Latitude>51.4157370410</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006636637</StopPointRef>
+      <CommonName>Cheapside, Heronsbrook</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Cheapside</LocalityName>
+      <Location id="L56">
+        <Longitude>-0.6408276699</Longitude>
+        <Latitude>51.4148441159</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006001304</StopPointRef>
+      <CommonName>Sunningdale, High Street</CommonName>
+      <Indicator>NW-bound</Indicator>
+      <LocalityName>Sunningdale</LocalityName>
+      <Location id="L57">
+        <Longitude>-0.6324074876</Longitude>
+        <Latitude>51.4001608784</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006626626</StopPointRef>
+      <CommonName>Sunningdale, High Street</CommonName>
+      <Indicator>SE-bound</Indicator>
+      <LocalityName>Sunningdale</LocalityName>
+      <Location id="L58">
+        <Longitude>-0.6320902603</Longitude>
+        <Latitude>51.4001931452</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006632632</StopPointRef>
+      <CommonName>Sunninghill, High Street Shops</CommonName>
+      <Indicator>N-bound</Indicator>
+      <LocalityName>Sunninghill</LocalityName>
+      <Location id="L59">
+        <Longitude>-0.6566719594</Longitude>
+        <Latitude>51.4002166859</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006632633</StopPointRef>
+      <CommonName>Sunninghill, High Street Shops</CommonName>
+      <Indicator>S-bound</Indicator>
+      <LocalityName>Sunninghill</LocalityName>
+      <Location id="L60">
+        <Longitude>-0.6567825603</Longitude>
+        <Latitude>51.3998762513</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006001308</StopPointRef>
+      <CommonName>Cheapside, Hilltop Close</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Cheapside</LocalityName>
+      <Location id="L61">
+        <Longitude>-0.6482234700</Longitude>
+        <Latitude>51.4166471370</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006635635</StopPointRef>
+      <CommonName>Cheapside, Hilltop Close</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Cheapside</LocalityName>
+      <Location id="L62">
+        <Longitude>-0.6471093592</Longitude>
+        <Latitude>51.4168770720</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036000000015</StopPointRef>
+      <CommonName>Sunningdale, Holy Trinity Church</CommonName>
+      <Indicator>Stop TA</Indicator>
+      <LocalityName>Sunningdale</LocalityName>
+      <Location id="L63">
+        <Longitude>-0.6297318082139515</Longitude>
+        <Latitude>51.39889572404642</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036000000016</StopPointRef>
+      <CommonName>Sunningdale, Holy Trinity Church</CommonName>
+      <Indicator>Stop TB</Indicator>
+      <LocalityName>Sunningdale</LocalityName>
+      <Location id="L64">
+        <Longitude>-0.6296926230145461</Longitude>
+        <Latitude>51.39898425808767</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006856856</StopPointRef>
+      <CommonName>Windsor, Imperial Road</CommonName>
+      <Indicator>southbound</Indicator>
+      <LocalityName>Windsor</LocalityName>
+      <Location id="L65">
+        <Longitude>-0.6274169129</Longitude>
+        <Latitude>51.4727230123</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006235235</StopPointRef>
+      <CommonName>Windsor, King Edward VII Hospital</CommonName>
+      <Indicator>o/s</Indicator>
+      <LocalityName>Windsor</LocalityName>
+      <Location id="L66">
+        <Longitude>-0.6153250642</Longitude>
+        <Latitude>51.4735789872</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006235236</StopPointRef>
+      <CommonName>Windsor, King Edward VII Hospital</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Windsor</LocalityName>
+      <Location id="L67">
+        <Longitude>-0.6154369479</Longitude>
+        <Latitude>51.4736882133</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036000000022</StopPointRef>
+      <CommonName>Sunninghill, Kings Corner</CommonName>
+      <Indicator>Stop KA</Indicator>
+      <LocalityName>Sunninghill</LocalityName>
+      <Location id="L68">
+        <Longitude>-0.6490604647382515</Longitude>
+        <Latitude>51.399862041928</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036000000021</StopPointRef>
+      <CommonName>Sunninghill, Kings Corner</CommonName>
+      <Indicator>Stop KB</Indicator>
+      <LocalityName>Sunninghill</LocalityName>
+      <Location id="L69">
+        <Longitude>-0.6492689573437516</Longitude>
+        <Latitude>51.399765892026224</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006001462</StopPointRef>
+      <CommonName>Dedworth, Leigh Square</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Dedworth</LocalityName>
+      <Location id="L70">
+        <Longitude>-0.6529265062</Longitude>
+        <Latitude>51.4767864726</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036000000047</StopPointRef>
+      <CommonName>Clewer, Longbourn</CommonName>
+      <Indicator>Stop IQ</Indicator>
+      <LocalityName>Clewer</LocalityName>
+      <Location id="L71">
+        <Longitude>-0.627166938702093</Longitude>
+        <Latitude>51.47377235296466</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006620621</StopPointRef>
+      <CommonName>Sunningdale, Lynwood</CommonName>
+      <Indicator>o/s</Indicator>
+      <LocalityName>Sunningdale</LocalityName>
+      <Location id="L72">
+        <Longitude>-0.6462304621</Longitude>
+        <Latitude>51.3994041517</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006620620</StopPointRef>
+      <CommonName>Sunningdale, Lynwood</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Sunningdale</LocalityName>
+      <Location id="L73">
+        <Longitude>-0.6453173876</Longitude>
+        <Latitude>51.3991687975</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006387387</StopPointRef>
+      <CommonName>Old Windsor, Malt House Close</CommonName>
+      <Indicator>nr</Indicator>
+      <LocalityName>Old Windsor</LocalityName>
+      <Location id="L74">
+        <Longitude>-0.5768436498</Longitude>
+        <Latitude>51.4557814765</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006387388</StopPointRef>
+      <CommonName>Old Windsor, Malt House Close</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Old Windsor</LocalityName>
+      <Location id="L75">
+        <Longitude>-0.5762356011</Longitude>
+        <Latitude>51.4554323932</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006243243</StopPointRef>
+      <CommonName>Clewer, Manor Farm Close</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Clewer</LocalityName>
+      <Location id="L76">
+        <Longitude>-0.6379296506</Longitude>
+        <Latitude>51.4736278924</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006764764</StopPointRef>
+      <CommonName>Old Windsor, Meadow Way</CommonName>
+      <Indicator>nr</Indicator>
+      <LocalityName>Old Windsor</LocalityName>
+      <Location id="L77">
+        <Longitude>-0.5812744543</Longitude>
+        <Latitude>51.4600345004</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006385385</StopPointRef>
+      <CommonName>Old Windsor, Meadow Way</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Old Windsor</LocalityName>
+      <Location id="L78">
+        <Longitude>-0.5807330718</Longitude>
+        <Latitude>51.4593895071</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006871872</StopPointRef>
+      <CommonName>Sunningdale, Northcote House</CommonName>
+      <Indicator>o/s</Indicator>
+      <LocalityName>Sunningdale</LocalityName>
+      <Location id="L79">
+        <Longitude>-0.6385628957</Longitude>
+        <Latitude>51.4039463078</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006871871</StopPointRef>
+      <CommonName>Sunningdale, Northcote House</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Sunningdale</LocalityName>
+      <Location id="L80">
+        <Longitude>-0.6385455879</Longitude>
+        <Latitude>51.4040450206</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006386386</StopPointRef>
+      <CommonName>Old Windsor, Orchard Road</CommonName>
+      <Indicator>Opp</Indicator>
+      <LocalityName>Old Windsor</LocalityName>
+      <Location id="L81">
+        <Longitude>-0.5785586290</Longitude>
+        <Latitude>51.4575647395</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006216216</StopPointRef>
+      <CommonName>Windsor Town Centre, Parish Church</CommonName>
+      <Indicator>Stop A</Indicator>
+      <LocalityName>Windsor Town Centre</LocalityName>
+      <Location id="L82">
+        <Longitude>-0.6067455527</Longitude>
+        <Latitude>51.4815432799</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006216217</StopPointRef>
+      <CommonName>Windsor Town Centre, Parish Church</CommonName>
+      <Indicator>Stop J</Indicator>
+      <LocalityName>Windsor Town Centre</LocalityName>
+      <Location id="L83">
+        <Longitude>-0.6066957907</Longitude>
+        <Latitude>51.4817584987</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006618619</StopPointRef>
+      <CommonName>Sunningdale, Park Crescent</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Sunningdale</LocalityName>
+      <Location id="L84">
+        <Longitude>-0.6420135333</Longitude>
+        <Latitude>51.3971432932</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006618618</StopPointRef>
+      <CommonName>Sunningdale, Park Crescent</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Sunningdale</LocalityName>
+      <Location id="L85">
+        <Longitude>-0.6421306207</Longitude>
+        <Latitude>51.3970727123</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006002463</StopPointRef>
+      <CommonName>Dedworth, Poolmans Road</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Dedworth</LocalityName>
+      <Location id="L86">
+        <Longitude>-0.6481915553</Longitude>
+        <Latitude>51.4728024608</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>40004401002B</StopPointRef>
+      <CommonName>Runnymede, Priest Hill Kennels</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Runnymede</LocalityName>
+      <Location id="L87">
+        <Longitude>-0.5733452740</Longitude>
+        <Latitude>51.4470345548</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>40004401002A</StopPointRef>
+      <CommonName>Runnymede, Priest Hill Kennels</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Runnymede</LocalityName>
+      <Location id="L88">
+        <Longitude>-0.5738483654</Longitude>
+        <Latitude>51.4465910671</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036000000023</StopPointRef>
+      <CommonName>Sunninghill, Queen's Road</CommonName>
+      <Indicator>Stop QA</Indicator>
+      <LocalityName>Sunninghill</LocalityName>
+      <Location id="L89">
+        <Longitude>-0.6527476696169933</Longitude>
+        <Latitude>51.40082812994574</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036000000024</StopPointRef>
+      <CommonName>Sunninghill, Queen's Road</CommonName>
+      <Indicator>Stop QB</Indicator>
+      <LocalityName>Sunninghill</LocalityName>
+      <Location id="L90">
+        <Longitude>-0.6527757883233166</Longitude>
+        <Latitude>51.40072640438168</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036000000027</StopPointRef>
+      <CommonName>Windsor, Queensmead</CommonName>
+      <Indicator>Stop QN</Indicator>
+      <LocalityName>Windsor</LocalityName>
+      <Location id="L91">
+        <Longitude>-0.6084596504355401</Longitude>
+        <Latitude>51.470611012955544</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006872873</StopPointRef>
+      <CommonName>Sunningdale, Redwood Drive</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Sunningdale</LocalityName>
+      <Location id="L92">
+        <Longitude>-0.6241517663</Longitude>
+        <Latitude>51.3955052155</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036000000017</StopPointRef>
+      <CommonName>Sunningdale, Redwood Drive</CommonName>
+      <Indicator>Stop RA</Indicator>
+      <LocalityName>Sunningdale</LocalityName>
+      <Location id="L93">
+        <Longitude>-0.623617812550803</Longitude>
+        <Latitude>51.39583149226138</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036000000018</StopPointRef>
+      <CommonName>Sunningdale, Redwood Drive</CommonName>
+      <Indicator>Stop RB</Indicator>
+      <LocalityName>Sunningdale</LocalityName>
+      <Location id="L94">
+        <Longitude>-0.6235620209244243</Longitude>
+        <Latitude>51.39573864625915</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006001400</StopPointRef>
+      <CommonName>Windsor Great Park, Royal Lodge</CommonName>
+      <Indicator>N-bound</Indicator>
+      <LocalityName>Windsor Great Park</LocalityName>
+      <Location id="L95">
+        <Longitude>-0.5974452421</Longitude>
+        <Latitude>51.4405902035</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006002400</StopPointRef>
+      <CommonName>Windsor Great Park, Royal Lodge</CommonName>
+      <Indicator>S-bound</Indicator>
+      <LocalityName>Windsor Great Park</LocalityName>
+      <Location id="L96">
+        <Longitude>-0.5972427766</Longitude>
+        <Latitude>51.4406237499</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036000000039</StopPointRef>
+      <CommonName>Clewer, Rycroft</CommonName>
+      <Indicator>Stop RY</Indicator>
+      <LocalityName>Clewer</LocalityName>
+      <Location id="L97">
+        <Longitude>-0.636773057222726</Longitude>
+        <Latitude>51.473360251316855</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006001145</StopPointRef>
+      <CommonName>Clewer, Sebastopol PH</CommonName>
+      <Indicator>o/s</Indicator>
+      <LocalityName>Clewer</LocalityName>
+      <Location id="L98">
+        <Longitude>-0.6414470032</Longitude>
+        <Latitude>51.4749455645</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006245246</StopPointRef>
+      <CommonName>Clewer, Sebastopol PH</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Clewer</LocalityName>
+      <Location id="L99">
+        <Longitude>-0.6411580507</Longitude>
+        <Latitude>51.4749781851</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006379379</StopPointRef>
+      <CommonName>Windsor, Shaw Farm Gate</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Windsor</LocalityName>
+      <Location id="L100">
+        <Longitude>-0.5990865670</Longitude>
+        <Latitude>51.4678290097</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006379380</StopPointRef>
+      <CommonName>Windsor, Shaw Farm Gate</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Windsor</LocalityName>
+      <Location id="L101">
+        <Longitude>-0.5987757312</Longitude>
+        <Latitude>51.4676364616</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036000000068</StopPointRef>
+      <CommonName>Windsor, Sheet Street</CommonName>
+      <Indicator>Stop SS</Indicator>
+      <LocalityName>Windsor</LocalityName>
+      <Location id="L102">
+        <Longitude>-0.6062816493826495</Longitude>
+        <Latitude>51.479354293836835</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006870870</StopPointRef>
+      <CommonName>Sunninghill, Silwood Park</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Sunninghill</LocalityName>
+      <Location id="L103">
+        <Longitude>-0.6386182527</Longitude>
+        <Latitude>51.4103134051</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006870871</StopPointRef>
+      <CommonName>Sunninghill, Silwood Park</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Sunninghill</LocalityName>
+      <Location id="L104">
+        <Longitude>-0.6387052968</Longitude>
+        <Latitude>51.4102874395</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006727727</StopPointRef>
+      <CommonName>South Ascot, St Marys Road</CommonName>
+      <Indicator>E-bound</Indicator>
+      <LocalityName>South Ascot</LocalityName>
+      <Location id="L105">
+        <Longitude>-0.6633170765</Longitude>
+        <Latitude>51.3966418413</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006663663</StopPointRef>
+      <CommonName>South Ascot, St Marys Road</CommonName>
+      <Indicator>W-bound</Indicator>
+      <LocalityName>South Ascot</LocalityName>
+      <Location id="L106">
+        <Longitude>-0.6646153024</Longitude>
+        <Latitude>51.3969803578</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006634634</StopPointRef>
+      <CommonName>Sunninghill, St Michaels School</CommonName>
+      <Indicator>o/s</Indicator>
+      <LocalityName>Sunninghill</LocalityName>
+      <Location id="L107">
+        <Longitude>-0.6550417393</Longitude>
+        <Latitude>51.4023740936</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006002297</StopPointRef>
+      <CommonName>Sunninghill, St Michaels School</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Sunninghill</LocalityName>
+      <Location id="L108">
+        <Longitude>-0.6550203787</Longitude>
+        <Latitude>51.4021220680</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006640641</StopPointRef>
+      <CommonName>Ascot, Station Hill</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Ascot</LocalityName>
+      <Location id="L109">
+        <Longitude>-0.6762906132</Longitude>
+        <Latitude>51.4108168232</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006640640</StopPointRef>
+      <CommonName>Ascot, Station Hill</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Ascot</LocalityName>
+      <Location id="L110">
+        <Longitude>-0.6762867197</Longitude>
+        <Latitude>51.4109516612</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006257262</StopPointRef>
+      <CommonName>Dedworth, Tesco</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Dedworth</LocalityName>
+      <Location id="L111">
+        <Longitude>-0.6482245845</Longitude>
+        <Latitude>51.4780182361</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006256256</StopPointRef>
+      <CommonName>Dedworth, The Maypole</CommonName>
+      <Indicator>W-bound</Indicator>
+      <LocalityName>Dedworth</LocalityName>
+      <Location id="L112">
+        <Longitude>-0.6456560952</Longitude>
+        <Latitude>51.4777098497</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006001387</StopPointRef>
+      <CommonName>Windsor Great Park, The Village</CommonName>
+      <Indicator>northbound</Indicator>
+      <LocalityName>Windsor Great Park</LocalityName>
+      <Location id="L113">
+        <Longitude>-0.6283364758</Longitude>
+        <Latitude>51.4420527180</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006002387</StopPointRef>
+      <CommonName>Windsor Great Park, The Village</CommonName>
+      <Indicator>southbound</Indicator>
+      <LocalityName>Windsor Great Park</LocalityName>
+      <Location id="L114">
+        <Longitude>-0.6282757093</Longitude>
+        <Latitude>51.4421599125</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006218220</StopPointRef>
+      <CommonName>Windsor Town Centre, Theatre Royal</CommonName>
+      <Indicator>Stop G</Indicator>
+      <LocalityName>Windsor Town Centre</LocalityName>
+      <Location id="L115">
+        <Longitude>-0.6076002732</Longitude>
+        <Latitude>51.4842150869</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006258258</StopPointRef>
+      <CommonName>Dedworth, Tinkers Lane</CommonName>
+      <Indicator>nr</Indicator>
+      <LocalityName>Dedworth</LocalityName>
+      <Location id="L116">
+        <Longitude>-0.6527333024</Longitude>
+        <Latitude>51.4784567751</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006766766</StopPointRef>
+      <CommonName>Dedworth, Tinkers Lane South</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Dedworth</LocalityName>
+      <Location id="L117">
+        <Longitude>-0.6526024640</Longitude>
+        <Latitude>51.4745886886</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006383383</StopPointRef>
+      <CommonName>Old Windsor, Toby Carvery</CommonName>
+      <Indicator>o/s</Indicator>
+      <LocalityName>Old Windsor</LocalityName>
+      <Location id="L118">
+        <Longitude>-0.5846566113</Longitude>
+        <Latitude>51.4628449493</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006383384</StopPointRef>
+      <CommonName>Old Windsor, Toby Carvery</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Old Windsor</LocalityName>
+      <Location id="L119">
+        <Longitude>-0.5839330117</Longitude>
+        <Latitude>51.4625035045</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036000000069</StopPointRef>
+      <CommonName>Windsor, Trevelyan School</CommonName>
+      <Indicator>Stop TX</Indicator>
+      <LocalityName>Windsor</LocalityName>
+      <Location id="L120">
+        <Longitude>-0.6167110761148487</Longitude>
+        <Latitude>51.471047957511225</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036000000070</StopPointRef>
+      <CommonName>Windsor, Trevelyan School</CommonName>
+      <Indicator>Stop TY</Indicator>
+      <LocalityName>Windsor</LocalityName>
+      <Location id="L121">
+        <Longitude>-0.6164853802460947</Longitude>
+        <Latitude>51.47108137299617</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006002292</StopPointRef>
+      <CommonName>South Ascot, Victoria Road</CommonName>
+      <Indicator>N-bound</Indicator>
+      <LocalityName>South Ascot</LocalityName>
+      <Location id="L122">
+        <Longitude>-0.6713973746</Longitude>
+        <Latitude>51.4025336539</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006659659</StopPointRef>
+      <CommonName>South Ascot, Victoria Road</CommonName>
+      <Indicator>S-bound</Indicator>
+      <LocalityName>South Ascot</LocalityName>
+      <Location id="L123">
+        <Longitude>-0.6710994777</Longitude>
+        <Latitude>51.4023953946</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006772772</StopPointRef>
+      <CommonName>Dedworth, Wolf Lane</CommonName>
+      <Indicator>Opp 135</Indicator>
+      <LocalityName>Dedworth</LocalityName>
+      <Location id="L124">
+        <Longitude>-0.6506025179</Longitude>
+        <Latitude>51.4730730123</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>036006755755</StopPointRef>
+      <CommonName>Windsor Town Centre, York House</CommonName>
+      <Indicator>o/s</Indicator>
+      <LocalityName>Windsor Town Centre</LocalityName>
+      <Location id="L125">
+        <Longitude>-0.6063197727</Longitude>
+        <Latitude>51.4789754760</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+  </StopPoints>
+  <RouteSections>
+    <RouteSection id="RS23545">
+      <RouteLink id="RL23545_538">
+        <From>
+          <StopPointRef>036006003016</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006650650</StopPointRef>
+        </To>
+        <Distance>777</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_533">
+        <From>
+          <StopPointRef>036006650650</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006640640</StopPointRef>
+        </To>
+        <Distance>698</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_1140">
+        <From>
+          <StopPointRef>036006640640</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006654655</StopPointRef>
+        </To>
+        <Distance>497</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_33">
+        <From>
+          <StopPointRef>036006654655</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006659659</StopPointRef>
+        </To>
+        <Distance>698</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_1298">
+        <From>
+          <StopPointRef>036006659659</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006661661</StopPointRef>
+        </To>
+        <Distance>334</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_308">
+        <From>
+          <StopPointRef>036006661661</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006727727</StopPointRef>
+        </To>
+        <Distance>542</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_1124">
+        <From>
+          <StopPointRef>036006727727</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006630630</StopPointRef>
+        </To>
+        <Distance>300</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_47">
+        <From>
+          <StopPointRef>036006630630</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036000000019</StopPointRef>
+        </To>
+        <Distance>200</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_228">
+        <From>
+          <StopPointRef>036000000019</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006632632</StopPointRef>
+        </To>
+        <Distance>261</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_573">
+        <From>
+          <StopPointRef>036006632632</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006634634</StopPointRef>
+        </To>
+        <Distance>265</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_1127">
+        <From>
+          <StopPointRef>036006634634</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036000000023</StopPointRef>
+        </To>
+        <Distance>255</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_948">
+        <From>
+          <StopPointRef>036000000023</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036000000022</StopPointRef>
+        </To>
+        <Distance>301</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_665">
+        <From>
+          <StopPointRef>036000000022</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006620620</StopPointRef>
+        </To>
+        <Distance>275</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_746">
+        <From>
+          <StopPointRef>036006620620</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006618619</StopPointRef>
+        </To>
+        <Distance>321</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_876">
+        <From>
+          <StopPointRef>036006618619</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006873874</StopPointRef>
+        </To>
+        <Distance>583</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_173">
+        <From>
+          <StopPointRef>036006873874</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006617617</StopPointRef>
+        </To>
+        <Distance>523</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_171">
+        <From>
+          <StopPointRef>036006617617</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006872873</StopPointRef>
+        </To>
+        <Distance>288</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_977">
+        <From>
+          <StopPointRef>036006872873</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036000000017</StopPointRef>
+        </To>
+        <Distance>335</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_979">
+        <From>
+          <StopPointRef>036000000017</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006624624</StopPointRef>
+        </To>
+        <Distance>450</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_549">
+        <From>
+          <StopPointRef>036006624624</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006625625</StopPointRef>
+        </To>
+        <Distance>350</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_311">
+        <From>
+          <StopPointRef>036006625625</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036000000015</StopPointRef>
+        </To>
+        <Distance>232</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_596">
+        <From>
+          <StopPointRef>036000000015</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006001304</StopPointRef>
+        </To>
+        <Distance>232</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_564">
+        <From>
+          <StopPointRef>036006001304</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006871872</StopPointRef>
+        </To>
+        <Distance>608</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_840">
+        <From>
+          <StopPointRef>036006871872</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006638638</StopPointRef>
+        </To>
+        <Distance>421</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_207">
+        <From>
+          <StopPointRef>036006638638</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006870871</StopPointRef>
+        </To>
+        <Distance>372</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_1065">
+        <From>
+          <StopPointRef>036006870871</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006636636</StopPointRef>
+        </To>
+        <Distance>671</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_553">
+        <From>
+          <StopPointRef>036006636636</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006001308</StopPointRef>
+        </To>
+        <Distance>502</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_587">
+        <From>
+          <StopPointRef>036006001308</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006770770</StopPointRef>
+        </To>
+        <Distance>698</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_359">
+        <From>
+          <StopPointRef>036006770770</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380N568F013</StopPointRef>
+        </To>
+        <Distance>361</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_28">
+        <From>
+          <StopPointRef>0380N568F013</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006001387</StopPointRef>
+        </To>
+        <Distance>3472</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_1243">
+        <From>
+          <StopPointRef>036006001387</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036000006392</StopPointRef>
+        </To>
+        <Distance>1660</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_337">
+        <From>
+          <StopPointRef>036000006392</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006001400</StopPointRef>
+        </To>
+        <Distance>1526</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_1001">
+        <From>
+          <StopPointRef>036006001400</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>40004401004A</StopPointRef>
+        </To>
+        <Distance>1691</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_296">
+        <From>
+          <StopPointRef>40004401004A</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>40004401003A</StopPointRef>
+        </To>
+        <Distance>571</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_61">
+        <From>
+          <StopPointRef>40004401003A</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>40004401002A</StopPointRef>
+        </To>
+        <Distance>189</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_922">
+        <From>
+          <StopPointRef>40004401002A</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006389389</StopPointRef>
+        </To>
+        <Distance>672</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_71">
+        <From>
+          <StopPointRef>036006389389</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006387387</StopPointRef>
+        </To>
+        <Distance>468</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_755">
+        <From>
+          <StopPointRef>036006387387</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006385385</StopPointRef>
+        </To>
+        <Distance>479</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_775">
+        <From>
+          <StopPointRef>036006385385</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006383383</StopPointRef>
+        </To>
+        <Distance>471</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_1253">
+        <From>
+          <StopPointRef>036006383383</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006381381</StopPointRef>
+        </To>
+        <Distance>370</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_274">
+        <From>
+          <StopPointRef>036006381381</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006379380</StopPointRef>
+        </To>
+        <Distance>794</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_1055">
+        <From>
+          <StopPointRef>036006379380</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036000000027</StopPointRef>
+        </To>
+        <Distance>899</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_949">
+        <From>
+          <StopPointRef>036000000027</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036000000026</StopPointRef>
+        </To>
+        <Distance>241</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_110">
+        <From>
+          <StopPointRef>036000000026</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036000000069</StopPointRef>
+        </To>
+        <Distance>345</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_1261">
+        <From>
+          <StopPointRef>036000000069</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006235236</StopPointRef>
+        </To>
+        <Distance>321</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_660">
+        <From>
+          <StopPointRef>036006235236</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006374375</StopPointRef>
+        </To>
+        <Distance>884</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_13">
+        <From>
+          <StopPointRef>036006374375</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006376377</StopPointRef>
+        </To>
+        <Distance>365</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_494">
+        <From>
+          <StopPointRef>036006376377</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036000000068</StopPointRef>
+        </To>
+        <Distance>193</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_1056">
+        <From>
+          <StopPointRef>036000000068</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006218218</StopPointRef>
+        </To>
+        <Distance>423</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_50">
+        <From>
+          <StopPointRef>036006218218</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006212212</StopPointRef>
+        </To>
+        <Distance>892</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_26">
+        <From>
+          <StopPointRef>036006212212</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006209209</StopPointRef>
+        </To>
+        <Distance>616</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_116">
+        <From>
+          <StopPointRef>036006209209</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006856856</StopPointRef>
+        </To>
+        <Distance>1316</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_621">
+        <From>
+          <StopPointRef>036006856856</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006239239</StopPointRef>
+        </To>
+        <Distance>358</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_2">
+        <From>
+          <StopPointRef>036006239239</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006241241</StopPointRef>
+        </To>
+        <Distance>309</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_523">
+        <From>
+          <StopPointRef>036006241241</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006243243</StopPointRef>
+        </To>
+        <Distance>261</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_756">
+        <From>
+          <StopPointRef>036006243243</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006001145</StopPointRef>
+        </To>
+        <Distance>283</Distance>
+      </RouteLink>
+      <RouteLink id="RL23545_1049">
+        <From>
+          <StopPointRef>036006001145</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006256256</StopPointRef>
+        </To>
+        <Distance>455</Distance>
+      </RouteLink>
+    </RouteSection>
+    <RouteSection id="RS23546">
+      <RouteLink id="RL23546_1220">
+        <From>
+          <StopPointRef>036006256256</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006257262</StopPointRef>
+        </To>
+        <Distance>178</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_1187">
+        <From>
+          <StopPointRef>036006257262</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006258258</StopPointRef>
+        </To>
+        <Distance>317</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_1251">
+        <From>
+          <StopPointRef>036006258258</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006001462</StopPointRef>
+        </To>
+        <Distance>238</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_694">
+        <From>
+          <StopPointRef>036006001462</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006001463</StopPointRef>
+        </To>
+        <Distance>157</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_54">
+        <From>
+          <StopPointRef>036006001463</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006766766</StopPointRef>
+        </To>
+        <Distance>90</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_1252">
+        <From>
+          <StopPointRef>036006766766</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006772772</StopPointRef>
+        </To>
+        <Distance>289</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_1394">
+        <From>
+          <StopPointRef>036006772772</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006002463</StopPointRef>
+        </To>
+        <Distance>227</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_919">
+        <From>
+          <StopPointRef>036006002463</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006249249</StopPointRef>
+        </To>
+        <Distance>282</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_204">
+        <From>
+          <StopPointRef>036006249249</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006247247</StopPointRef>
+        </To>
+        <Distance>217</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_444">
+        <From>
+          <StopPointRef>036006247247</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006245246</StopPointRef>
+        </To>
+        <Distance>182</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_1050">
+        <From>
+          <StopPointRef>036006245246</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006243244</StopPointRef>
+        </To>
+        <Distance>145</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_69">
+        <From>
+          <StopPointRef>036006243244</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036000000039</StopPointRef>
+        </To>
+        <Distance>206</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_1013">
+        <From>
+          <StopPointRef>036000000039</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006241242</StopPointRef>
+        </To>
+        <Distance>193</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_524">
+        <From>
+          <StopPointRef>036006241242</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006239240</StopPointRef>
+        </To>
+        <Distance>201</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_1">
+        <From>
+          <StopPointRef>036006239240</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036000000047</StopPointRef>
+        </To>
+        <Distance>437</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_724">
+        <From>
+          <StopPointRef>036000000047</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006001251</StopPointRef>
+        </To>
+        <Distance>1470</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_117">
+        <From>
+          <StopPointRef>036006001251</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006212213</StopPointRef>
+        </To>
+        <Distance>596</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_27">
+        <From>
+          <StopPointRef>036006212213</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006218220</StopPointRef>
+        </To>
+        <Distance>807</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_1247">
+        <From>
+          <StopPointRef>036006218220</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006216217</StopPointRef>
+        </To>
+        <Distance>347</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_874">
+        <From>
+          <StopPointRef>036006216217</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006755755</StopPointRef>
+        </To>
+        <Distance>335</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_1415">
+        <From>
+          <StopPointRef>036006755755</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006376376</StopPointRef>
+        </To>
+        <Distance>239</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_493">
+        <From>
+          <StopPointRef>036006376376</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006374374</StopPointRef>
+        </To>
+        <Distance>345</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_14">
+        <From>
+          <StopPointRef>036006374374</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006235235</StopPointRef>
+        </To>
+        <Distance>326</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_661">
+        <From>
+          <StopPointRef>036006235235</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036000000070</StopPointRef>
+        </To>
+        <Distance>318</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_1263">
+        <From>
+          <StopPointRef>036000000070</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036000000025</StopPointRef>
+        </To>
+        <Distance>330</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_109">
+        <From>
+          <StopPointRef>036000000025</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006001272</StopPointRef>
+        </To>
+        <Distance>314</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_108">
+        <From>
+          <StopPointRef>036006001272</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006379379</StopPointRef>
+        </To>
+        <Distance>1159</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_1054">
+        <From>
+          <StopPointRef>036006379379</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006381382</StopPointRef>
+        </To>
+        <Distance>1009</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_275">
+        <From>
+          <StopPointRef>036006381382</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006383384</StopPointRef>
+        </To>
+        <Distance>332</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_1254">
+        <From>
+          <StopPointRef>036006383384</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006764764</StopPointRef>
+        </To>
+        <Distance>331</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_777">
+        <From>
+          <StopPointRef>036006764764</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006386386</StopPointRef>
+        </To>
+        <Distance>333</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_867">
+        <From>
+          <StopPointRef>036006386386</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006387388</StopPointRef>
+        </To>
+        <Distance>287</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_754">
+        <From>
+          <StopPointRef>036006387388</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006389390</StopPointRef>
+        </To>
+        <Distance>394</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_70">
+        <From>
+          <StopPointRef>036006389390</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>40004401002B</StopPointRef>
+        </To>
+        <Distance>626</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_923">
+        <From>
+          <StopPointRef>40004401002B</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>40004401003B</StopPointRef>
+        </To>
+        <Distance>293</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_62">
+        <From>
+          <StopPointRef>40004401003B</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006002400</StopPointRef>
+        </To>
+        <Distance>2282</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_1002">
+        <From>
+          <StopPointRef>036006002400</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036000005392</StopPointRef>
+        </To>
+        <Distance>1460</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_336">
+        <From>
+          <StopPointRef>036000005392</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006002387</StopPointRef>
+        </To>
+        <Distance>1667</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_1244">
+        <From>
+          <StopPointRef>036006002387</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380N578F014</StopPointRef>
+        </To>
+        <Distance>3473</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_29">
+        <From>
+          <StopPointRef>0380N578F014</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006867867</StopPointRef>
+        </To>
+        <Distance>337</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_360">
+        <From>
+          <StopPointRef>036006867867</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006635635</StopPointRef>
+        </To>
+        <Distance>794</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_586">
+        <From>
+          <StopPointRef>036006635635</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006636637</StopPointRef>
+        </To>
+        <Distance>545</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_552">
+        <From>
+          <StopPointRef>036006636637</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006870870</StopPointRef>
+        </To>
+        <Distance>548</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_1066">
+        <From>
+          <StopPointRef>036006870870</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006002306</StopPointRef>
+        </To>
+        <Distance>375</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_208">
+        <From>
+          <StopPointRef>036006002306</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006871871</StopPointRef>
+        </To>
+        <Distance>408</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_839">
+        <From>
+          <StopPointRef>036006871871</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006626626</StopPointRef>
+        </To>
+        <Distance>634</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_559">
+        <From>
+          <StopPointRef>036006626626</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036000000016</StopPointRef>
+        </To>
+        <Distance>192</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_597">
+        <From>
+          <StopPointRef>036000000016</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006004301</StopPointRef>
+        </To>
+        <Distance>255</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_312">
+        <From>
+          <StopPointRef>036006004301</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006002301</StopPointRef>
+        </To>
+        <Distance>478</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_548">
+        <From>
+          <StopPointRef>036006002301</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036000000018</StopPointRef>
+        </To>
+        <Distance>329</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_978">
+        <From>
+          <StopPointRef>036000000018</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006872872</StopPointRef>
+        </To>
+        <Distance>395</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_257">
+        <From>
+          <StopPointRef>036006872872</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006873873</StopPointRef>
+        </To>
+        <Distance>869</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_172">
+        <From>
+          <StopPointRef>036006873873</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006618618</StopPointRef>
+        </To>
+        <Distance>470</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_875">
+        <From>
+          <StopPointRef>036006618618</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006620621</StopPointRef>
+        </To>
+        <Distance>390</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_745">
+        <From>
+          <StopPointRef>036006620621</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036000000021</StopPointRef>
+        </To>
+        <Distance>222</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_664">
+        <From>
+          <StopPointRef>036000000021</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036000000024</StopPointRef>
+        </To>
+        <Distance>280</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_947">
+        <From>
+          <StopPointRef>036000000024</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006002297</StopPointRef>
+        </To>
+        <Distance>286</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_1128">
+        <From>
+          <StopPointRef>036006002297</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006632633</StopPointRef>
+        </To>
+        <Distance>274</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_574">
+        <From>
+          <StopPointRef>036006632633</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036000000020</StopPointRef>
+        </To>
+        <Distance>231</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_227">
+        <From>
+          <StopPointRef>036000000020</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006630631</StopPointRef>
+        </To>
+        <Distance>185</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_46">
+        <From>
+          <StopPointRef>036006630631</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006663663</StopPointRef>
+        </To>
+        <Distance>409</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_1123">
+        <From>
+          <StopPointRef>036006663663</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006661662</StopPointRef>
+        </To>
+        <Distance>469</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_307">
+        <From>
+          <StopPointRef>036006661662</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006002292</StopPointRef>
+        </To>
+        <Distance>331</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_1297">
+        <From>
+          <StopPointRef>036006002292</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006654654</StopPointRef>
+        </To>
+        <Distance>652</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_32">
+        <From>
+          <StopPointRef>036006654654</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006640641</StopPointRef>
+        </To>
+        <Distance>499</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_1141">
+        <From>
+          <StopPointRef>036006640641</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006650651</StopPointRef>
+        </To>
+        <Distance>704</Distance>
+      </RouteLink>
+      <RouteLink id="RL23546_534">
+        <From>
+          <StopPointRef>036006650651</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>036006003016</StopPointRef>
+        </To>
+        <Distance>824</Distance>
+      </RouteLink>
+    </RouteSection>
+  </RouteSections>
+  <Routes>
+    <Route id="RT23545">
+      <Description>Ascot - Dedworth</Description>
+      <RouteSectionRef>RS23545</RouteSectionRef>
+    </Route>
+    <Route id="RT23546">
+      <Description>Ascot - Dedworth</Description>
+      <RouteSectionRef>RS23546</RouteSectionRef>
+    </Route>
+  </Routes>
+  <JourneyPatternSections>
+    <JourneyPatternSection id="JPS23545">
+      <JourneyPatternTimingLink id="JPTL23545_538">
+        <From SequenceNumber="1">
+          <Activity>pickUp</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006003016</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="2">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006650650</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_538</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_533">
+        <From SequenceNumber="2">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006650650</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="3">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006640640</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_533</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_1140">
+        <From SequenceNumber="3">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006640640</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="4">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006654655</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_1140</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_33">
+        <From SequenceNumber="4">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006654655</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="5">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006659659</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_33</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_1298">
+        <From SequenceNumber="5">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006659659</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="6">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006661661</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_1298</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_308">
+        <From SequenceNumber="6">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006661661</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="7">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006727727</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_308</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_1124">
+        <From SequenceNumber="7">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006727727</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="8">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006630630</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_1124</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_47">
+        <From SequenceNumber="8">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006630630</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="9">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036000000019</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_47</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_228">
+        <From SequenceNumber="9">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036000000019</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="10">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006632632</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_228</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_573">
+        <From SequenceNumber="10">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006632632</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="11">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006634634</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_573</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_1127">
+        <From SequenceNumber="11">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006634634</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="12">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036000000023</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_1127</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_948">
+        <From SequenceNumber="12">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036000000023</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="13">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036000000022</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_948</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_665">
+        <From SequenceNumber="13">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036000000022</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="14">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006620620</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_665</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_746">
+        <From SequenceNumber="14">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006620620</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="15">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006618619</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_746</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_876">
+        <From SequenceNumber="15">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006618619</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="16">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006873874</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_876</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_173">
+        <From SequenceNumber="16">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006873874</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="17">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006617617</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_173</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_171">
+        <From SequenceNumber="17">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006617617</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="18">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006872873</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_171</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_977">
+        <From SequenceNumber="18">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006872873</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="19">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036000000017</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_977</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_979">
+        <From SequenceNumber="19">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036000000017</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="20">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006624624</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_979</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_549">
+        <From SequenceNumber="20">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006624624</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="21">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006625625</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_549</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_311">
+        <From SequenceNumber="21">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006625625</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="22">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036000000015</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_311</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_596">
+        <From SequenceNumber="22">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036000000015</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="23">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006001304</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_596</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_564">
+        <From SequenceNumber="23">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006001304</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="24">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006871872</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_564</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_840">
+        <From SequenceNumber="24">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006871872</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="25">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006638638</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_840</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_207">
+        <From SequenceNumber="25">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006638638</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="26">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006870871</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_207</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_1065">
+        <From SequenceNumber="26">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006870871</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="27">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006636636</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_1065</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_553">
+        <From SequenceNumber="27">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006636636</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="28">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006001308</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_553</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_587">
+        <From SequenceNumber="28">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006001308</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="29">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006770770</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_587</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_359">
+        <From SequenceNumber="29">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006770770</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="30">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>0380N568F013</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_359</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_28">
+        <From SequenceNumber="30">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>0380N568F013</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="31">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006001387</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_28</RouteLinkRef>
+        <RunTime>PT9M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_1243">
+        <From SequenceNumber="31">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006001387</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="32">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036000006392</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_1243</RouteLinkRef>
+        <RunTime>PT3M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_337">
+        <From SequenceNumber="32">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036000006392</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="33">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006001400</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_337</RouteLinkRef>
+        <RunTime>PT3M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_1001">
+        <From SequenceNumber="33">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006001400</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="34">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>40004401004A</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_1001</RouteLinkRef>
+        <RunTime>PT5M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_296">
+        <From SequenceNumber="34">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>40004401004A</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="35">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>40004401003A</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_296</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_61">
+        <From SequenceNumber="35">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>40004401003A</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="36">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>40004401002A</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_61</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_922">
+        <From SequenceNumber="36">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>40004401002A</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="37">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006389389</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_922</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_71">
+        <From SequenceNumber="37">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006389389</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="38">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006387387</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_71</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_755">
+        <From SequenceNumber="38">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006387387</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="39">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006385385</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_755</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_775">
+        <From SequenceNumber="39">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006385385</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="40">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006383383</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_775</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_1253">
+        <From SequenceNumber="40">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006383383</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="41">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006381381</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_1253</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_274">
+        <From SequenceNumber="41">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006381381</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="42">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006379380</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_274</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_1055">
+        <From SequenceNumber="42">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006379380</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="43">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036000000027</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_1055</RouteLinkRef>
+        <RunTime>PT3M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_949">
+        <From SequenceNumber="43">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036000000027</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="44">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036000000026</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_949</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_110">
+        <From SequenceNumber="44">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036000000026</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="45">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036000000069</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_110</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_1261">
+        <From SequenceNumber="45">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036000000069</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="46">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006235236</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_1261</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_660">
+        <From SequenceNumber="46">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006235236</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="47">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006374375</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_660</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_13">
+        <From SequenceNumber="47">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006374375</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="48">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006376377</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_13</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_494">
+        <From SequenceNumber="48">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006376377</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="49">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036000000068</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_494</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_1056">
+        <From SequenceNumber="49">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036000000068</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="50">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006218218</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_1056</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_50">
+        <From SequenceNumber="50">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006218218</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="51">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006212212</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_50</RouteLinkRef>
+        <RunTime>PT3M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_26">
+        <From SequenceNumber="51">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006212212</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="52">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006209209</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_26</RouteLinkRef>
+        <RunTime>PT3M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_116">
+        <From SequenceNumber="52">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006209209</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="53">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006856856</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_116</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_621">
+        <From SequenceNumber="53">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006856856</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="54">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006239239</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_621</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_2">
+        <From SequenceNumber="54">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006239239</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="55">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006241241</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_2</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_523">
+        <From SequenceNumber="55">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006241241</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="56">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006243243</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_523</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_756">
+        <From SequenceNumber="56">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006243243</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="57">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006001145</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_756</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23545_1049">
+        <From SequenceNumber="57">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006001145</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="58">
+          <Activity>setDown</Activity>
+          <DynamicDestinationDisplay>Dedworth</DynamicDestinationDisplay>
+          <StopPointRef>036006256256</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23545_1049</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+    </JourneyPatternSection>
+    <JourneyPatternSection id="JPS23546">
+      <JourneyPatternTimingLink id="JPTL23546_1220">
+        <From SequenceNumber="1">
+          <Activity>pickUp</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006256256</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="2">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006257262</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_1220</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_1187">
+        <From SequenceNumber="2">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006257262</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="3">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006258258</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_1187</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_1251">
+        <From SequenceNumber="3">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006258258</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="4">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006001462</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_1251</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_694">
+        <From SequenceNumber="4">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006001462</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="5">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006001463</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_694</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_54">
+        <From SequenceNumber="5">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006001463</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="6">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006766766</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_54</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_1252">
+        <From SequenceNumber="6">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006766766</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="7">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006772772</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_1252</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_1394">
+        <From SequenceNumber="7">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006772772</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="8">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006002463</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_1394</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_919">
+        <From SequenceNumber="8">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006002463</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="9">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006249249</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_919</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_204">
+        <From SequenceNumber="9">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006249249</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="10">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006247247</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_204</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_444">
+        <From SequenceNumber="10">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006247247</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="11">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006245246</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_444</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_1050">
+        <From SequenceNumber="11">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006245246</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="12">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006243244</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_1050</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_69">
+        <From SequenceNumber="12">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006243244</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="13">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036000000039</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_69</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_1013">
+        <From SequenceNumber="13">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036000000039</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="14">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006241242</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_1013</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_524">
+        <From SequenceNumber="14">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006241242</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="15">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006239240</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_524</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_1">
+        <From SequenceNumber="15">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006239240</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="16">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036000000047</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_1</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_724">
+        <From SequenceNumber="16">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036000000047</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="17">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006001251</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_724</RouteLinkRef>
+        <RunTime>PT8M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_117">
+        <From SequenceNumber="17">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006001251</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="18">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006212213</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_117</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_27">
+        <From SequenceNumber="18">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006212213</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="19">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006218220</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_27</RouteLinkRef>
+        <RunTime>PT4M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_1247">
+        <From SequenceNumber="19">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006218220</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="20">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006216217</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_1247</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_874">
+        <From SequenceNumber="20">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006216217</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="21">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006755755</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_874</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_1415">
+        <From SequenceNumber="21">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006755755</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="22">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006376376</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_1415</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_493">
+        <From SequenceNumber="22">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006376376</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="23">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006374374</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_493</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_14">
+        <From SequenceNumber="23">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006374374</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="24">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006235235</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_14</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_661">
+        <From SequenceNumber="24">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006235235</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="25">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036000000070</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_661</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_1263">
+        <From SequenceNumber="25">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036000000070</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="26">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036000000025</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_1263</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_109">
+        <From SequenceNumber="26">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036000000025</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="27">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006001272</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_109</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_108">
+        <From SequenceNumber="27">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006001272</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="28">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006379379</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_108</RouteLinkRef>
+        <RunTime>PT3M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_1054">
+        <From SequenceNumber="28">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006379379</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="29">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006381382</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_1054</RouteLinkRef>
+        <RunTime>PT3M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_275">
+        <From SequenceNumber="29">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006381382</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="30">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006383384</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_275</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_1254">
+        <From SequenceNumber="30">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006383384</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="31">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006764764</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_1254</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_777">
+        <From SequenceNumber="31">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006764764</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="32">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006386386</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_777</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_867">
+        <From SequenceNumber="32">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006386386</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="33">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006387388</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_867</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_754">
+        <From SequenceNumber="33">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006387388</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="34">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006389390</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_754</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_70">
+        <From SequenceNumber="34">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006389390</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="35">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>40004401002B</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_70</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_923">
+        <From SequenceNumber="35">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>40004401002B</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="36">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>40004401003B</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_923</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_62">
+        <From SequenceNumber="36">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>40004401003B</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="37">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006002400</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_62</RouteLinkRef>
+        <RunTime>PT4M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_1002">
+        <From SequenceNumber="37">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006002400</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="38">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036000005392</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_1002</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_336">
+        <From SequenceNumber="38">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036000005392</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="39">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006002387</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_336</RouteLinkRef>
+        <RunTime>PT4M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_1244">
+        <From SequenceNumber="39">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006002387</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="40">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>0380N578F014</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_1244</RouteLinkRef>
+        <RunTime>PT6M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_29">
+        <From SequenceNumber="40">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>0380N578F014</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="41">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006867867</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_29</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_360">
+        <From SequenceNumber="41">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006867867</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="42">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006635635</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_360</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_586">
+        <From SequenceNumber="42">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006635635</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="43">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006636637</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_586</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_552">
+        <From SequenceNumber="43">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006636637</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="44">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006870870</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_552</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_1066">
+        <From SequenceNumber="44">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006870870</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="45">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006002306</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_1066</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_208">
+        <From SequenceNumber="45">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006002306</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="46">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006871871</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_208</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_839">
+        <From SequenceNumber="46">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006871871</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="47">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006626626</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_839</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_559">
+        <From SequenceNumber="47">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006626626</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="48">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036000000016</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_559</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_597">
+        <From SequenceNumber="48">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036000000016</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="49">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006004301</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_597</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_312">
+        <From SequenceNumber="49">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006004301</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="50">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006002301</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_312</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_548">
+        <From SequenceNumber="50">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006002301</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="51">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036000000018</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_548</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_978">
+        <From SequenceNumber="51">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036000000018</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="52">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006872872</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_978</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_257">
+        <From SequenceNumber="52">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006872872</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="53">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006873873</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_257</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_172">
+        <From SequenceNumber="53">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006873873</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="54">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006618618</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_172</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_875">
+        <From SequenceNumber="54">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006618618</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="55">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006620621</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_875</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_745">
+        <From SequenceNumber="55">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006620621</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="56">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036000000021</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_745</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_664">
+        <From SequenceNumber="56">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036000000021</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="57">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036000000024</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_664</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_947">
+        <From SequenceNumber="57">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036000000024</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="58">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006002297</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_947</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_1128">
+        <From SequenceNumber="58">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006002297</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="59">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006632633</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_1128</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_574">
+        <From SequenceNumber="59">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006632633</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="60">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036000000020</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_574</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_227">
+        <From SequenceNumber="60">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036000000020</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="61">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006630631</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_227</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_46">
+        <From SequenceNumber="61">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006630631</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="62">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006663663</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_46</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_1123">
+        <From SequenceNumber="62">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006663663</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="63">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006661662</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_1123</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_307">
+        <From SequenceNumber="63">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006661662</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="64">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006002292</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_307</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_1297">
+        <From SequenceNumber="64">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006002292</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="65">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006654654</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_1297</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_32">
+        <From SequenceNumber="65">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006654654</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="66">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006640641</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_32</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_1141">
+        <From SequenceNumber="66">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006640641</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="67">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006650651</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_1141</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23546_534">
+        <From SequenceNumber="67">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006650651</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="68">
+          <Activity>setDown</Activity>
+          <DynamicDestinationDisplay>Heatherwood Hospital Entrance</DynamicDestinationDisplay>
+          <StopPointRef>036006003016</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23546_534</RouteLinkRef>
+        <RunTime>PT3M0S</RunTime>
+      </JourneyPatternTimingLink>
+    </JourneyPatternSection>
+  </JourneyPatternSections>
+  <Operators>
+    <Operator id="OP111">
+      <NationalOperatorCode>CTNY</NationalOperatorCode>
+      <OperatorShortName>Thames Valley Buses</OperatorShortName>
+      <LicenceNumber>PH0005994</LicenceNumber>
+      <Garages>
+        <Garage>
+          <GarageCode>2</GarageCode>
+          <GarageName>Thames Valley Buses</GarageName>
+        </Garage>
+      </Garages>
+    </Operator>
+  </Operators>
+  <Services>
+    <Service>
+      <ServiceCode>PH0005994:155</ServiceCode>
+      <Lines>
+        <Line id="CTNY:PH0005994:155:1A">
+          <LineName>1A</LineName>
+          <OutboundDescription>
+            <Description>Ascot - Dedworth</Description>
+          </OutboundDescription>
+          <InboundDescription>
+            <Description>Dedworth - Ascot</Description>
+          </InboundDescription>
+        </Line>
+      </Lines>
+      <OperatingPeriod>
+        <StartDate>2026-01-04</StartDate>
+      </OperatingPeriod>
+      <RegisteredOperatorRef>OP111</RegisteredOperatorRef>
+      <Mode>bus</Mode>
+      <PublicUse>true</PublicUse>
+      <StandardService>
+        <Origin>Ascot</Origin>
+        <Destination>Dedworth</Destination>
+        <JourneyPattern id="JP23545">
+          <DestinationDisplay>Dedworth</DestinationDisplay>
+          <OperatorRef>OP111</OperatorRef>
+          <Direction>outbound</Direction>
+          <RouteRef>RT23545</RouteRef>
+          <JourneyPatternSectionRefs>JPS23545</JourneyPatternSectionRefs>
+        </JourneyPattern>
+        <JourneyPattern id="JP23546">
+          <DestinationDisplay>Heatherwood Hospital Entrance</DestinationDisplay>
+          <OperatorRef>OP111</OperatorRef>
+          <Direction>inbound</Direction>
+          <RouteRef>RT23546</RouteRef>
+          <JourneyPatternSectionRefs>JPS23546</JourneyPatternSectionRefs>
+        </JourneyPattern>
+      </StandardService>
+    </Service>
+  </Services>
+  <VehicleJourneys>
+    <VehicleJourney>
+      <OperatorRef>OP111</OperatorRef>
+      <Operational>
+        <Block>
+          <Description>1</Description>
+          <BlockNumber>1</BlockNumber>
+        </Block>
+        <TicketMachine>
+          <TicketMachineServiceCode>1A</TicketMachineServiceCode>
+          <JourneyCode>01</JourneyCode>
+        </TicketMachine>
+      </Operational>
+      <OperatingProfile>
+        <RegularDayType>
+          <DaysOfWeek>
+            <Monday />
+            <Tuesday />
+            <Wednesday />
+            <Thursday />
+            <Friday />
+          </DaysOfWeek>
+        </RegularDayType>
+        <BankHolidayOperation>
+          <DaysOfNonOperation>
+            <ChristmasDay />
+            <BoxingDay />
+            <GoodFriday />
+            <NewYearsDay />
+            <LateSummerBankHolidayNotScotland />
+            <MayDay />
+            <EasterMonday />
+            <SpringBank />
+            <ChristmasDayHoliday />
+            <BoxingDayHoliday />
+            <NewYearsDayHoliday />
+            <ChristmasEve />
+            <NewYearsEve />
+          </DaysOfNonOperation>
+        </BankHolidayOperation>
+      </OperatingProfile>
+      <GarageRef>2</GarageRef>
+      <VehicleJourneyCode>68393</VehicleJourneyCode>
+      <ServiceRef>PH0005994:155</ServiceRef>
+      <LineRef>CTNY:PH0005994:155:1A</LineRef>
+      <JourneyPatternRef>JP23545</JourneyPatternRef>
+      <DepartureTime>07:10:00</DepartureTime>
+    </VehicleJourney>
+    <VehicleJourney>
+      <OperatorRef>OP111</OperatorRef>
+      <Operational>
+        <Block>
+          <Description>1</Description>
+          <BlockNumber>1</BlockNumber>
+        </Block>
+        <TicketMachine>
+          <TicketMachineServiceCode>1A</TicketMachineServiceCode>
+          <JourneyCode>10</JourneyCode>
+        </TicketMachine>
+      </Operational>
+      <OperatingProfile>
+        <RegularDayType>
+          <DaysOfWeek>
+            <Monday />
+            <Tuesday />
+            <Wednesday />
+            <Thursday />
+            <Friday />
+          </DaysOfWeek>
+        </RegularDayType>
+        <BankHolidayOperation>
+          <DaysOfNonOperation>
+            <ChristmasDay />
+            <BoxingDay />
+            <GoodFriday />
+            <NewYearsDay />
+            <LateSummerBankHolidayNotScotland />
+            <MayDay />
+            <EasterMonday />
+            <SpringBank />
+            <ChristmasDayHoliday />
+            <BoxingDayHoliday />
+            <NewYearsDayHoliday />
+            <ChristmasEve />
+            <NewYearsEve />
+          </DaysOfNonOperation>
+        </BankHolidayOperation>
+      </OperatingProfile>
+      <GarageRef>2</GarageRef>
+      <VehicleJourneyCode>68394</VehicleJourneyCode>
+      <ServiceRef>PH0005994:155</ServiceRef>
+      <LineRef>CTNY:PH0005994:155:1A</LineRef>
+      <JourneyPatternRef>JP23546</JourneyPatternRef>
+      <DepartureTime>15:15:00</DepartureTime>
+    </VehicleJourney>
+  </VehicleJourneys>
+</TransXChange>

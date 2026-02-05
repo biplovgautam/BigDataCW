@@ -1,0 +1,3367 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TransXChange xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xsi:schemaLocation="http://www.transxchange.org.uk/ http://www.transxchange.org.uk/schema/2.1/TransXChange_general.xsd" CreationDateTime="2025-11-10T11:23:04Z" ModificationDateTime="2025-12-31T14:39:59Z" Modification="revise" RevisionNumber="10" FileName="299_20251231144000491.xml" SchemaVersion="2.4" RegistrationDocument="false" xmlns="http://www.transxchange.org.uk/">
+  <StopPoints>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380F662F319</StopPointRef>
+      <CommonName>Bracknell, Agar Crescent</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Bracknell</LocalityName>
+      <Location id="L1">
+        <Longitude>-0.7551832499</Longitude>
+        <Latitude>51.4247466298</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380F666F298</StopPointRef>
+      <CommonName>Bracknell, Agar Crescent</CommonName>
+      <Indicator>Opposite</Indicator>
+      <LocalityName>Bracknell</LocalityName>
+      <Location id="L2">
+        <Longitude>-0.7547516331</Longitude>
+        <Latitude>51.4247510381</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380F494G502</StopPointRef>
+      <CommonName>Bracknell, Arlington Square</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Bracknell</LocalityName>
+      <Location id="L3">
+        <Longitude>-0.7575538715</Longitude>
+        <Latitude>51.4179468096</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380F303G533</StopPointRef>
+      <CommonName>Bracknell, Arlington Square</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Bracknell</LocalityName>
+      <Location id="L4">
+        <Longitude>-0.7573335860</Longitude>
+        <Latitude>51.4181153238</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380F405G680</StopPointRef>
+      <CommonName>Priestwood, Boyd Court</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Priestwood</LocalityName>
+      <Location id="L5">
+        <Longitude>-0.7587900870</Longitude>
+        <Latitude>51.4195604909</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380F968G030</StopPointRef>
+      <CommonName>Bracknell, Bracknell Bus Station</CommonName>
+      <Indicator>Bay 3</Indicator>
+      <LocalityName>Bracknell</LocalityName>
+      <Location id="L6">
+        <Longitude>-0.7508477405</Longitude>
+        <Latitude>51.4138920579</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380F981G060</StopPointRef>
+      <CommonName>Bracknell, Bracknell Bus Station</CommonName>
+      <Indicator>Bay 6</Indicator>
+      <LocalityName>Bracknell</LocalityName>
+      <Location id="L7">
+        <Longitude>-0.7506606120</Longitude>
+        <Latitude>51.4138990558</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380F945G058</StopPointRef>
+      <CommonName>Bracknell, Bracknell Bus Station</CommonName>
+      <Indicator>N-bound</Indicator>
+      <LocalityName>Bracknell</LocalityName>
+      <Location id="L8">
+        <Longitude>-0.7511786255</Longitude>
+        <Latitude>51.4138865913</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380F840F158</StopPointRef>
+      <CommonName>Bracknell, Braybrooke Recreation Ground</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Bracknell</LocalityName>
+      <Location id="L9">
+        <Longitude>-0.7524189200</Longitude>
+        <Latitude>51.4237910639</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380F802F160</StopPointRef>
+      <CommonName>Bracknell, Braybrooke Recreation Ground</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Bracknell</LocalityName>
+      <Location id="L10">
+        <Longitude>-0.7529648241</Longitude>
+        <Latitude>51.4238148561</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380H001F216</StopPointRef>
+      <CommonName>Whitegrove, Broadrick Heath</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Whitegrove</LocalityName>
+      <Location id="L11">
+        <Longitude>-0.7357108693</Longitude>
+        <Latitude>51.4241336087</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380H060F183</StopPointRef>
+      <CommonName>Whitegrove, Broadrick Heath</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Whitegrove</LocalityName>
+      <Location id="L12">
+        <Longitude>-0.7348707117</Longitude>
+        <Latitude>51.4238278069</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380F948F013</StopPointRef>
+      <CommonName>Lawrence Hill, Bull Lane</CommonName>
+      <Indicator>adj 122</Indicator>
+      <LocalityName>Lawrence Hill</LocalityName>
+      <Location id="L13">
+        <Longitude>-0.7509015455</Longitude>
+        <Latitude>51.4224710585</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380F964F017</StopPointRef>
+      <CommonName>Lawrence Hill, Bull Lane</CommonName>
+      <Indicator>opp 122</Indicator>
+      <LocalityName>Lawrence Hill</LocalityName>
+      <Location id="L14">
+        <Longitude>-0.7506705116</Longitude>
+        <Latitude>51.4225045649</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380I489E049</StopPointRef>
+      <CommonName>Winkfield Row, Carnation Drive</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Winkfield Row</LocalityName>
+      <Location id="L15">
+        <Longitude>-0.7141052297</Longitude>
+        <Latitude>51.4313890133</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380J693D217</StopPointRef>
+      <CommonName>Winkfield, Church Road</CommonName>
+      <Indicator>NW-bound</Indicator>
+      <LocalityName>Winkfield</LocalityName>
+      <Location id="L16">
+        <Longitude>-0.6964918856</Longitude>
+        <Latitude>51.4416972507</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380K979F960</StopPointRef>
+      <CommonName>Brookside, Cranbourne Corner</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Brookside</LocalityName>
+      <Location id="L17">
+        <Longitude>-0.6783201777</Longitude>
+        <Latitude>51.4301907569</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380H257E040</StopPointRef>
+      <CommonName>Whitegrove, Five Ways Corner</CommonName>
+      <Indicator>N-bound</Indicator>
+      <LocalityName>Whitegrove</LocalityName>
+      <Location id="L18">
+        <Longitude>-0.7318248875</Longitude>
+        <Latitude>51.4315010960</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380L277E579</StopPointRef>
+      <CommonName>Cranbourne, Fleur De Lis</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Cranbourne</LocalityName>
+      <Location id="L19">
+        <Longitude>-0.6739474859</Longitude>
+        <Latitude>51.4356445449</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380I875E051</StopPointRef>
+      <CommonName>Winkfield, Forest Road - St Mary's School</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Winkfield</LocalityName>
+      <Location id="L20">
+        <Longitude>-0.7085536893</Longitude>
+        <Latitude>51.4313459760</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380H851E077</StopPointRef>
+      <CommonName>Hayley Green, Goose Corner</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Hayley Green</LocalityName>
+      <Location id="L21">
+        <Longitude>-0.7232732815</Longitude>
+        <Latitude>51.4317409885</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380G517G896</StopPointRef>
+      <CommonName>Bracknell, Goughs Lane</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Bracknell</LocalityName>
+      <Location id="L22">
+        <Longitude>-0.7427491431</Longitude>
+        <Latitude>51.4213318408</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380G517G881</StopPointRef>
+      <CommonName>Bracknell, Goughs Lane</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Bracknell</LocalityName>
+      <Location id="L23">
+        <Longitude>-0.7427528425</Longitude>
+        <Latitude>51.4211969996</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380F500F138</StopPointRef>
+      <CommonName>Bracknell, Hart Close</CommonName>
+      <Indicator>W-bound</Indicator>
+      <LocalityName>Bracknell</LocalityName>
+      <Location id="L24">
+        <Longitude>-0.7573125847</Longitude>
+        <Latitude>51.4236631981</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380I696D336</StopPointRef>
+      <CommonName>Maiden's Green, High Pines</CommonName>
+      <Indicator>nr</Indicator>
+      <LocalityName>Maiden's Green</LocalityName>
+      <Location id="L25">
+        <Longitude>-0.7091067126</Longitude>
+        <Latitude>51.4423493643</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380F847G384</StopPointRef>
+      <CommonName>Bracknell, High Street</CommonName>
+      <Indicator>W-bound</Indicator>
+      <LocalityName>Bracknell</LocalityName>
+      <Location id="L26">
+        <Longitude>-0.7525076836</Longitude>
+        <Latitude>51.4168321557</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380I723E085</StopPointRef>
+      <CommonName>Winkfield Row, Hollies Corner</CommonName>
+      <Indicator>nr</Indicator>
+      <LocalityName>Winkfield Row</LocalityName>
+      <Location id="L27">
+        <Longitude>-0.7108785514</Longitude>
+        <Latitude>51.4320549600</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380I749F994</StopPointRef>
+      <CommonName>Winkfield Row, Hollies Corner</CommonName>
+      <Indicator>S-bound</Indicator>
+      <LocalityName>Winkfield Row</LocalityName>
+      <Location id="L28">
+        <Longitude>-0.7103801081</Longitude>
+        <Latitude>51.4308535324</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380H103G958</StopPointRef>
+      <CommonName>Whitegrove, Innings Lane</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Whitegrove</LocalityName>
+      <Location id="L29">
+        <Longitude>-0.7343082962</Longitude>
+        <Latitude>51.4217985210</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380H121G972</StopPointRef>
+      <CommonName>Whitegrove, Innings Lane</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Whitegrove</LocalityName>
+      <Location id="L30">
+        <Longitude>-0.7340460147</Longitude>
+        <Latitude>51.4219215779</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380G996F625</StopPointRef>
+      <CommonName>Whitegrove, Joseph Court</CommonName>
+      <Indicator>Adj</Indicator>
+      <LocalityName>Whitegrove</LocalityName>
+      <Location id="L31">
+        <Longitude>-0.7356813130</Longitude>
+        <Latitude>51.4278110434</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380H011F634</StopPointRef>
+      <CommonName>Whitegrove, Joseph Court</CommonName>
+      <Indicator>Opp</Indicator>
+      <LocalityName>Whitegrove</LocalityName>
+      <Location id="L32">
+        <Longitude>-0.7354633809</Longitude>
+        <Latitude>51.4278896215</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380F506F259</StopPointRef>
+      <CommonName>Bracknell, Kennel Lane</CommonName>
+      <Indicator>N-bound</Indicator>
+      <LocalityName>Bracknell</LocalityName>
+      <Location id="L33">
+        <Longitude>-0.7571968105</Longitude>
+        <Latitude>51.4247500087</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380F513F298</StopPointRef>
+      <CommonName>Bracknell, Kennel Lane</CommonName>
+      <Indicator>S-bound</Indicator>
+      <LocalityName>Bracknell</LocalityName>
+      <Location id="L34">
+        <Longitude>-0.7570866469</Longitude>
+        <Latitude>51.4250995306</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380F350F038</StopPointRef>
+      <CommonName>Bracknell, Merryhill Road</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Bracknell</LocalityName>
+      <Location id="L35">
+        <Longitude>-0.7594937355</Longitude>
+        <Latitude>51.4227870932</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380F358F056</StopPointRef>
+      <CommonName>Bracknell, Merryhill Road</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Bracknell</LocalityName>
+      <Location id="L36">
+        <Longitude>-0.7593743268</Longitude>
+        <Latitude>51.4229476865</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380I538F034</StopPointRef>
+      <CommonName>Warfield Park, Mobile Home Site</CommonName>
+      <Indicator>In</Indicator>
+      <LocalityName>Warfield Park</LocalityName>
+      <Location id="L37">
+        <Longitude>-0.7136567585</Longitude>
+        <Latitude>51.4222571343</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380I875F555</StopPointRef>
+      <CommonName>Winkfield Row, Mushroom Castle Lane</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Winkfield Row</LocalityName>
+      <Location id="L38">
+        <Longitude>-0.7086793724</Longitude>
+        <Latitude>51.4268872894</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380G960G809</StopPointRef>
+      <CommonName>Bullbrook, Park Road</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Bullbrook</LocalityName>
+      <Location id="L39">
+        <Longitude>-0.7364012911</Longitude>
+        <Latitude>51.4204812811</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380G978G815</StopPointRef>
+      <CommonName>Bullbrook, Park Road</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Bullbrook</LocalityName>
+      <Location id="L40">
+        <Longitude>-0.7361410060</Longitude>
+        <Latitude>51.4205324277</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380K970E680</StopPointRef>
+      <CommonName>Cranbourne, Primary School</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Cranbourne</LocalityName>
+      <Location id="L41">
+        <Longitude>-0.6782628538</Longitude>
+        <Latitude>51.4366644201</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380F765G380</StopPointRef>
+      <CommonName>Bracknell, Skimped Hill Lane - Health Centre</CommonName>
+      <Indicator>NE-bound</Indicator>
+      <LocalityName>Bracknell</LocalityName>
+      <Location id="L42">
+        <Longitude>-0.7536875418</Longitude>
+        <Latitude>51.4168087372</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380H752F362</StopPointRef>
+      <CommonName>Whitegrove, Somerset Grove</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Whitegrove</LocalityName>
+      <Location id="L43">
+        <Longitude>-0.7248759152</Longitude>
+        <Latitude>51.4253291022</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380G728G844</StopPointRef>
+      <CommonName>Bullbrook, Spring Meadow</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Bullbrook</LocalityName>
+      <Location id="L44">
+        <Longitude>-0.7397282551</Longitude>
+        <Latitude>51.4208318168</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380G695G860</StopPointRef>
+      <CommonName>Bullbrook, Spring Meadow</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Bullbrook</LocalityName>
+      <Location id="L45">
+        <Longitude>-0.7401987676</Longitude>
+        <Latitude>51.4209807471</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380F357G936</StopPointRef>
+      <CommonName>Bracknell, St Anthony's Close</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Bracknell</LocalityName>
+      <Location id="L46">
+        <Longitude>-0.7594179096</Longitude>
+        <Latitude>51.4218691018</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380F373G899</StopPointRef>
+      <CommonName>Bracknell, St Anthony's Close</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Bracknell</LocalityName>
+      <Location id="L47">
+        <Longitude>-0.7591968643</Longitude>
+        <Latitude>51.4215340565</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380H229F455</StopPointRef>
+      <CommonName>Whitegrove, Tesco North Bracknell</CommonName>
+      <Indicator>o/s</Indicator>
+      <LocalityName>Whitegrove</LocalityName>
+      <Location id="L48">
+        <Longitude>-0.7323730727</Longitude>
+        <Latitude>51.4262466689</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380L286E368</StopPointRef>
+      <CommonName>Cranbourne, The Old Hatchet</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Cranbourne</LocalityName>
+      <Location id="L49">
+        <Longitude>-0.6737992349</Longitude>
+        <Latitude>51.4338084800</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380G344F380</StopPointRef>
+      <CommonName>Binfield, Warfield Road</CommonName>
+      <Indicator>E-bound</Indicator>
+      <LocalityName>Binfield</LocalityName>
+      <Location id="L50">
+        <Longitude>-0.7451173831</Longitude>
+        <Latitude>51.4257093715</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380G325F366</StopPointRef>
+      <CommonName>Binfield, Warfield Road</CommonName>
+      <Indicator>W-bound</Indicator>
+      <LocalityName>Binfield</LocalityName>
+      <Location id="L51">
+        <Longitude>-0.7453940365</Longitude>
+        <Latitude>51.4255864437</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380G868F519</StopPointRef>
+      <CommonName>Whitegrove, Westcotts Green</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Whitegrove</LocalityName>
+      <Location id="L52">
+        <Longitude>-0.7375482027</Longitude>
+        <Latitude>51.4268780034</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380G883F501</StopPointRef>
+      <CommonName>Whitegrove, Westcotts Green</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Whitegrove</LocalityName>
+      <Location id="L53">
+        <Longitude>-0.7373369671</Longitude>
+        <Latitude>51.4267138714</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380K083F799</StopPointRef>
+      <CommonName>Winkfield, Winkfield Manor</CommonName>
+      <Indicator>Opp</Indicator>
+      <LocalityName>Winkfield</LocalityName>
+      <Location id="L54">
+        <Longitude>-0.6912463806</Longitude>
+        <Latitude>51.4288880422</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380I567E567</StopPointRef>
+      <CommonName>Winkfield Row, Winkfield Row</CommonName>
+      <Indicator>S-bound</Indicator>
+      <LocalityName>Winkfield Row</LocalityName>
+      <Location id="L55">
+        <Longitude>-0.7128802101</Longitude>
+        <Latitude>51.4350533271</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380H648F552</StopPointRef>
+      <CommonName>Whitegrove, Yorkshire Place</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Whitegrove</LocalityName>
+      <Location id="L56">
+        <Longitude>-0.7263238635</Longitude>
+        <Latitude>51.4270533354</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+  </StopPoints>
+  <RouteSections>
+    <RouteSection id="RS23598">
+      <RouteLink id="RL23598_125">
+        <From>
+          <StopPointRef>0380F981G060</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F847G384</StopPointRef>
+        </To>
+        <Distance>436</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_3262">
+        <From>
+          <StopPointRef>0380F847G384</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F494G502</StopPointRef>
+        </To>
+        <Distance>536</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_23">
+        <From>
+          <StopPointRef>0380F494G502</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F405G680</StopPointRef>
+        </To>
+        <Distance>332</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_115">
+        <From>
+          <StopPointRef>0380F405G680</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F373G899</StopPointRef>
+        </To>
+        <Distance>270</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_1100">
+        <From>
+          <StopPointRef>0380F373G899</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F358F056</StopPointRef>
+        </To>
+        <Distance>206</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_783">
+        <From>
+          <StopPointRef>0380F358F056</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F506F259</StopPointRef>
+        </To>
+        <Distance>308</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_654">
+        <From>
+          <StopPointRef>0380F506F259</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F666F298</StopPointRef>
+        </To>
+        <Distance>237</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_4">
+        <From>
+          <StopPointRef>0380F666F298</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F840F158</StopPointRef>
+        </To>
+        <Distance>197</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_140">
+        <From>
+          <StopPointRef>0380F840F158</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F964F017</StopPointRef>
+        </To>
+        <Distance>248</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_187">
+        <From>
+          <StopPointRef>0380F964F017</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380G344F380</StopPointRef>
+        </To>
+        <Distance>569</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_1316">
+        <From>
+          <StopPointRef>0380G344F380</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380G517G896</StopPointRef>
+        </To>
+        <Distance>633</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_481">
+        <From>
+          <StopPointRef>0380G517G896</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380G695G860</StopPointRef>
+        </To>
+        <Distance>182</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_1085">
+        <From>
+          <StopPointRef>0380G695G860</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380G978G815</StopPointRef>
+        </To>
+        <Distance>286</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_878">
+        <From>
+          <StopPointRef>0380G978G815</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380H103G958</StopPointRef>
+        </To>
+        <Distance>222</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_624">
+        <From>
+          <StopPointRef>0380H103G958</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380H001F216</StopPointRef>
+        </To>
+        <Distance>340</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_163">
+        <From>
+          <StopPointRef>0380H001F216</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380G868F519</StopPointRef>
+        </To>
+        <Distance>335</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_1341">
+        <From>
+          <StopPointRef>0380G868F519</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380H011F634</StopPointRef>
+        </To>
+        <Distance>317</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_642">
+        <From>
+          <StopPointRef>0380H011F634</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380H229F455</StopPointRef>
+        </To>
+        <Distance>374</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_3281">
+        <From>
+          <StopPointRef>0380H229F455</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380H257E040</StopPointRef>
+        </To>
+        <Distance>652</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_438">
+        <From>
+          <StopPointRef>0380H257E040</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380H851E077</StopPointRef>
+        </To>
+        <Distance>631</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_477">
+        <From>
+          <StopPointRef>0380H851E077</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380I489E049</StopPointRef>
+        </To>
+        <Distance>639</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_219">
+        <From>
+          <StopPointRef>0380I489E049</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380I875E051</StopPointRef>
+        </To>
+        <Distance>386</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_441">
+        <From>
+          <StopPointRef>0380I875E051</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380K083F799</StopPointRef>
+        </To>
+        <Distance>1240</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_1381">
+        <From>
+          <StopPointRef>0380K083F799</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380K979F960</StopPointRef>
+        </To>
+        <Distance>953</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_316">
+        <From>
+          <StopPointRef>0380K979F960</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380L286E368</StopPointRef>
+        </To>
+        <Distance>524</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_1227">
+        <From>
+          <StopPointRef>0380L286E368</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380L277E579</StopPointRef>
+        </To>
+        <Distance>309</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_439">
+        <From>
+          <StopPointRef>0380L277E579</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380K970E680</StopPointRef>
+        </To>
+        <Distance>321</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_926">
+        <From>
+          <StopPointRef>0380K970E680</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380J693D217</StopPointRef>
+        </To>
+        <Distance>1475</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_264">
+        <From>
+          <StopPointRef>0380J693D217</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380I696D336</StopPointRef>
+        </To>
+        <Distance>1550</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_554">
+        <From>
+          <StopPointRef>0380I696D336</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380I567E567</StopPointRef>
+        </To>
+        <Distance>1818</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_1384">
+        <From>
+          <StopPointRef>0380I567E567</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380I723E085</StopPointRef>
+        </To>
+        <Distance>362</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_589">
+        <From>
+          <StopPointRef>0380I723E085</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380I749F994</StopPointRef>
+        </To>
+        <Distance>138</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_590">
+        <From>
+          <StopPointRef>0380I749F994</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380I875F555</StopPointRef>
+        </To>
+        <Distance>440</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_814">
+        <From>
+          <StopPointRef>0380I875F555</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380I538F034</StopPointRef>
+        </To>
+        <Distance>1087</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_792">
+        <From>
+          <StopPointRef>0380I538F034</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380H752F362</StopPointRef>
+        </To>
+        <Distance>1727</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_1075">
+        <From>
+          <StopPointRef>0380H752F362</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380H648F552</StopPointRef>
+        </To>
+        <Distance>260</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_1418">
+        <From>
+          <StopPointRef>0380H648F552</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380H229F455</StopPointRef>
+        </To>
+        <Distance>655</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_1190">
+        <From>
+          <StopPointRef>0380H229F455</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380G996F625</StopPointRef>
+        </To>
+        <Distance>347</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_643">
+        <From>
+          <StopPointRef>0380G996F625</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380G883F501</StopPointRef>
+        </To>
+        <Distance>272</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_1340">
+        <From>
+          <StopPointRef>0380G883F501</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380H060F183</StopPointRef>
+        </To>
+        <Distance>382</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_162">
+        <From>
+          <StopPointRef>0380H060F183</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380H121G972</StopPointRef>
+        </To>
+        <Distance>299</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_625">
+        <From>
+          <StopPointRef>0380H121G972</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380G960G809</StopPointRef>
+        </To>
+        <Distance>303</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_877">
+        <From>
+          <StopPointRef>0380G960G809</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380G728G844</StopPointRef>
+        </To>
+        <Distance>234</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_1086">
+        <From>
+          <StopPointRef>0380G728G844</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380G517G881</StopPointRef>
+        </To>
+        <Distance>213</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_480">
+        <From>
+          <StopPointRef>0380G517G881</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380G325F366</StopPointRef>
+        </To>
+        <Distance>658</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_1317">
+        <From>
+          <StopPointRef>0380G325F366</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F948F013</StopPointRef>
+        </To>
+        <Distance>562</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_188">
+        <From>
+          <StopPointRef>0380F948F013</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F802F160</StopPointRef>
+        </To>
+        <Distance>271</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_139">
+        <From>
+          <StopPointRef>0380F802F160</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F662F319</StopPointRef>
+        </To>
+        <Distance>185</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_3">
+        <From>
+          <StopPointRef>0380F662F319</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F513F298</StopPointRef>
+        </To>
+        <Distance>174</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_655">
+        <From>
+          <StopPointRef>0380F513F298</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F500F138</StopPointRef>
+        </To>
+        <Distance>177</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_517">
+        <From>
+          <StopPointRef>0380F500F138</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F350F038</StopPointRef>
+        </To>
+        <Distance>187</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_782">
+        <From>
+          <StopPointRef>0380F350F038</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F357G936</StopPointRef>
+        </To>
+        <Distance>150</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_1099">
+        <From>
+          <StopPointRef>0380F357G936</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F303G533</StopPointRef>
+        </To>
+        <Distance>569</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_24">
+        <From>
+          <StopPointRef>0380F303G533</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F765G380</StopPointRef>
+        </To>
+        <Distance>617</Distance>
+      </RouteLink>
+      <RouteLink id="RL23598_1069">
+        <From>
+          <StopPointRef>0380F765G380</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F981G060</StopPointRef>
+        </To>
+        <Distance>576</Distance>
+      </RouteLink>
+    </RouteSection>
+    <RouteSection id="RS23599">
+      <RouteLink id="RL23599_125">
+        <From>
+          <StopPointRef>0380F981G060</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F847G384</StopPointRef>
+        </To>
+        <Distance>436</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_3262">
+        <From>
+          <StopPointRef>0380F847G384</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F494G502</StopPointRef>
+        </To>
+        <Distance>536</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_23">
+        <From>
+          <StopPointRef>0380F494G502</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F405G680</StopPointRef>
+        </To>
+        <Distance>332</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_115">
+        <From>
+          <StopPointRef>0380F405G680</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F373G899</StopPointRef>
+        </To>
+        <Distance>270</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_1100">
+        <From>
+          <StopPointRef>0380F373G899</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F358F056</StopPointRef>
+        </To>
+        <Distance>206</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_783">
+        <From>
+          <StopPointRef>0380F358F056</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F506F259</StopPointRef>
+        </To>
+        <Distance>308</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_654">
+        <From>
+          <StopPointRef>0380F506F259</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F666F298</StopPointRef>
+        </To>
+        <Distance>237</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_4">
+        <From>
+          <StopPointRef>0380F666F298</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F840F158</StopPointRef>
+        </To>
+        <Distance>197</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_140">
+        <From>
+          <StopPointRef>0380F840F158</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F964F017</StopPointRef>
+        </To>
+        <Distance>248</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_187">
+        <From>
+          <StopPointRef>0380F964F017</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380G344F380</StopPointRef>
+        </To>
+        <Distance>569</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_1316">
+        <From>
+          <StopPointRef>0380G344F380</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380G517G896</StopPointRef>
+        </To>
+        <Distance>633</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_481">
+        <From>
+          <StopPointRef>0380G517G896</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380G695G860</StopPointRef>
+        </To>
+        <Distance>182</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_1085">
+        <From>
+          <StopPointRef>0380G695G860</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380G978G815</StopPointRef>
+        </To>
+        <Distance>286</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_878">
+        <From>
+          <StopPointRef>0380G978G815</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380H103G958</StopPointRef>
+        </To>
+        <Distance>222</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_624">
+        <From>
+          <StopPointRef>0380H103G958</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380H001F216</StopPointRef>
+        </To>
+        <Distance>340</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_163">
+        <From>
+          <StopPointRef>0380H001F216</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380G868F519</StopPointRef>
+        </To>
+        <Distance>335</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_1341">
+        <From>
+          <StopPointRef>0380G868F519</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380H011F634</StopPointRef>
+        </To>
+        <Distance>317</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_642">
+        <From>
+          <StopPointRef>0380H011F634</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380H229F455</StopPointRef>
+        </To>
+        <Distance>374</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_3281">
+        <From>
+          <StopPointRef>0380H229F455</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380H257E040</StopPointRef>
+        </To>
+        <Distance>652</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_438">
+        <From>
+          <StopPointRef>0380H257E040</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380H851E077</StopPointRef>
+        </To>
+        <Distance>631</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_477">
+        <From>
+          <StopPointRef>0380H851E077</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380I489E049</StopPointRef>
+        </To>
+        <Distance>639</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_219">
+        <From>
+          <StopPointRef>0380I489E049</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380I749F994</StopPointRef>
+        </To>
+        <Distance>300</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_590">
+        <From>
+          <StopPointRef>0380I749F994</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380I875F555</StopPointRef>
+        </To>
+        <Distance>440</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_814">
+        <From>
+          <StopPointRef>0380I875F555</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380I538F034</StopPointRef>
+        </To>
+        <Distance>1087</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_792">
+        <From>
+          <StopPointRef>0380I538F034</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380H752F362</StopPointRef>
+        </To>
+        <Distance>1727</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_1075">
+        <From>
+          <StopPointRef>0380H752F362</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380H648F552</StopPointRef>
+        </To>
+        <Distance>260</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_1418">
+        <From>
+          <StopPointRef>0380H648F552</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380H229F455</StopPointRef>
+        </To>
+        <Distance>655</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_1190">
+        <From>
+          <StopPointRef>0380H229F455</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380G996F625</StopPointRef>
+        </To>
+        <Distance>347</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_643">
+        <From>
+          <StopPointRef>0380G996F625</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380G883F501</StopPointRef>
+        </To>
+        <Distance>272</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_1340">
+        <From>
+          <StopPointRef>0380G883F501</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380H060F183</StopPointRef>
+        </To>
+        <Distance>382</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_162">
+        <From>
+          <StopPointRef>0380H060F183</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380H121G972</StopPointRef>
+        </To>
+        <Distance>299</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_625">
+        <From>
+          <StopPointRef>0380H121G972</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380G960G809</StopPointRef>
+        </To>
+        <Distance>303</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_877">
+        <From>
+          <StopPointRef>0380G960G809</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380G728G844</StopPointRef>
+        </To>
+        <Distance>234</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_1086">
+        <From>
+          <StopPointRef>0380G728G844</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380G517G881</StopPointRef>
+        </To>
+        <Distance>213</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_480">
+        <From>
+          <StopPointRef>0380G517G881</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380G325F366</StopPointRef>
+        </To>
+        <Distance>658</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_1317">
+        <From>
+          <StopPointRef>0380G325F366</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F948F013</StopPointRef>
+        </To>
+        <Distance>562</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_188">
+        <From>
+          <StopPointRef>0380F948F013</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F802F160</StopPointRef>
+        </To>
+        <Distance>271</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_139">
+        <From>
+          <StopPointRef>0380F802F160</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F662F319</StopPointRef>
+        </To>
+        <Distance>185</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_3">
+        <From>
+          <StopPointRef>0380F662F319</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F513F298</StopPointRef>
+        </To>
+        <Distance>174</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_655">
+        <From>
+          <StopPointRef>0380F513F298</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F500F138</StopPointRef>
+        </To>
+        <Distance>177</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_517">
+        <From>
+          <StopPointRef>0380F500F138</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F350F038</StopPointRef>
+        </To>
+        <Distance>187</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_782">
+        <From>
+          <StopPointRef>0380F350F038</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F357G936</StopPointRef>
+        </To>
+        <Distance>150</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_1099">
+        <From>
+          <StopPointRef>0380F357G936</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F303G533</StopPointRef>
+        </To>
+        <Distance>569</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_24">
+        <From>
+          <StopPointRef>0380F303G533</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F765G380</StopPointRef>
+        </To>
+        <Distance>617</Distance>
+      </RouteLink>
+      <RouteLink id="RL23599_1069">
+        <From>
+          <StopPointRef>0380F765G380</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380F981G060</StopPointRef>
+        </To>
+        <Distance>576</Distance>
+      </RouteLink>
+    </RouteSection>
+  </RouteSections>
+  <Routes>
+    <Route id="RT23598">
+      <Description>Warfield Park - Bracknell Bus Station</Description>
+      <RouteSectionRef>RS23598</RouteSectionRef>
+    </Route>
+    <Route id="RT23599">
+      <Description>Warfield Park - Bracknell Bus Station</Description>
+      <RouteSectionRef>RS23599</RouteSectionRef>
+    </Route>
+  </Routes>
+  <JourneyPatternSections>
+    <JourneyPatternSection id="JPS23598">
+      <JourneyPatternTimingLink id="JPTL23598_125">
+        <From SequenceNumber="1">
+          <Activity>pickUp</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F981G060</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="2">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F847G384</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_125</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_3262">
+        <From SequenceNumber="2">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F847G384</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="3">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F494G502</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_3262</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_23">
+        <From SequenceNumber="3">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F494G502</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="4">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F405G680</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_23</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_115">
+        <From SequenceNumber="4">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F405G680</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="5">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F373G899</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_115</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_1100">
+        <From SequenceNumber="5">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F373G899</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="6">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F358F056</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_1100</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_783">
+        <From SequenceNumber="6">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F358F056</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="7">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F506F259</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_783</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_654">
+        <From SequenceNumber="7">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F506F259</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="8">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F666F298</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_654</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_4">
+        <From SequenceNumber="8">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F666F298</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="9">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F840F158</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_4</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_140">
+        <From SequenceNumber="9">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F840F158</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="10">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F964F017</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_140</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_187">
+        <From SequenceNumber="10">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F964F017</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="11">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G344F380</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_187</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_1316">
+        <From SequenceNumber="11">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G344F380</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="12">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G517G896</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_1316</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_481">
+        <From SequenceNumber="12">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G517G896</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="13">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G695G860</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_481</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_1085">
+        <From SequenceNumber="13">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G695G860</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="14">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G978G815</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_1085</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_878">
+        <From SequenceNumber="14">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G978G815</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="15">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H103G958</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_878</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_624">
+        <From SequenceNumber="15">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H103G958</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="16">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H001F216</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_624</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_163">
+        <From SequenceNumber="16">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H001F216</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="17">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G868F519</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_163</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_1341">
+        <From SequenceNumber="17">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G868F519</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="18">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H011F634</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_1341</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_642">
+        <From SequenceNumber="18">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H011F634</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="19">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H229F455</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_642</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_3281">
+        <From SequenceNumber="19">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H229F455</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="20">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H257E040</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_3281</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_438">
+        <From SequenceNumber="20">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H257E040</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="21">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H851E077</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_438</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_477">
+        <From SequenceNumber="21">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H851E077</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="22">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380I489E049</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_477</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_219">
+        <From SequenceNumber="22">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380I489E049</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="23">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380I875E051</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_219</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_441">
+        <From SequenceNumber="23">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380I875E051</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="24">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380K083F799</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_441</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_1381">
+        <From SequenceNumber="24">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380K083F799</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="25">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380K979F960</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_1381</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_316">
+        <From SequenceNumber="25">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380K979F960</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="26">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380L286E368</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_316</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_1227">
+        <From SequenceNumber="26">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380L286E368</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="27">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380L277E579</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_1227</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_439">
+        <From SequenceNumber="27">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380L277E579</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="28">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380K970E680</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_439</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_926">
+        <From SequenceNumber="28">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380K970E680</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="29">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380J693D217</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_926</RouteLinkRef>
+        <RunTime>PT3M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_264">
+        <From SequenceNumber="29">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380J693D217</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="30">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380I696D336</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_264</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_554">
+        <From SequenceNumber="30">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380I696D336</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="31">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380I567E567</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_554</RouteLinkRef>
+        <RunTime>PT4M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_1384">
+        <From SequenceNumber="31">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380I567E567</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="32">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380I723E085</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_1384</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_589">
+        <From SequenceNumber="32">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380I723E085</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="33">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380I749F994</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_589</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_590">
+        <From SequenceNumber="33">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380I749F994</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="34">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380I875F555</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_590</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_814">
+        <From SequenceNumber="34">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380I875F555</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="35">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380I538F034</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_814</RouteLinkRef>
+        <RunTime>PT4M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_792">
+        <From SequenceNumber="35">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380I538F034</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="36">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H752F362</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_792</RouteLinkRef>
+        <RunTime>PT6M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_1075">
+        <From SequenceNumber="36">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H752F362</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="37">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H648F552</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_1075</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_1418">
+        <From SequenceNumber="37">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H648F552</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="38">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H229F455</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_1418</RouteLinkRef>
+        <RunTime>PT3M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_1190">
+        <From SequenceNumber="38">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H229F455</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="39">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G996F625</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_1190</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_643">
+        <From SequenceNumber="39">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G996F625</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="40">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G883F501</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_643</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_1340">
+        <From SequenceNumber="40">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G883F501</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="41">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H060F183</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_1340</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_162">
+        <From SequenceNumber="41">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H060F183</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="42">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H121G972</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_162</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_625">
+        <From SequenceNumber="42">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H121G972</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="43">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G960G809</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_625</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_877">
+        <From SequenceNumber="43">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G960G809</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="44">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G728G844</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_877</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_1086">
+        <From SequenceNumber="44">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G728G844</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="45">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G517G881</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_1086</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_480">
+        <From SequenceNumber="45">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G517G881</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="46">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G325F366</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_480</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_1317">
+        <From SequenceNumber="46">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G325F366</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="47">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F948F013</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_1317</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_188">
+        <From SequenceNumber="47">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F948F013</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="48">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F802F160</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_188</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_139">
+        <From SequenceNumber="48">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F802F160</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="49">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F662F319</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_139</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_3">
+        <From SequenceNumber="49">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F662F319</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="50">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F513F298</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_3</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_655">
+        <From SequenceNumber="50">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F513F298</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="51">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F500F138</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_655</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_517">
+        <From SequenceNumber="51">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F500F138</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="52">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F350F038</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_517</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_782">
+        <From SequenceNumber="52">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F350F038</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="53">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F357G936</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_782</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_1099">
+        <From SequenceNumber="53">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F357G936</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="54">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F303G533</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_1099</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_24">
+        <From SequenceNumber="54">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F303G533</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="55">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F765G380</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_24</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23598_1069">
+        <From SequenceNumber="55">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F765G380</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="56">
+          <Activity>setDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F981G060</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23598_1069</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+    </JourneyPatternSection>
+    <JourneyPatternSection id="JPS23599">
+      <JourneyPatternTimingLink id="JPTL23599_125">
+        <From SequenceNumber="1">
+          <Activity>pickUp</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F981G060</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="2">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F847G384</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_125</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_3262">
+        <From SequenceNumber="2">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F847G384</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="3">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F494G502</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_3262</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_23">
+        <From SequenceNumber="3">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F494G502</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="4">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F405G680</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_23</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_115">
+        <From SequenceNumber="4">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F405G680</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="5">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F373G899</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_115</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_1100">
+        <From SequenceNumber="5">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F373G899</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="6">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F358F056</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_1100</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_783">
+        <From SequenceNumber="6">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F358F056</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="7">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F506F259</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_783</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_654">
+        <From SequenceNumber="7">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F506F259</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="8">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F666F298</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_654</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_4">
+        <From SequenceNumber="8">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F666F298</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="9">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F840F158</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_4</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_140">
+        <From SequenceNumber="9">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F840F158</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="10">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F964F017</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_140</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_187">
+        <From SequenceNumber="10">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F964F017</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="11">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G344F380</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_187</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_1316">
+        <From SequenceNumber="11">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G344F380</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="12">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G517G896</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_1316</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_481">
+        <From SequenceNumber="12">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G517G896</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="13">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G695G860</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_481</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_1085">
+        <From SequenceNumber="13">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G695G860</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="14">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G978G815</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_1085</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_878">
+        <From SequenceNumber="14">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G978G815</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="15">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H103G958</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_878</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_624">
+        <From SequenceNumber="15">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H103G958</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="16">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H001F216</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_624</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_163">
+        <From SequenceNumber="16">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H001F216</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="17">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G868F519</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_163</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_1341">
+        <From SequenceNumber="17">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G868F519</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="18">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H011F634</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_1341</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_642">
+        <From SequenceNumber="18">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H011F634</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="19">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H229F455</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_642</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_3281">
+        <From SequenceNumber="19">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H229F455</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="20">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H257E040</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_3281</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_438">
+        <From SequenceNumber="20">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H257E040</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="21">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H851E077</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_438</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_477">
+        <From SequenceNumber="21">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H851E077</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="22">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380I489E049</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_477</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_219">
+        <From SequenceNumber="22">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380I489E049</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="23">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380I749F994</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_219</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_590">
+        <From SequenceNumber="23">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380I749F994</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="24">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380I875F555</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_590</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_814">
+        <From SequenceNumber="24">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380I875F555</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="25">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380I538F034</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_814</RouteLinkRef>
+        <RunTime>PT4M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_792">
+        <From SequenceNumber="25">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380I538F034</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="26">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H752F362</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_792</RouteLinkRef>
+        <RunTime>PT6M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_1075">
+        <From SequenceNumber="26">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H752F362</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="27">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H648F552</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_1075</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_1418">
+        <From SequenceNumber="27">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H648F552</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="28">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H229F455</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_1418</RouteLinkRef>
+        <RunTime>PT3M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_1190">
+        <From SequenceNumber="28">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H229F455</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="29">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G996F625</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_1190</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_643">
+        <From SequenceNumber="29">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G996F625</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="30">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G883F501</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_643</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_1340">
+        <From SequenceNumber="30">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G883F501</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="31">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H060F183</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_1340</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_162">
+        <From SequenceNumber="31">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H060F183</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="32">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H121G972</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_162</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_625">
+        <From SequenceNumber="32">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380H121G972</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="33">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G960G809</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_625</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_877">
+        <From SequenceNumber="33">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G960G809</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="34">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G728G844</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_877</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_1086">
+        <From SequenceNumber="34">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G728G844</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="35">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G517G881</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_1086</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_480">
+        <From SequenceNumber="35">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G517G881</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="36">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G325F366</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_480</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_1317">
+        <From SequenceNumber="36">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380G325F366</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="37">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F948F013</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_1317</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_188">
+        <From SequenceNumber="37">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F948F013</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="38">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F802F160</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_188</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_139">
+        <From SequenceNumber="38">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F802F160</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="39">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F662F319</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_139</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_3">
+        <From SequenceNumber="39">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F662F319</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="40">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F513F298</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_3</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_655">
+        <From SequenceNumber="40">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F513F298</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="41">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F500F138</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_655</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_517">
+        <From SequenceNumber="41">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F500F138</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="42">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F350F038</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_517</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_782">
+        <From SequenceNumber="42">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F350F038</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="43">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F357G936</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_782</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_1099">
+        <From SequenceNumber="43">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F357G936</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="44">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F303G533</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_1099</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_24">
+        <From SequenceNumber="44">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F303G533</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="45">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F765G380</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_24</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23599_1069">
+        <From SequenceNumber="45">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F765G380</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="46">
+          <Activity>setDown</Activity>
+          <DynamicDestinationDisplay>Bracknell Bus Stn</DynamicDestinationDisplay>
+          <StopPointRef>0380F981G060</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23599_1069</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+    </JourneyPatternSection>
+  </JourneyPatternSections>
+  <Operators>
+    <Operator id="OP117">
+      <NationalOperatorCode>CTNY</NationalOperatorCode>
+      <OperatorShortName>Thames Valley Buses</OperatorShortName>
+      <LicenceNumber>PH0005994</LicenceNumber>
+      <Garages>
+        <Garage>
+          <GarageCode>2</GarageCode>
+          <GarageName>Thames Valley Buses</GarageName>
+        </Garage>
+      </Garages>
+    </Operator>
+  </Operators>
+  <Services>
+    <Service>
+      <ServiceCode>PH0005994:111</ServiceCode>
+      <Lines>
+        <Line id="CTNY:PH0005994:111:299">
+          <LineName>299</LineName>
+          <OutboundDescription>
+            <Description>Warfield Park - Bracknell Bus Station</Description>
+          </OutboundDescription>
+          <InboundDescription>
+            <Description>Bracknell Bus Station - Warfield Park</Description>
+          </InboundDescription>
+        </Line>
+      </Lines>
+      <OperatingPeriod>
+        <StartDate>2026-01-04</StartDate>
+      </OperatingPeriod>
+      <RegisteredOperatorRef>OP117</RegisteredOperatorRef>
+      <Mode>bus</Mode>
+      <PublicUse>true</PublicUse>
+      <StandardService>
+        <Origin>Warfield Park</Origin>
+        <Destination>Bracknell Bus Station</Destination>
+        <JourneyPattern id="JP23598">
+          <DestinationDisplay>Bracknell Bus Stn</DestinationDisplay>
+          <OperatorRef>OP117</OperatorRef>
+          <Direction>outbound</Direction>
+          <RouteRef>RT23598</RouteRef>
+          <JourneyPatternSectionRefs>JPS23598</JourneyPatternSectionRefs>
+        </JourneyPattern>
+        <JourneyPattern id="JP23599">
+          <DestinationDisplay>Bracknell Bus Stn</DestinationDisplay>
+          <OperatorRef>OP117</OperatorRef>
+          <Direction>outbound</Direction>
+          <RouteRef>RT23599</RouteRef>
+          <JourneyPatternSectionRefs>JPS23599</JourneyPatternSectionRefs>
+        </JourneyPattern>
+      </StandardService>
+    </Service>
+  </Services>
+  <VehicleJourneys>
+    <VehicleJourney>
+      <OperatorRef>OP117</OperatorRef>
+      <Operational>
+        <Block>
+          <Description>205</Description>
+          <BlockNumber>205</BlockNumber>
+        </Block>
+        <TicketMachine>
+          <TicketMachineServiceCode>299</TicketMachineServiceCode>
+          <JourneyCode>01</JourneyCode>
+        </TicketMachine>
+      </Operational>
+      <OperatingProfile>
+        <RegularDayType>
+          <DaysOfWeek>
+            <Monday />
+            <Wednesday />
+            <Friday />
+          </DaysOfWeek>
+        </RegularDayType>
+        <BankHolidayOperation>
+          <DaysOfNonOperation>
+            <ChristmasDay />
+            <BoxingDay />
+            <GoodFriday />
+            <NewYearsDay />
+            <LateSummerBankHolidayNotScotland />
+            <MayDay />
+            <EasterMonday />
+            <SpringBank />
+            <ChristmasDayHoliday />
+            <BoxingDayHoliday />
+            <NewYearsDayHoliday />
+            <ChristmasEve />
+            <NewYearsEve />
+          </DaysOfNonOperation>
+        </BankHolidayOperation>
+      </OperatingProfile>
+      <GarageRef>2</GarageRef>
+      <VehicleJourneyCode>68538</VehicleJourneyCode>
+      <ServiceRef>PH0005994:111</ServiceRef>
+      <LineRef>CTNY:PH0005994:111:299</LineRef>
+      <JourneyPatternRef>JP23598</JourneyPatternRef>
+      <DepartureTime>09:25:00</DepartureTime>
+    </VehicleJourney>
+    <VehicleJourney>
+      <OperatorRef>OP117</OperatorRef>
+      <Operational>
+        <Block>
+          <Description>205</Description>
+          <BlockNumber>205</BlockNumber>
+        </Block>
+        <TicketMachine>
+          <TicketMachineServiceCode>299</TicketMachineServiceCode>
+          <JourneyCode>02</JourneyCode>
+        </TicketMachine>
+      </Operational>
+      <OperatingProfile>
+        <RegularDayType>
+          <DaysOfWeek>
+            <Monday />
+            <Wednesday />
+            <Friday />
+          </DaysOfWeek>
+        </RegularDayType>
+        <BankHolidayOperation>
+          <DaysOfNonOperation>
+            <ChristmasDay />
+            <BoxingDay />
+            <GoodFriday />
+            <NewYearsDay />
+            <LateSummerBankHolidayNotScotland />
+            <MayDay />
+            <EasterMonday />
+            <SpringBank />
+            <ChristmasDayHoliday />
+            <BoxingDayHoliday />
+            <NewYearsDayHoliday />
+            <ChristmasEve />
+            <NewYearsEve />
+          </DaysOfNonOperation>
+        </BankHolidayOperation>
+      </OperatingProfile>
+      <GarageRef>2</GarageRef>
+      <VehicleJourneyCode>68540</VehicleJourneyCode>
+      <ServiceRef>PH0005994:111</ServiceRef>
+      <LineRef>CTNY:PH0005994:111:299</LineRef>
+      <JourneyPatternRef>JP23599</JourneyPatternRef>
+      <DepartureTime>10:40:00</DepartureTime>
+    </VehicleJourney>
+    <VehicleJourney>
+      <OperatorRef>OP117</OperatorRef>
+      <Operational>
+        <Block>
+          <Description>205</Description>
+          <BlockNumber>205</BlockNumber>
+        </Block>
+        <TicketMachine>
+          <TicketMachineServiceCode>299</TicketMachineServiceCode>
+          <JourneyCode>03</JourneyCode>
+        </TicketMachine>
+      </Operational>
+      <OperatingProfile>
+        <RegularDayType>
+          <DaysOfWeek>
+            <Monday />
+            <Wednesday />
+            <Friday />
+          </DaysOfWeek>
+        </RegularDayType>
+        <BankHolidayOperation>
+          <DaysOfNonOperation>
+            <ChristmasDay />
+            <BoxingDay />
+            <GoodFriday />
+            <NewYearsDay />
+            <LateSummerBankHolidayNotScotland />
+            <MayDay />
+            <EasterMonday />
+            <SpringBank />
+            <ChristmasDayHoliday />
+            <BoxingDayHoliday />
+            <NewYearsDayHoliday />
+            <ChristmasEve />
+            <NewYearsEve />
+          </DaysOfNonOperation>
+        </BankHolidayOperation>
+      </OperatingProfile>
+      <GarageRef>2</GarageRef>
+      <VehicleJourneyCode>68541</VehicleJourneyCode>
+      <ServiceRef>PH0005994:111</ServiceRef>
+      <LineRef>CTNY:PH0005994:111:299</LineRef>
+      <JourneyPatternRef>JP23599</JourneyPatternRef>
+      <DepartureTime>11:40:00</DepartureTime>
+    </VehicleJourney>
+    <VehicleJourney>
+      <OperatorRef>OP117</OperatorRef>
+      <Operational>
+        <Block>
+          <Description>205</Description>
+          <BlockNumber>205</BlockNumber>
+        </Block>
+        <TicketMachine>
+          <TicketMachineServiceCode>299</TicketMachineServiceCode>
+          <JourneyCode>04</JourneyCode>
+        </TicketMachine>
+      </Operational>
+      <OperatingProfile>
+        <RegularDayType>
+          <DaysOfWeek>
+            <Monday />
+            <Wednesday />
+            <Friday />
+          </DaysOfWeek>
+        </RegularDayType>
+        <BankHolidayOperation>
+          <DaysOfNonOperation>
+            <ChristmasDay />
+            <BoxingDay />
+            <GoodFriday />
+            <NewYearsDay />
+            <LateSummerBankHolidayNotScotland />
+            <MayDay />
+            <EasterMonday />
+            <SpringBank />
+            <ChristmasDayHoliday />
+            <BoxingDayHoliday />
+            <NewYearsDayHoliday />
+            <ChristmasEve />
+            <NewYearsEve />
+          </DaysOfNonOperation>
+        </BankHolidayOperation>
+      </OperatingProfile>
+      <GarageRef>2</GarageRef>
+      <VehicleJourneyCode>68539</VehicleJourneyCode>
+      <ServiceRef>PH0005994:111</ServiceRef>
+      <LineRef>CTNY:PH0005994:111:299</LineRef>
+      <JourneyPatternRef>JP23598</JourneyPatternRef>
+      <DepartureTime>13:00:00</DepartureTime>
+    </VehicleJourney>
+    <VehicleJourney>
+      <OperatorRef>OP117</OperatorRef>
+      <Operational>
+        <Block>
+          <Description>205</Description>
+          <BlockNumber>205</BlockNumber>
+        </Block>
+        <TicketMachine>
+          <TicketMachineServiceCode>299</TicketMachineServiceCode>
+          <JourneyCode>05</JourneyCode>
+        </TicketMachine>
+      </Operational>
+      <OperatingProfile>
+        <RegularDayType>
+          <DaysOfWeek>
+            <Monday />
+            <Wednesday />
+            <Friday />
+          </DaysOfWeek>
+        </RegularDayType>
+        <BankHolidayOperation>
+          <DaysOfNonOperation>
+            <ChristmasDay />
+            <BoxingDay />
+            <GoodFriday />
+            <NewYearsDay />
+            <LateSummerBankHolidayNotScotland />
+            <MayDay />
+            <EasterMonday />
+            <SpringBank />
+            <ChristmasDayHoliday />
+            <BoxingDayHoliday />
+            <NewYearsDayHoliday />
+            <ChristmasEve />
+            <NewYearsEve />
+          </DaysOfNonOperation>
+        </BankHolidayOperation>
+      </OperatingProfile>
+      <GarageRef>2</GarageRef>
+      <VehicleJourneyCode>68542</VehicleJourneyCode>
+      <ServiceRef>PH0005994:111</ServiceRef>
+      <LineRef>CTNY:PH0005994:111:299</LineRef>
+      <JourneyPatternRef>JP23599</JourneyPatternRef>
+      <DepartureTime>14:10:00</DepartureTime>
+    </VehicleJourney>
+  </VehicleJourneys>
+</TransXChange>

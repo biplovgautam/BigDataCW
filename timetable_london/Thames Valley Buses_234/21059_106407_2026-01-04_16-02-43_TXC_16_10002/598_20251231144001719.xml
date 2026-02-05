@@ -1,0 +1,3126 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TransXChange xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xsi:schemaLocation="http://www.transxchange.org.uk/ http://www.transxchange.org.uk/schema/2.1/TransXChange_general.xsd" CreationDateTime="2025-11-10T11:23:05Z" ModificationDateTime="2025-12-31T14:40:00Z" Modification="revise" RevisionNumber="8" FileName="598_20251231144001719.xml" SchemaVersion="2.4" RegistrationDocument="false" xmlns="http://www.transxchange.org.uk/">
+  <StopPoints>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380B807N301</StopPointRef>
+      <CommonName>Little Sandhurst, Ambarrow Crescent</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Little Sandhurst</LocalityName>
+      <Location id="L1">
+        <Longitude>-0.8122394472</Longitude>
+        <Latitude>51.3537617757</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380B817N293</StopPointRef>
+      <CommonName>Little Sandhurst, Ambarrow Crescent</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Little Sandhurst</LocalityName>
+      <Location id="L2">
+        <Longitude>-0.8120977353</Longitude>
+        <Latitude>51.3536884021</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380B974M966</StopPointRef>
+      <CommonName>Crowthorne, Coppice Gardens</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Crowthorne</LocalityName>
+      <Location id="L3">
+        <Longitude>-0.8094538557</Longitude>
+        <Latitude>51.3687053567</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380B897M937</StopPointRef>
+      <CommonName>Crowthorne, Coppice Gardens</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Crowthorne</LocalityName>
+      <Location id="L4">
+        <Longitude>-0.8105664694</Longitude>
+        <Latitude>51.3684558844</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380B367M784</StopPointRef>
+      <CommonName>Crowthorne, Crowthorne Station</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Crowthorne</LocalityName>
+      <Location id="L5">
+        <Longitude>-0.8182136113</Longitude>
+        <Latitude>51.3671574643</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380D789O239</StopPointRef>
+      <CommonName>Sandhurst, Devon Close</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Sandhurst</LocalityName>
+      <Location id="L6">
+        <Longitude>-0.7840364868</Longitude>
+        <Latitude>51.3439228343</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380C761N595</StopPointRef>
+      <CommonName>Sandhurst, Eagle House</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Sandhurst</LocalityName>
+      <Location id="L7">
+        <Longitude>-0.7984736468</Longitude>
+        <Latitude>51.3562651064</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380C283N534</StopPointRef>
+      <CommonName>Little Sandhurst, Edgbarrow Rise</CommonName>
+      <Indicator>N-bound</Indicator>
+      <LocalityName>Little Sandhurst</LocalityName>
+      <Location id="L8">
+        <Longitude>-0.8053509829</Longitude>
+        <Latitude>51.3557869079</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380C294N537</StopPointRef>
+      <CommonName>Little Sandhurst, Edgbarrow Rise</CommonName>
+      <Indicator>S-bound</Indicator>
+      <LocalityName>Little Sandhurst</LocalityName>
+      <Location id="L9">
+        <Longitude>-0.8051923461</Longitude>
+        <Latitude>51.3558122667</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380C793M279</StopPointRef>
+      <CommonName>Crowthorne, Edgbarrow School</CommonName>
+      <Indicator>Adj</Indicator>
+      <LocalityName>Crowthorne</LocalityName>
+      <Location id="L10">
+        <Longitude>-0.7978532643</Longitude>
+        <Latitude>51.3624093493</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380C853M444</StopPointRef>
+      <CommonName>Crowthorne, Edgbarrow School</CommonName>
+      <Indicator>Opp</Indicator>
+      <LocalityName>Crowthorne</LocalityName>
+      <Location id="L11">
+        <Longitude>-0.7969528200</Longitude>
+        <Latitude>51.3638838061</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380D173L125</StopPointRef>
+      <CommonName>Crowthorne, High Street</CommonName>
+      <Indicator>in</Indicator>
+      <LocalityName>Crowthorne</LocalityName>
+      <Location id="L12">
+        <Longitude>-0.7921965266</Longitude>
+        <Latitude>51.3699585032</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380D067L188</StopPointRef>
+      <CommonName>Crowthorne, High Street</CommonName>
+      <Indicator>nr</Indicator>
+      <LocalityName>Crowthorne</LocalityName>
+      <Location id="L13">
+        <Longitude>-0.7937040311</Longitude>
+        <Latitude>51.3705405334</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380C971M703</StopPointRef>
+      <CommonName>Crowthorne, Iron Duke</CommonName>
+      <Indicator>N-bound</Indicator>
+      <LocalityName>Crowthorne</LocalityName>
+      <Location id="L14">
+        <Longitude>-0.7951972256</Longitude>
+        <Latitude>51.3661947247</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380C975M681</StopPointRef>
+      <CommonName>Crowthorne, Iron Duke</CommonName>
+      <Indicator>S-bound</Indicator>
+      <LocalityName>Crowthorne</LocalityName>
+      <Location id="L15">
+        <Longitude>-0.7951449712</Longitude>
+        <Latitude>51.3659963611</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>40004403101B</StopPointRef>
+      <CommonName>Camberley, Knoll Road</CommonName>
+      <Indicator>Stop H</Indicator>
+      <LocalityName>Camberley</LocalityName>
+      <Location id="L16">
+        <Longitude>-0.7434322726</Longitude>
+        <Latitude>51.3386745696</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380C517N344</StopPointRef>
+      <CommonName>Little Sandhurst, Larks Wood Close</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Little Sandhurst</LocalityName>
+      <Location id="L17">
+        <Longitude>-0.8020358161</Longitude>
+        <Latitude>51.3540445584</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380C520N353</StopPointRef>
+      <CommonName>Little Sandhurst, Larks Wood Close</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Little Sandhurst</LocalityName>
+      <Location id="L18">
+        <Longitude>-0.8019906346</Longitude>
+        <Latitude>51.3541250255</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>40004403106B</StopPointRef>
+      <CommonName>Yorktown, Laundry Lane</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Yorktown</LocalityName>
+      <Location id="L19">
+        <Longitude>-0.7688272041</Longitude>
+        <Latitude>51.3338995897</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>40004403106A</StopPointRef>
+      <CommonName>Yorktown, Laundry Lane</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Yorktown</LocalityName>
+      <Location id="L20">
+        <Longitude>-0.7696127298</Longitude>
+        <Latitude>51.3335121868</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380C731N296</StopPointRef>
+      <CommonName>Sandhurst, Longdown Road</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Sandhurst</LocalityName>
+      <Location id="L21">
+        <Longitude>-0.7989746614</Longitude>
+        <Latitude>51.3535815991</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380C741N307</StopPointRef>
+      <CommonName>Sandhurst, Longdown Road</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Sandhurst</LocalityName>
+      <Location id="L22">
+        <Longitude>-0.7988285055</Longitude>
+        <Latitude>51.3536790142</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380B711O772</StopPointRef>
+      <CommonName>Sandhurst, Lower Church Road</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Sandhurst</LocalityName>
+      <Location id="L23">
+        <Longitude>-0.8137405321</Longitude>
+        <Latitude>51.3490201539</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380B720O775</StopPointRef>
+      <CommonName>Sandhurst, Lower Church Road</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Sandhurst</LocalityName>
+      <Location id="L24">
+        <Longitude>-0.8136106346</Longitude>
+        <Latitude>51.3490458150</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>038059520001</StopPointRef>
+      <CommonName>Crowthorne, New Wokingham Road</CommonName>
+      <Indicator>Adjacent</Indicator>
+      <LocalityName>Crowthorne</LocalityName>
+      <Location id="L25">
+        <Longitude>-0.80241</Longitude>
+        <Latitude>51.36994</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>038059520002</StopPointRef>
+      <CommonName>Crowthorne, New Wokingham Road</CommonName>
+      <Indicator>Opposite</Indicator>
+      <LocalityName>Crowthorne</LocalityName>
+      <Location id="L26">
+        <Longitude>-0.80388</Longitude>
+        <Latitude>51.36963</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380D559O437</StopPointRef>
+      <CommonName>Sandhurst, Rackstraws</CommonName>
+      <Indicator>nr</Indicator>
+      <LocalityName>Sandhurst</LocalityName>
+      <Location id="L27">
+        <Longitude>-0.7865537458</Longitude>
+        <Latitude>51.3453786838</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380C892O404</StopPointRef>
+      <CommonName>Sandhurst, Sandhurst Library</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Sandhurst</LocalityName>
+      <Location id="L28">
+        <Longitude>-0.7968731801</Longitude>
+        <Latitude>51.3455390601</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380C817O408</StopPointRef>
+      <CommonName>Sandhurst, Sandhurst Library</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Sandhurst</LocalityName>
+      <Location id="L29">
+        <Longitude>-0.7979488277</Longitude>
+        <Latitude>51.3455860694</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>40004403105A</StopPointRef>
+      <CommonName>Yorktown, The Agincourt</CommonName>
+      <Indicator>o/s</Indicator>
+      <LocalityName>Yorktown</LocalityName>
+      <Location id="L30">
+        <Longitude>-0.7666864162</Longitude>
+        <Latitude>51.3345065241</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>40004403105B</StopPointRef>
+      <CommonName>Yorktown, The Agincourt</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Yorktown</LocalityName>
+      <Location id="L31">
+        <Longitude>-0.7655262742</Longitude>
+        <Latitude>51.3349439136</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>40004403103A</StopPointRef>
+      <CommonName>Camberley, The Avenue</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Camberley</LocalityName>
+      <Location id="L32">
+        <Longitude>-0.7552973762</Longitude>
+        <Latitude>51.3373624829</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>40004403103B</StopPointRef>
+      <CommonName>Camberley, The Avenue</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Camberley</LocalityName>
+      <Location id="L33">
+        <Longitude>-0.7546858357</Longitude>
+        <Latitude>51.3376797024</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380E232P946</StopPointRef>
+      <CommonName>College Town, The Jolly Farmer</CommonName>
+      <Indicator>Adj</Indicator>
+      <LocalityName>College Town</LocalityName>
+      <Location id="L34">
+        <Longitude>-0.7777477608</Longitude>
+        <Latitude>51.3412226963</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380E245P918</StopPointRef>
+      <CommonName>College Town, The Jolly Farmer</CommonName>
+      <Indicator>Opp</Indicator>
+      <LocalityName>College Town</LocalityName>
+      <Location id="L35">
+        <Longitude>-0.7775678662</Longitude>
+        <Latitude>51.3409690390</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380E393P306</StopPointRef>
+      <CommonName>Sandhurst, The Meadows</CommonName>
+      <Indicator>Entrance</Indicator>
+      <LocalityName>Sandhurst</LocalityName>
+      <Location id="L36">
+        <Longitude>-0.7755901925</Longitude>
+        <Latitude>51.3354451842</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380C475O495</StopPointRef>
+      <CommonName>Sandhurst, The New Inn</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Sandhurst</LocalityName>
+      <Location id="L37">
+        <Longitude>-0.8028377071</Longitude>
+        <Latitude>51.3464184409</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380C491O462</StopPointRef>
+      <CommonName>Sandhurst, The New Inn</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Sandhurst</LocalityName>
+      <Location id="L38">
+        <Longitude>-0.8026157605</Longitude>
+        <Latitude>51.3461194326</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>40004403104A</StopPointRef>
+      <CommonName>Yorktown, Victoria Avenue</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Yorktown</LocalityName>
+      <Location id="L39">
+        <Longitude>-0.7627692608</Longitude>
+        <Latitude>51.3355083129</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>40004403104B</StopPointRef>
+      <CommonName>Yorktown, Victoria Avenue</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Yorktown</LocalityName>
+      <Location id="L40">
+        <Longitude>-0.7618693176</Longitude>
+        <Latitude>51.3358764765</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>40004403102A</StopPointRef>
+      <CommonName>Camberley, War Memorial</CommonName>
+      <Indicator>Stop G</Indicator>
+      <LocalityName>Camberley</LocalityName>
+      <Location id="L41">
+        <Longitude>-0.7491667519</Longitude>
+        <Latitude>51.3389697328</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380D536O469</StopPointRef>
+      <CommonName>Sandhurst, Wellington Arms</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Sandhurst</LocalityName>
+      <Location id="L42">
+        <Longitude>-0.7876134863</Longitude>
+        <Latitude>51.3460280968</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380D369O434</StopPointRef>
+      <CommonName>Sandhurst, Wellington Arms</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Sandhurst</LocalityName>
+      <Location id="L43">
+        <Longitude>-0.7900189930</Longitude>
+        <Latitude>51.3457382391</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380C868L224</StopPointRef>
+      <CommonName>Crowthorne, Wiltshire Avenue</CommonName>
+      <Indicator>adj</Indicator>
+      <LocalityName>Crowthorne</LocalityName>
+      <Location id="L44">
+        <Longitude>-0.7965536492</Longitude>
+        <Latitude>51.3708935478</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+    <AnnotatedStopPointRef>
+      <StopPointRef>0380C801L201</StopPointRef>
+      <CommonName>Crowthorne, Wiltshire Avenue</CommonName>
+      <Indicator>opp</Indicator>
+      <LocalityName>Crowthorne</LocalityName>
+      <Location id="L45">
+        <Longitude>-0.7975213479</Longitude>
+        <Latitude>51.3706966633</Latitude>
+      </Location>
+    </AnnotatedStopPointRef>
+  </StopPoints>
+  <RouteSections>
+    <RouteSection id="RS23687">
+      <RouteLink id="RL23687_332">
+        <From>
+          <StopPointRef>0380B367M784</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380B974M966</StopPointRef>
+        </To>
+        <Distance>1132</Distance>
+      </RouteLink>
+      <RouteLink id="RL23687_300">
+        <From>
+          <StopPointRef>0380B974M966</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>038059520001</StopPointRef>
+        </To>
+        <Distance>509</Distance>
+      </RouteLink>
+      <RouteLink id="RL23687_821">
+        <From>
+          <StopPointRef>038059520001</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C868L224</StopPointRef>
+        </To>
+        <Distance>420</Distance>
+      </RouteLink>
+      <RouteLink id="RL23687_1368">
+        <From>
+          <StopPointRef>0380C868L224</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380D173L125</StopPointRef>
+        </To>
+        <Distance>376</Distance>
+      </RouteLink>
+      <RouteLink id="RL23687_3259">
+        <From>
+          <StopPointRef>0380D173L125</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C975M681</StopPointRef>
+        </To>
+        <Distance>486</Distance>
+      </RouteLink>
+      <RouteLink id="RL23687_3258">
+        <From>
+          <StopPointRef>0380C975M681</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C793M279</StopPointRef>
+        </To>
+        <Distance>441</Distance>
+      </RouteLink>
+      <RouteLink id="RL23687_3256">
+        <From>
+          <StopPointRef>0380C793M279</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C761N595</StopPointRef>
+        </To>
+        <Distance>694</Distance>
+      </RouteLink>
+      <RouteLink id="RL23687_3255">
+        <From>
+          <StopPointRef>0380C761N595</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C741N307</StopPointRef>
+        </To>
+        <Distance>288</Distance>
+      </RouteLink>
+      <RouteLink id="RL23687_726">
+        <From>
+          <StopPointRef>0380C741N307</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C517N344</StopPointRef>
+        </To>
+        <Distance>282</Distance>
+      </RouteLink>
+      <RouteLink id="RL23687_685">
+        <From>
+          <StopPointRef>0380C517N344</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C283N534</StopPointRef>
+        </To>
+        <Distance>321</Distance>
+      </RouteLink>
+      <RouteLink id="RL23687_383">
+        <From>
+          <StopPointRef>0380C283N534</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380B817N293</StopPointRef>
+        </To>
+        <Distance>640</Distance>
+      </RouteLink>
+      <RouteLink id="RL23687_22">
+        <From>
+          <StopPointRef>0380B817N293</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380B720O775</StopPointRef>
+        </To>
+        <Distance>610</Distance>
+      </RouteLink>
+      <RouteLink id="RL23687_735">
+        <From>
+          <StopPointRef>0380B720O775</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C475O495</StopPointRef>
+        </To>
+        <Distance>943</Distance>
+      </RouteLink>
+      <RouteLink id="RL23687_1224">
+        <From>
+          <StopPointRef>0380C475O495</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C892O404</StopPointRef>
+        </To>
+        <Distance>440</Distance>
+      </RouteLink>
+      <RouteLink id="RL23687_1034">
+        <From>
+          <StopPointRef>0380C892O404</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380D536O469</StopPointRef>
+        </To>
+        <Distance>690</Distance>
+      </RouteLink>
+      <RouteLink id="RL23687_1328">
+        <From>
+          <StopPointRef>0380D536O469</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380D789O239</StopPointRef>
+        </To>
+        <Distance>342</Distance>
+      </RouteLink>
+      <RouteLink id="RL23687_349">
+        <From>
+          <StopPointRef>0380D789O239</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380E232P946</StopPointRef>
+        </To>
+        <Distance>546</Distance>
+      </RouteLink>
+      <RouteLink id="RL23687_1218">
+        <From>
+          <StopPointRef>0380E232P946</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380E393P306</StopPointRef>
+        </To>
+        <Distance>1220</Distance>
+      </RouteLink>
+      <RouteLink id="RL23687_1221">
+        <From>
+          <StopPointRef>0380E393P306</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>40004403106B</StopPointRef>
+        </To>
+        <Distance>821</Distance>
+      </RouteLink>
+      <RouteLink id="RL23687_686">
+        <From>
+          <StopPointRef>40004403106B</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>40004403105B</StopPointRef>
+        </To>
+        <Distance>257</Distance>
+      </RouteLink>
+      <RouteLink id="RL23687_1192">
+        <From>
+          <StopPointRef>40004403105B</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>40004403104B</StopPointRef>
+        </To>
+        <Distance>275</Distance>
+      </RouteLink>
+      <RouteLink id="RL23687_1296">
+        <From>
+          <StopPointRef>40004403104B</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>40004403103B</StopPointRef>
+        </To>
+        <Distance>539</Distance>
+      </RouteLink>
+      <RouteLink id="RL23687_1194">
+        <From>
+          <StopPointRef>40004403103B</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>40004403101B</StopPointRef>
+        </To>
+        <Distance>1325</Distance>
+      </RouteLink>
+    </RouteSection>
+    <RouteSection id="RS23688">
+      <RouteLink id="RL23688_332">
+        <From>
+          <StopPointRef>0380B367M784</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380B974M966</StopPointRef>
+        </To>
+        <Distance>1132</Distance>
+      </RouteLink>
+      <RouteLink id="RL23688_300">
+        <From>
+          <StopPointRef>0380B974M966</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>038059520001</StopPointRef>
+        </To>
+        <Distance>509</Distance>
+      </RouteLink>
+      <RouteLink id="RL23688_821">
+        <From>
+          <StopPointRef>038059520001</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C868L224</StopPointRef>
+        </To>
+        <Distance>420</Distance>
+      </RouteLink>
+      <RouteLink id="RL23688_1368">
+        <From>
+          <StopPointRef>0380C868L224</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380D173L125</StopPointRef>
+        </To>
+        <Distance>376</Distance>
+      </RouteLink>
+      <RouteLink id="RL23688_3259">
+        <From>
+          <StopPointRef>0380D173L125</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C975M681</StopPointRef>
+        </To>
+        <Distance>486</Distance>
+      </RouteLink>
+      <RouteLink id="RL23688_3258">
+        <From>
+          <StopPointRef>0380C975M681</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C793M279</StopPointRef>
+        </To>
+        <Distance>441</Distance>
+      </RouteLink>
+      <RouteLink id="RL23688_3256">
+        <From>
+          <StopPointRef>0380C793M279</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C761N595</StopPointRef>
+        </To>
+        <Distance>694</Distance>
+      </RouteLink>
+      <RouteLink id="RL23688_3255">
+        <From>
+          <StopPointRef>0380C761N595</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C741N307</StopPointRef>
+        </To>
+        <Distance>288</Distance>
+      </RouteLink>
+      <RouteLink id="RL23688_726">
+        <From>
+          <StopPointRef>0380C741N307</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C517N344</StopPointRef>
+        </To>
+        <Distance>282</Distance>
+      </RouteLink>
+      <RouteLink id="RL23688_685">
+        <From>
+          <StopPointRef>0380C517N344</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C283N534</StopPointRef>
+        </To>
+        <Distance>321</Distance>
+      </RouteLink>
+      <RouteLink id="RL23688_383">
+        <From>
+          <StopPointRef>0380C283N534</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380B817N293</StopPointRef>
+        </To>
+        <Distance>640</Distance>
+      </RouteLink>
+      <RouteLink id="RL23688_22">
+        <From>
+          <StopPointRef>0380B817N293</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380B720O775</StopPointRef>
+        </To>
+        <Distance>610</Distance>
+      </RouteLink>
+      <RouteLink id="RL23688_735">
+        <From>
+          <StopPointRef>0380B720O775</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C475O495</StopPointRef>
+        </To>
+        <Distance>943</Distance>
+      </RouteLink>
+      <RouteLink id="RL23688_1224">
+        <From>
+          <StopPointRef>0380C475O495</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C892O404</StopPointRef>
+        </To>
+        <Distance>440</Distance>
+      </RouteLink>
+      <RouteLink id="RL23688_1034">
+        <From>
+          <StopPointRef>0380C892O404</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380D536O469</StopPointRef>
+        </To>
+        <Distance>690</Distance>
+      </RouteLink>
+      <RouteLink id="RL23688_1328">
+        <From>
+          <StopPointRef>0380D536O469</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380D789O239</StopPointRef>
+        </To>
+        <Distance>342</Distance>
+      </RouteLink>
+      <RouteLink id="RL23688_349">
+        <From>
+          <StopPointRef>0380D789O239</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380E232P946</StopPointRef>
+        </To>
+        <Distance>546</Distance>
+      </RouteLink>
+      <RouteLink id="RL23688_1218">
+        <From>
+          <StopPointRef>0380E232P946</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380E393P306</StopPointRef>
+        </To>
+        <Distance>1220</Distance>
+      </RouteLink>
+      <RouteLink id="RL23688_1221">
+        <From>
+          <StopPointRef>0380E393P306</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>40004403106B</StopPointRef>
+        </To>
+        <Distance>821</Distance>
+      </RouteLink>
+      <RouteLink id="RL23688_686">
+        <From>
+          <StopPointRef>40004403106B</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>40004403105B</StopPointRef>
+        </To>
+        <Distance>257</Distance>
+      </RouteLink>
+      <RouteLink id="RL23688_1192">
+        <From>
+          <StopPointRef>40004403105B</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>40004403104B</StopPointRef>
+        </To>
+        <Distance>275</Distance>
+      </RouteLink>
+      <RouteLink id="RL23688_1296">
+        <From>
+          <StopPointRef>40004403104B</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>40004403103B</StopPointRef>
+        </To>
+        <Distance>539</Distance>
+      </RouteLink>
+      <RouteLink id="RL23688_1194">
+        <From>
+          <StopPointRef>40004403103B</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>40004403101B</StopPointRef>
+        </To>
+        <Distance>1325</Distance>
+      </RouteLink>
+    </RouteSection>
+    <RouteSection id="RS23689">
+      <RouteLink id="RL23689_674">
+        <From>
+          <StopPointRef>40004403101B</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>40004403102A</StopPointRef>
+        </To>
+        <Distance>542</Distance>
+      </RouteLink>
+      <RouteLink id="RL23689_1313">
+        <From>
+          <StopPointRef>40004403102A</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>40004403103A</StopPointRef>
+        </To>
+        <Distance>462</Distance>
+      </RouteLink>
+      <RouteLink id="RL23689_1193">
+        <From>
+          <StopPointRef>40004403103A</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>40004403104A</StopPointRef>
+        </To>
+        <Distance>560</Distance>
+      </RouteLink>
+      <RouteLink id="RL23689_1295">
+        <From>
+          <StopPointRef>40004403104A</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>40004403105A</StopPointRef>
+        </To>
+        <Distance>295</Distance>
+      </RouteLink>
+      <RouteLink id="RL23689_1191">
+        <From>
+          <StopPointRef>40004403105A</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>40004403106A</StopPointRef>
+        </To>
+        <Distance>231</Distance>
+      </RouteLink>
+      <RouteLink id="RL23689_687">
+        <From>
+          <StopPointRef>40004403106A</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380E393P306</StopPointRef>
+        </To>
+        <Distance>845</Distance>
+      </RouteLink>
+      <RouteLink id="RL23689_1221">
+        <From>
+          <StopPointRef>0380E393P306</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380E245P918</StopPointRef>
+        </To>
+        <Distance>1248</Distance>
+      </RouteLink>
+      <RouteLink id="RL23689_1219">
+        <From>
+          <StopPointRef>0380E245P918</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380D559O437</StopPointRef>
+        </To>
+        <Distance>813</Distance>
+      </RouteLink>
+      <RouteLink id="RL23689_954">
+        <From>
+          <StopPointRef>0380D559O437</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380D369O434</StopPointRef>
+        </To>
+        <Distance>282</Distance>
+      </RouteLink>
+      <RouteLink id="RL23689_1327">
+        <From>
+          <StopPointRef>0380D369O434</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C817O408</StopPointRef>
+        </To>
+        <Distance>583</Distance>
+      </RouteLink>
+      <RouteLink id="RL23689_1033">
+        <From>
+          <StopPointRef>0380C817O408</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C491O462</StopPointRef>
+        </To>
+        <Distance>333</Distance>
+      </RouteLink>
+      <RouteLink id="RL23689_1225">
+        <From>
+          <StopPointRef>0380C491O462</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380B711O772</StopPointRef>
+        </To>
+        <Distance>974</Distance>
+      </RouteLink>
+      <RouteLink id="RL23689_734">
+        <From>
+          <StopPointRef>0380B711O772</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380B807N301</StopPointRef>
+        </To>
+        <Distance>611</Distance>
+      </RouteLink>
+      <RouteLink id="RL23689_21">
+        <From>
+          <StopPointRef>0380B807N301</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C294N537</StopPointRef>
+        </To>
+        <Distance>642</Distance>
+      </RouteLink>
+      <RouteLink id="RL23689_382">
+        <From>
+          <StopPointRef>0380C294N537</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C520N353</StopPointRef>
+        </To>
+        <Distance>318</Distance>
+      </RouteLink>
+      <RouteLink id="RL23689_684">
+        <From>
+          <StopPointRef>0380C520N353</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C731N296</StopPointRef>
+        </To>
+        <Distance>271</Distance>
+      </RouteLink>
+      <RouteLink id="RL23689_725">
+        <From>
+          <StopPointRef>0380C731N296</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C853M444</StopPointRef>
+        </To>
+        <Distance>1169</Distance>
+      </RouteLink>
+      <RouteLink id="RL23689_385">
+        <From>
+          <StopPointRef>0380C853M444</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C971M703</StopPointRef>
+        </To>
+        <Distance>284</Distance>
+      </RouteLink>
+      <RouteLink id="RL23689_627">
+        <From>
+          <StopPointRef>0380C971M703</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380D067L188</StopPointRef>
+        </To>
+        <Distance>643</Distance>
+      </RouteLink>
+      <RouteLink id="RL23689_3260">
+        <From>
+          <StopPointRef>0380D067L188</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C801L201</StopPointRef>
+        </To>
+        <Distance>271</Distance>
+      </RouteLink>
+      <RouteLink id="RL23689_1369">
+        <From>
+          <StopPointRef>0380C801L201</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>038059520002</StopPointRef>
+        </To>
+        <Distance>458</Distance>
+      </RouteLink>
+      <RouteLink id="RL23689_820">
+        <From>
+          <StopPointRef>038059520002</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380B897M937</StopPointRef>
+        </To>
+        <Distance>483</Distance>
+      </RouteLink>
+      <RouteLink id="RL23689_299">
+        <From>
+          <StopPointRef>0380B897M937</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380B367M784</StopPointRef>
+        </To>
+        <Distance>716</Distance>
+      </RouteLink>
+    </RouteSection>
+    <RouteSection id="RS23690">
+      <RouteLink id="RL23690_674">
+        <From>
+          <StopPointRef>40004403101B</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>40004403102A</StopPointRef>
+        </To>
+        <Distance>542</Distance>
+      </RouteLink>
+      <RouteLink id="RL23690_1313">
+        <From>
+          <StopPointRef>40004403102A</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>40004403103A</StopPointRef>
+        </To>
+        <Distance>462</Distance>
+      </RouteLink>
+      <RouteLink id="RL23690_1193">
+        <From>
+          <StopPointRef>40004403103A</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>40004403104A</StopPointRef>
+        </To>
+        <Distance>560</Distance>
+      </RouteLink>
+      <RouteLink id="RL23690_1295">
+        <From>
+          <StopPointRef>40004403104A</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>40004403105A</StopPointRef>
+        </To>
+        <Distance>295</Distance>
+      </RouteLink>
+      <RouteLink id="RL23690_1191">
+        <From>
+          <StopPointRef>40004403105A</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>40004403106A</StopPointRef>
+        </To>
+        <Distance>231</Distance>
+      </RouteLink>
+      <RouteLink id="RL23690_687">
+        <From>
+          <StopPointRef>40004403106A</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380E393P306</StopPointRef>
+        </To>
+        <Distance>845</Distance>
+      </RouteLink>
+      <RouteLink id="RL23690_1221">
+        <From>
+          <StopPointRef>0380E393P306</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380E245P918</StopPointRef>
+        </To>
+        <Distance>1248</Distance>
+      </RouteLink>
+      <RouteLink id="RL23690_1219">
+        <From>
+          <StopPointRef>0380E245P918</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380D559O437</StopPointRef>
+        </To>
+        <Distance>813</Distance>
+      </RouteLink>
+      <RouteLink id="RL23690_954">
+        <From>
+          <StopPointRef>0380D559O437</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380D369O434</StopPointRef>
+        </To>
+        <Distance>282</Distance>
+      </RouteLink>
+      <RouteLink id="RL23690_1327">
+        <From>
+          <StopPointRef>0380D369O434</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C817O408</StopPointRef>
+        </To>
+        <Distance>583</Distance>
+      </RouteLink>
+      <RouteLink id="RL23690_1033">
+        <From>
+          <StopPointRef>0380C817O408</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C491O462</StopPointRef>
+        </To>
+        <Distance>333</Distance>
+      </RouteLink>
+      <RouteLink id="RL23690_1225">
+        <From>
+          <StopPointRef>0380C491O462</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380B711O772</StopPointRef>
+        </To>
+        <Distance>974</Distance>
+      </RouteLink>
+      <RouteLink id="RL23690_734">
+        <From>
+          <StopPointRef>0380B711O772</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380B807N301</StopPointRef>
+        </To>
+        <Distance>611</Distance>
+      </RouteLink>
+      <RouteLink id="RL23690_21">
+        <From>
+          <StopPointRef>0380B807N301</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C294N537</StopPointRef>
+        </To>
+        <Distance>642</Distance>
+      </RouteLink>
+      <RouteLink id="RL23690_382">
+        <From>
+          <StopPointRef>0380C294N537</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C520N353</StopPointRef>
+        </To>
+        <Distance>318</Distance>
+      </RouteLink>
+      <RouteLink id="RL23690_684">
+        <From>
+          <StopPointRef>0380C520N353</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C731N296</StopPointRef>
+        </To>
+        <Distance>271</Distance>
+      </RouteLink>
+      <RouteLink id="RL23690_725">
+        <From>
+          <StopPointRef>0380C731N296</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C853M444</StopPointRef>
+        </To>
+        <Distance>1169</Distance>
+      </RouteLink>
+      <RouteLink id="RL23690_385">
+        <From>
+          <StopPointRef>0380C853M444</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C971M703</StopPointRef>
+        </To>
+        <Distance>284</Distance>
+      </RouteLink>
+      <RouteLink id="RL23690_627">
+        <From>
+          <StopPointRef>0380C971M703</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380D067L188</StopPointRef>
+        </To>
+        <Distance>643</Distance>
+      </RouteLink>
+      <RouteLink id="RL23690_3260">
+        <From>
+          <StopPointRef>0380D067L188</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380C801L201</StopPointRef>
+        </To>
+        <Distance>271</Distance>
+      </RouteLink>
+      <RouteLink id="RL23690_1369">
+        <From>
+          <StopPointRef>0380C801L201</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>038059520002</StopPointRef>
+        </To>
+        <Distance>458</Distance>
+      </RouteLink>
+      <RouteLink id="RL23690_820">
+        <From>
+          <StopPointRef>038059520002</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380B897M937</StopPointRef>
+        </To>
+        <Distance>483</Distance>
+      </RouteLink>
+      <RouteLink id="RL23690_299">
+        <From>
+          <StopPointRef>0380B897M937</StopPointRef>
+        </From>
+        <To>
+          <StopPointRef>0380B367M784</StopPointRef>
+        </To>
+        <Distance>716</Distance>
+      </RouteLink>
+    </RouteSection>
+  </RouteSections>
+  <Routes>
+    <Route id="RT23687">
+      <Description>Crowthorne Station - Camberley</Description>
+      <RouteSectionRef>RS23687</RouteSectionRef>
+    </Route>
+    <Route id="RT23688">
+      <Description>Crowthorne Station - Camberley</Description>
+      <RouteSectionRef>RS23688</RouteSectionRef>
+    </Route>
+    <Route id="RT23689">
+      <Description>Crowthorne Station - Camberley</Description>
+      <RouteSectionRef>RS23689</RouteSectionRef>
+    </Route>
+    <Route id="RT23690">
+      <Description>Crowthorne Station - Camberley</Description>
+      <RouteSectionRef>RS23690</RouteSectionRef>
+    </Route>
+  </Routes>
+  <JourneyPatternSections>
+    <JourneyPatternSection id="JPS23687">
+      <JourneyPatternTimingLink id="JPTL23687_332">
+        <From SequenceNumber="1">
+          <Activity>pickUp</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380B367M784</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="2">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380B974M966</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23687_332</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23687_300">
+        <From SequenceNumber="2">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380B974M966</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="3">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>038059520001</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23687_300</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23687_821">
+        <From SequenceNumber="3">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>038059520001</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="4">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C868L224</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23687_821</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23687_1368">
+        <From SequenceNumber="4">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C868L224</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="5">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380D173L125</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23687_1368</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23687_3259">
+        <From SequenceNumber="5">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380D173L125</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="6">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C975M681</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23687_3259</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23687_3258">
+        <From SequenceNumber="6">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C975M681</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="7">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C793M279</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23687_3258</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23687_3256">
+        <From SequenceNumber="7">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C793M279</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="8">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C761N595</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23687_3256</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23687_3255">
+        <From SequenceNumber="8">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C761N595</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="9">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C741N307</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23687_3255</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23687_726">
+        <From SequenceNumber="9">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C741N307</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="10">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C517N344</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23687_726</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23687_685">
+        <From SequenceNumber="10">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C517N344</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="11">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C283N534</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23687_685</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23687_383">
+        <From SequenceNumber="11">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C283N534</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="12">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380B817N293</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23687_383</RouteLinkRef>
+        <RunTime>PT4M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23687_22">
+        <From SequenceNumber="12">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380B817N293</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="13">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380B720O775</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23687_22</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23687_735">
+        <From SequenceNumber="13">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380B720O775</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="14">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C475O495</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23687_735</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23687_1224">
+        <From SequenceNumber="14">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C475O495</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="15">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C892O404</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23687_1224</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23687_1034">
+        <From SequenceNumber="15">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C892O404</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="16">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380D536O469</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23687_1034</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23687_1328">
+        <From SequenceNumber="16">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380D536O469</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="17">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380D789O239</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23687_1328</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23687_349">
+        <From SequenceNumber="17">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380D789O239</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="18">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380E232P946</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23687_349</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23687_1218">
+        <From SequenceNumber="18">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380E232P946</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="19">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380E393P306</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23687_1218</RouteLinkRef>
+        <RunTime>PT4M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23687_1221">
+        <From SequenceNumber="19">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380E393P306</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="20">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>40004403106B</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23687_1221</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23687_686">
+        <From SequenceNumber="20">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>40004403106B</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="21">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>40004403105B</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23687_686</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23687_1192">
+        <From SequenceNumber="21">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>40004403105B</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="22">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>40004403104B</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23687_1192</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23687_1296">
+        <From SequenceNumber="22">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>40004403104B</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="23">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>40004403103B</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23687_1296</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23687_1194">
+        <From SequenceNumber="23">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>40004403103B</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="24">
+          <Activity>setDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>40004403101B</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23687_1194</RouteLinkRef>
+        <RunTime>PT5M0S</RunTime>
+      </JourneyPatternTimingLink>
+    </JourneyPatternSection>
+    <JourneyPatternSection id="JPS23688">
+      <JourneyPatternTimingLink id="JPTL23688_332">
+        <From SequenceNumber="1">
+          <Activity>pickUp</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380B367M784</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="2">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380B974M966</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23688_332</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23688_300">
+        <From SequenceNumber="2">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380B974M966</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="3">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>038059520001</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23688_300</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23688_821">
+        <From SequenceNumber="3">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>038059520001</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="4">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C868L224</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23688_821</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23688_1368">
+        <From SequenceNumber="4">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C868L224</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="5">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380D173L125</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23688_1368</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23688_3259">
+        <From SequenceNumber="5">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380D173L125</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="6">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C975M681</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23688_3259</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23688_3258">
+        <From SequenceNumber="6">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C975M681</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="7">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C793M279</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23688_3258</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23688_3256">
+        <From SequenceNumber="7">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C793M279</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="8">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C761N595</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23688_3256</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23688_3255">
+        <From SequenceNumber="8">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C761N595</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="9">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C741N307</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23688_3255</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23688_726">
+        <From SequenceNumber="9">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C741N307</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="10">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C517N344</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23688_726</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23688_685">
+        <From SequenceNumber="10">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C517N344</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="11">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C283N534</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23688_685</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23688_383">
+        <From SequenceNumber="11">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C283N534</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="12">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380B817N293</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23688_383</RouteLinkRef>
+        <RunTime>PT6M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23688_22">
+        <From SequenceNumber="12">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380B817N293</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="13">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380B720O775</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23688_22</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23688_735">
+        <From SequenceNumber="13">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380B720O775</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="14">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C475O495</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23688_735</RouteLinkRef>
+        <RunTime>PT3M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23688_1224">
+        <From SequenceNumber="14">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C475O495</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="15">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C892O404</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23688_1224</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23688_1034">
+        <From SequenceNumber="15">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380C892O404</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="16">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380D536O469</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23688_1034</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23688_1328">
+        <From SequenceNumber="16">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380D536O469</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="17">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380D789O239</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23688_1328</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23688_349">
+        <From SequenceNumber="17">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380D789O239</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="18">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380E232P946</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23688_349</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23688_1218">
+        <From SequenceNumber="18">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380E232P946</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="19">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380E393P306</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23688_1218</RouteLinkRef>
+        <RunTime>PT4M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23688_1221">
+        <From SequenceNumber="19">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>0380E393P306</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="20">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>40004403106B</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23688_1221</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23688_686">
+        <From SequenceNumber="20">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>40004403106B</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="21">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>40004403105B</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23688_686</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23688_1192">
+        <From SequenceNumber="21">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>40004403105B</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="22">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>40004403104B</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23688_1192</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23688_1296">
+        <From SequenceNumber="22">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>40004403104B</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="23">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>40004403103B</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23688_1296</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23688_1194">
+        <From SequenceNumber="23">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>40004403103B</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="24">
+          <Activity>setDown</Activity>
+          <DynamicDestinationDisplay>Camberley, Knoll Road</DynamicDestinationDisplay>
+          <StopPointRef>40004403101B</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23688_1194</RouteLinkRef>
+        <RunTime>PT5M0S</RunTime>
+      </JourneyPatternTimingLink>
+    </JourneyPatternSection>
+    <JourneyPatternSection id="JPS23689">
+      <JourneyPatternTimingLink id="JPTL23689_674">
+        <From SequenceNumber="1">
+          <Activity>pickUp</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>40004403101B</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="2">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>40004403102A</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23689_674</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23689_1313">
+        <From SequenceNumber="2">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>40004403102A</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="3">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>40004403103A</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23689_1313</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23689_1193">
+        <From SequenceNumber="3">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>40004403103A</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="4">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>40004403104A</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23689_1193</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23689_1295">
+        <From SequenceNumber="4">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>40004403104A</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="5">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>40004403105A</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23689_1295</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23689_1191">
+        <From SequenceNumber="5">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>40004403105A</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="6">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>40004403106A</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23689_1191</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23689_687">
+        <From SequenceNumber="6">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>40004403106A</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="7">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380E393P306</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23689_687</RouteLinkRef>
+        <RunTime>PT4M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23689_1221">
+        <From SequenceNumber="7">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380E393P306</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="8">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380E245P918</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23689_1221</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23689_1219">
+        <From SequenceNumber="8">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380E245P918</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="9">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380D559O437</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23689_1219</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23689_954">
+        <From SequenceNumber="9">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380D559O437</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="10">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380D369O434</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23689_954</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23689_1327">
+        <From SequenceNumber="10">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380D369O434</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="11">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380C817O408</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23689_1327</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23689_1033">
+        <From SequenceNumber="11">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380C817O408</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="12">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380C491O462</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23689_1033</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23689_1225">
+        <From SequenceNumber="12">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380C491O462</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="13">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380B711O772</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23689_1225</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23689_734">
+        <From SequenceNumber="13">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380B711O772</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="14">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380B807N301</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23689_734</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23689_21">
+        <From SequenceNumber="14">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380B807N301</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="15">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380C294N537</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23689_21</RouteLinkRef>
+        <RunTime>PT5M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23689_382">
+        <From SequenceNumber="15">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380C294N537</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="16">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380C520N353</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23689_382</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23689_684">
+        <From SequenceNumber="16">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380C520N353</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="17">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380C731N296</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23689_684</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23689_725">
+        <From SequenceNumber="17">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380C731N296</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="18">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380C853M444</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23689_725</RouteLinkRef>
+        <RunTime>PT3M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23689_385">
+        <From SequenceNumber="18">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380C853M444</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="19">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380C971M703</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23689_385</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23689_627">
+        <From SequenceNumber="19">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380C971M703</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="20">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380D067L188</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23689_627</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23689_3260">
+        <From SequenceNumber="20">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380D067L188</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="21">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380C801L201</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23689_3260</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23689_1369">
+        <From SequenceNumber="21">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380C801L201</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="22">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>038059520002</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23689_1369</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23689_820">
+        <From SequenceNumber="22">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>038059520002</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="23">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380B897M937</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23689_820</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23689_299">
+        <From SequenceNumber="23">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380B897M937</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="24">
+          <Activity>setDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380B367M784</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23689_299</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+    </JourneyPatternSection>
+    <JourneyPatternSection id="JPS23690">
+      <JourneyPatternTimingLink id="JPTL23690_674">
+        <From SequenceNumber="1">
+          <Activity>pickUp</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>40004403101B</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="2">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>40004403102A</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23690_674</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23690_1313">
+        <From SequenceNumber="2">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>40004403102A</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="3">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>40004403103A</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23690_1313</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23690_1193">
+        <From SequenceNumber="3">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>40004403103A</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="4">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>40004403104A</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23690_1193</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23690_1295">
+        <From SequenceNumber="4">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>40004403104A</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="5">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>40004403105A</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23690_1295</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23690_1191">
+        <From SequenceNumber="5">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>40004403105A</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="6">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>40004403106A</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23690_1191</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23690_687">
+        <From SequenceNumber="6">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>40004403106A</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="7">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380E393P306</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23690_687</RouteLinkRef>
+        <RunTime>PT4M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23690_1221">
+        <From SequenceNumber="7">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380E393P306</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="8">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380E245P918</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23690_1221</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23690_1219">
+        <From SequenceNumber="8">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380E245P918</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="9">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380D559O437</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23690_1219</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23690_954">
+        <From SequenceNumber="9">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380D559O437</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="10">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380D369O434</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23690_954</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23690_1327">
+        <From SequenceNumber="10">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380D369O434</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="11">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380C817O408</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23690_1327</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23690_1033">
+        <From SequenceNumber="11">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380C817O408</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="12">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380C491O462</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23690_1033</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23690_1225">
+        <From SequenceNumber="12">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380C491O462</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="13">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380B711O772</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23690_1225</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23690_734">
+        <From SequenceNumber="13">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380B711O772</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="14">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380B807N301</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23690_734</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23690_21">
+        <From SequenceNumber="14">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380B807N301</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="15">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380C294N537</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23690_21</RouteLinkRef>
+        <RunTime>PT7M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23690_382">
+        <From SequenceNumber="15">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380C294N537</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="16">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380C520N353</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23690_382</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23690_684">
+        <From SequenceNumber="16">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380C520N353</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="17">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380C731N296</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23690_684</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23690_725">
+        <From SequenceNumber="17">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380C731N296</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="18">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380C853M444</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23690_725</RouteLinkRef>
+        <RunTime>PT3M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23690_385">
+        <From SequenceNumber="18">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380C853M444</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="19">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380C971M703</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23690_385</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23690_627">
+        <From SequenceNumber="19">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380C971M703</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="20">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380D067L188</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23690_627</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23690_3260">
+        <From SequenceNumber="20">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380D067L188</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </From>
+        <To SequenceNumber="21">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380C801L201</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23690_3260</RouteLinkRef>
+        <RunTime>PT0M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23690_1369">
+        <From SequenceNumber="21">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380C801L201</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="22">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>038059520002</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23690_1369</RouteLinkRef>
+        <RunTime>PT1M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23690_820">
+        <From SequenceNumber="22">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>038059520002</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="23">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380B897M937</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23690_820</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL23690_299">
+        <From SequenceNumber="23">
+          <Activity>pickUpAndSetDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380B897M937</StopPointRef>
+          <TimingStatus>OTH</TimingStatus>
+        </From>
+        <To SequenceNumber="24">
+          <Activity>setDown</Activity>
+          <DynamicDestinationDisplay>Crowthorne Station</DynamicDestinationDisplay>
+          <StopPointRef>0380B367M784</StopPointRef>
+          <TimingStatus>PTP</TimingStatus>
+        </To>
+        <RouteLinkRef>RL23690_299</RouteLinkRef>
+        <RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+    </JourneyPatternSection>
+  </JourneyPatternSections>
+  <Operators>
+    <Operator id="OP120">
+      <NationalOperatorCode>CTNY</NationalOperatorCode>
+      <OperatorShortName>Thames Valley Buses</OperatorShortName>
+      <LicenceNumber>PH0005994</LicenceNumber>
+      <Garages>
+        <Garage>
+          <GarageCode>2</GarageCode>
+          <GarageName>Thames Valley Buses</GarageName>
+        </Garage>
+      </Garages>
+    </Operator>
+  </Operators>
+  <Services>
+    <Service>
+      <ServiceCode>PH0005994:101</ServiceCode>
+      <Lines>
+        <Line id="CTNY:PH0005994:101:598">
+          <LineName>598</LineName>
+          <OutboundDescription>
+            <Description>Crowthorne Station - Camberley</Description>
+          </OutboundDescription>
+          <InboundDescription>
+            <Description>Camberley - Crowthorne Station</Description>
+          </InboundDescription>
+        </Line>
+      </Lines>
+      <OperatingPeriod>
+        <StartDate>2026-01-04</StartDate>
+      </OperatingPeriod>
+      <RegisteredOperatorRef>OP120</RegisteredOperatorRef>
+      <Mode>bus</Mode>
+      <PublicUse>true</PublicUse>
+      <StandardService>
+        <Origin>Crowthorne Station</Origin>
+        <Destination>Camberley</Destination>
+        <JourneyPattern id="JP23687">
+          <DestinationDisplay>Camberley, Knoll Road</DestinationDisplay>
+          <OperatorRef>OP120</OperatorRef>
+          <Direction>outbound</Direction>
+          <RouteRef>RT23687</RouteRef>
+          <JourneyPatternSectionRefs>JPS23687</JourneyPatternSectionRefs>
+        </JourneyPattern>
+        <JourneyPattern id="JP23688">
+          <DestinationDisplay>Camberley, Knoll Road</DestinationDisplay>
+          <OperatorRef>OP120</OperatorRef>
+          <Direction>outbound</Direction>
+          <RouteRef>RT23688</RouteRef>
+          <JourneyPatternSectionRefs>JPS23688</JourneyPatternSectionRefs>
+        </JourneyPattern>
+        <JourneyPattern id="JP23689">
+          <DestinationDisplay>Crowthorne Station</DestinationDisplay>
+          <OperatorRef>OP120</OperatorRef>
+          <Direction>inbound</Direction>
+          <RouteRef>RT23689</RouteRef>
+          <JourneyPatternSectionRefs>JPS23689</JourneyPatternSectionRefs>
+        </JourneyPattern>
+        <JourneyPattern id="JP23690">
+          <DestinationDisplay>Crowthorne Station</DestinationDisplay>
+          <OperatorRef>OP120</OperatorRef>
+          <Direction>inbound</Direction>
+          <RouteRef>RT23690</RouteRef>
+          <JourneyPatternSectionRefs>JPS23690</JourneyPatternSectionRefs>
+        </JourneyPattern>
+      </StandardService>
+    </Service>
+  </Services>
+  <VehicleJourneys>
+    <VehicleJourney>
+      <OperatorRef>OP120</OperatorRef>
+      <Operational>
+        <Block>
+          <Description>205</Description>
+          <BlockNumber>205</BlockNumber>
+        </Block>
+        <TicketMachine>
+          <TicketMachineServiceCode>598</TicketMachineServiceCode>
+          <JourneyCode>1</JourneyCode>
+        </TicketMachine>
+      </Operational>
+      <OperatingProfile>
+        <RegularDayType>
+          <DaysOfWeek>
+            <Tuesday />
+            <Thursday />
+          </DaysOfWeek>
+        </RegularDayType>
+        <BankHolidayOperation>
+          <DaysOfNonOperation>
+            <ChristmasDay />
+            <BoxingDay />
+            <GoodFriday />
+            <NewYearsDay />
+            <LateSummerBankHolidayNotScotland />
+            <MayDay />
+            <EasterMonday />
+            <SpringBank />
+            <ChristmasDayHoliday />
+            <BoxingDayHoliday />
+            <NewYearsDayHoliday />
+            <ChristmasEve />
+            <NewYearsEve />
+          </DaysOfNonOperation>
+        </BankHolidayOperation>
+      </OperatingProfile>
+      <GarageRef>2</GarageRef>
+      <VehicleJourneyCode>68779</VehicleJourneyCode>
+      <ServiceRef>PH0005994:101</ServiceRef>
+      <LineRef>CTNY:PH0005994:101:598</LineRef>
+      <JourneyPatternRef>JP23688</JourneyPatternRef>
+      <DepartureTime>09:50:00</DepartureTime>
+    </VehicleJourney>
+    <VehicleJourney>
+      <OperatorRef>OP120</OperatorRef>
+      <Operational>
+        <Block>
+          <Description>205</Description>
+          <BlockNumber>205</BlockNumber>
+        </Block>
+        <TicketMachine>
+          <TicketMachineServiceCode>598</TicketMachineServiceCode>
+          <JourneyCode>3</JourneyCode>
+        </TicketMachine>
+      </Operational>
+      <OperatingProfile>
+        <RegularDayType>
+          <DaysOfWeek>
+            <Tuesday />
+            <Thursday />
+          </DaysOfWeek>
+        </RegularDayType>
+        <BankHolidayOperation>
+          <DaysOfNonOperation>
+            <ChristmasDay />
+            <BoxingDay />
+            <GoodFriday />
+            <NewYearsDay />
+            <LateSummerBankHolidayNotScotland />
+            <MayDay />
+            <EasterMonday />
+            <SpringBank />
+            <ChristmasDayHoliday />
+            <BoxingDayHoliday />
+            <NewYearsDayHoliday />
+            <ChristmasEve />
+            <NewYearsEve />
+          </DaysOfNonOperation>
+        </BankHolidayOperation>
+      </OperatingProfile>
+      <GarageRef>2</GarageRef>
+      <VehicleJourneyCode>68777</VehicleJourneyCode>
+      <ServiceRef>PH0005994:101</ServiceRef>
+      <LineRef>CTNY:PH0005994:101:598</LineRef>
+      <JourneyPatternRef>JP23687</JourneyPatternRef>
+      <DepartureTime>11:20:00</DepartureTime>
+    </VehicleJourney>
+    <VehicleJourney>
+      <OperatorRef>OP120</OperatorRef>
+      <Operational>
+        <Block>
+          <Description>205</Description>
+          <BlockNumber>205</BlockNumber>
+        </Block>
+        <TicketMachine>
+          <TicketMachineServiceCode>598</TicketMachineServiceCode>
+          <JourneyCode>5</JourneyCode>
+        </TicketMachine>
+      </Operational>
+      <OperatingProfile>
+        <RegularDayType>
+          <DaysOfWeek>
+            <Tuesday />
+            <Thursday />
+          </DaysOfWeek>
+        </RegularDayType>
+        <BankHolidayOperation>
+          <DaysOfNonOperation>
+            <ChristmasDay />
+            <BoxingDay />
+            <GoodFriday />
+            <NewYearsDay />
+            <LateSummerBankHolidayNotScotland />
+            <MayDay />
+            <EasterMonday />
+            <SpringBank />
+            <ChristmasDayHoliday />
+            <BoxingDayHoliday />
+            <NewYearsDayHoliday />
+            <ChristmasEve />
+            <NewYearsEve />
+          </DaysOfNonOperation>
+        </BankHolidayOperation>
+      </OperatingProfile>
+      <GarageRef>2</GarageRef>
+      <VehicleJourneyCode>68778</VehicleJourneyCode>
+      <ServiceRef>PH0005994:101</ServiceRef>
+      <LineRef>CTNY:PH0005994:101:598</LineRef>
+      <JourneyPatternRef>JP23687</JourneyPatternRef>
+      <DepartureTime>13:20:00</DepartureTime>
+    </VehicleJourney>
+    <VehicleJourney>
+      <OperatorRef>OP120</OperatorRef>
+      <Operational>
+        <Block>
+          <Description>205</Description>
+          <BlockNumber>205</BlockNumber>
+        </Block>
+        <TicketMachine>
+          <TicketMachineServiceCode>598</TicketMachineServiceCode>
+          <JourneyCode>2</JourneyCode>
+        </TicketMachine>
+      </Operational>
+      <OperatingProfile>
+        <RegularDayType>
+          <DaysOfWeek>
+            <Tuesday />
+            <Thursday />
+          </DaysOfWeek>
+        </RegularDayType>
+        <BankHolidayOperation>
+          <DaysOfNonOperation>
+            <ChristmasDay />
+            <BoxingDay />
+            <GoodFriday />
+            <NewYearsDay />
+            <LateSummerBankHolidayNotScotland />
+            <MayDay />
+            <EasterMonday />
+            <SpringBank />
+            <ChristmasDayHoliday />
+            <BoxingDayHoliday />
+            <NewYearsDayHoliday />
+            <ChristmasEve />
+            <NewYearsEve />
+          </DaysOfNonOperation>
+        </BankHolidayOperation>
+      </OperatingProfile>
+      <GarageRef>2</GarageRef>
+      <VehicleJourneyCode>68780</VehicleJourneyCode>
+      <ServiceRef>PH0005994:101</ServiceRef>
+      <LineRef>CTNY:PH0005994:101:598</LineRef>
+      <JourneyPatternRef>JP23689</JourneyPatternRef>
+      <DepartureTime>10:35:00</DepartureTime>
+    </VehicleJourney>
+    <VehicleJourney>
+      <OperatorRef>OP120</OperatorRef>
+      <Operational>
+        <Block>
+          <Description>205</Description>
+          <BlockNumber>205</BlockNumber>
+        </Block>
+        <TicketMachine>
+          <TicketMachineServiceCode>598</TicketMachineServiceCode>
+          <JourneyCode>4</JourneyCode>
+        </TicketMachine>
+      </Operational>
+      <OperatingProfile>
+        <RegularDayType>
+          <DaysOfWeek>
+            <Tuesday />
+            <Thursday />
+          </DaysOfWeek>
+        </RegularDayType>
+        <BankHolidayOperation>
+          <DaysOfNonOperation>
+            <ChristmasDay />
+            <BoxingDay />
+            <GoodFriday />
+            <NewYearsDay />
+            <LateSummerBankHolidayNotScotland />
+            <MayDay />
+            <EasterMonday />
+            <SpringBank />
+            <ChristmasDayHoliday />
+            <BoxingDayHoliday />
+            <NewYearsDayHoliday />
+            <ChristmasEve />
+            <NewYearsEve />
+          </DaysOfNonOperation>
+        </BankHolidayOperation>
+      </OperatingProfile>
+      <GarageRef>2</GarageRef>
+      <VehicleJourneyCode>68782</VehicleJourneyCode>
+      <ServiceRef>PH0005994:101</ServiceRef>
+      <LineRef>CTNY:PH0005994:101:598</LineRef>
+      <JourneyPatternRef>JP23690</JourneyPatternRef>
+      <DepartureTime>12:35:00</DepartureTime>
+    </VehicleJourney>
+    <VehicleJourney>
+      <OperatorRef>OP120</OperatorRef>
+      <Operational>
+        <Block>
+          <Description>205</Description>
+          <BlockNumber>205</BlockNumber>
+        </Block>
+        <TicketMachine>
+          <TicketMachineServiceCode>598</TicketMachineServiceCode>
+          <JourneyCode>6</JourneyCode>
+        </TicketMachine>
+      </Operational>
+      <OperatingProfile>
+        <RegularDayType>
+          <DaysOfWeek>
+            <Tuesday />
+            <Thursday />
+          </DaysOfWeek>
+        </RegularDayType>
+        <BankHolidayOperation>
+          <DaysOfNonOperation>
+            <ChristmasDay />
+            <BoxingDay />
+            <GoodFriday />
+            <NewYearsDay />
+            <LateSummerBankHolidayNotScotland />
+            <MayDay />
+            <EasterMonday />
+            <SpringBank />
+            <ChristmasDayHoliday />
+            <BoxingDayHoliday />
+            <NewYearsDayHoliday />
+            <ChristmasEve />
+            <NewYearsEve />
+          </DaysOfNonOperation>
+        </BankHolidayOperation>
+      </OperatingProfile>
+      <GarageRef>2</GarageRef>
+      <VehicleJourneyCode>68781</VehicleJourneyCode>
+      <ServiceRef>PH0005994:101</ServiceRef>
+      <LineRef>CTNY:PH0005994:101:598</LineRef>
+      <JourneyPatternRef>JP23689</JourneyPatternRef>
+      <DepartureTime>14:05:00</DepartureTime>
+    </VehicleJourney>
+  </VehicleJourneys>
+</TransXChange>
