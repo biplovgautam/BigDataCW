@@ -1,0 +1,603 @@
+destination,destination_display,direction,file_name,journey_pattern_index,operator_ref,origin,route_ref,section_refs,service_code
+Paddock Hill,The Wheatsheaf,inbound,FALC_12_FALCPK11099692512_20250831_-_2139939.xml,1,tkt_oid,Heatherside,rt_0000,js_1,PK1109969:25
+Paddock Hill,The Wheatsheaf,inbound,FALC_12_FALCPK11099692512_20250831_-_2139939.xml,2,tkt_oid,Heatherside,rt_0001,js_2,PK1109969:25
+Paddock Hill,Pembroke Broadway (C),inbound,FALC_12_FALCPK11099692512_20250831_-_2139939.xml,3,tkt_oid,Heatherside,rt_0002,js_3,PK1109969:25
+Paddock Hill,Purley Way,outbound,FALC_12_FALCPK11099692512_20250831_-_2139939.xml,4,tkt_oid,Heatherside,rt_0003,js_4,PK1109969:25
+Paddock Hill,Purley Way,outbound,FALC_12_FALCPK11099692512_20250831_-_2139939.xml,5,tkt_oid,Heatherside,rt_0004,js_5,PK1109969:25
+Paddock Hill,Pembroke Broadway (D),outbound,FALC_12_FALCPK11099692512_20250831_-_2139939.xml,6,tkt_oid,Heatherside,rt_0005,js_6,PK1109969:25
+Paddock Hill,Tomlins Avenue,outbound,FALC_12_FALCPK11099692512_20250831_-_2139939.xml,7,tkt_oid,Heatherside,rt_0006,js_7,PK1109969:25
+Paddock Hill,The Wheatsheaf,inbound,FALC_12_FALCPK11099692512_20250831_-_2139940.xml,1,tkt_oid,Heatherside,rt_0000,js_1,PK1109969:25
+Paddock Hill,The Wheatsheaf,inbound,FALC_12_FALCPK11099692512_20250831_-_2139940.xml,2,tkt_oid,Heatherside,rt_0001,js_2,PK1109969:25
+Paddock Hill,Pembroke Broadway (C),inbound,FALC_12_FALCPK11099692512_20250831_-_2139940.xml,3,tkt_oid,Heatherside,rt_0002,js_3,PK1109969:25
+Paddock Hill,Purley Way,outbound,FALC_12_FALCPK11099692512_20250831_-_2139940.xml,4,tkt_oid,Heatherside,rt_0003,js_4,PK1109969:25
+Paddock Hill,Purley Way,outbound,FALC_12_FALCPK11099692512_20250831_-_2139940.xml,5,tkt_oid,Heatherside,rt_0004,js_5,PK1109969:25
+Paddock Hill,Pembroke Broadway (D),outbound,FALC_12_FALCPK11099692512_20250831_-_2139940.xml,6,tkt_oid,Heatherside,rt_0005,js_6,PK1109969:25
+Paddock Hill,Tomlins Avenue,outbound,FALC_12_FALCPK11099692512_20250831_-_2139940.xml,7,tkt_oid,Heatherside,rt_0006,js_7,PK1109969:25
+Paddock Hill,The Wheatsheaf,inbound,FALC_12_FALCPK11099692512_20251229_20251231_2251476.xml,1,tkt_oid,Heatherside,rt_0000,js_1,PK1109969:25
+Paddock Hill,The Wheatsheaf,inbound,FALC_12_FALCPK11099692512_20251229_20251231_2251476.xml,2,tkt_oid,Heatherside,rt_0001,js_2,PK1109969:25
+Paddock Hill,Pembroke Broadway (C),inbound,FALC_12_FALCPK11099692512_20251229_20251231_2251476.xml,3,tkt_oid,Heatherside,rt_0002,js_3,PK1109969:25
+Paddock Hill,Purley Way,outbound,FALC_12_FALCPK11099692512_20251229_20251231_2251476.xml,4,tkt_oid,Heatherside,rt_0003,js_4,PK1109969:25
+Paddock Hill,Purley Way,outbound,FALC_12_FALCPK11099692512_20251229_20251231_2251476.xml,5,tkt_oid,Heatherside,rt_0004,js_5,PK1109969:25
+Paddock Hill,Pembroke Broadway (D),outbound,FALC_12_FALCPK11099692512_20251229_20251231_2251476.xml,6,tkt_oid,Heatherside,rt_0005,js_6,PK1109969:25
+Paddock Hill,Tomlins Avenue,outbound,FALC_12_FALCPK11099692512_20251229_20251231_2251476.xml,7,tkt_oid,Heatherside,rt_0006,js_7,PK1109969:25
+Guildford,Kingfield Green,inbound,FALC_28_FALCPK1109969828_20250804_-_2142541.xml,1,tkt_oid,Woking,rt_0000,js_1,PK1109969:8
+Guildford,Friary Bus Station,outbound,FALC_28_FALCPK1109969828_20250804_-_2142541.xml,2,tkt_oid,Woking,rt_0001,js_2,PK1109969:8
+Guildford,Woking Railway Station stop2,inbound,FALC_28_FALCPK1109969828_20250804_-_2142647.xml,1,tkt_oid,Woking,rt_0000,js_1,PK1109969:8
+Guildford,Friary Bus Station,outbound,FALC_28_FALCPK1109969828_20250804_-_2142647.xml,2,tkt_oid,Woking,rt_0001,js_2,PK1109969:8
+Guildford,Woking Railway Station stop2,inbound,FALC_28_FALCPK1109969828_20250804_20260118_2142648.xml,1,tkt_oid,Woking,rt_0000,js_1,PK1109969:8
+Guildford,Woking Railway Station stop2,inbound,FALC_28_FALCPK1109969828_20250804_20260118_2142648.xml,2,tkt_oid,Woking,rt_0001,js_2,PK1109969:8
+Guildford,Woking Railway Station stop2,inbound,FALC_28_FALCPK1109969828_20250804_20260118_2142648.xml,3,tkt_oid,Woking,rt_0002,js_3,PK1109969:8
+Guildford,Woking Railway Station stop2,inbound,FALC_28_FALCPK1109969828_20250804_20260118_2142648.xml,4,tkt_oid,Woking,rt_0003,js_4,PK1109969:8
+Guildford,Woking Railway Station stop2,inbound,FALC_28_FALCPK1109969828_20250804_20260118_2142648.xml,5,tkt_oid,Woking,rt_0004,js_5,PK1109969:8
+Guildford,Woking Railway Station stop2,inbound,FALC_28_FALCPK1109969828_20250804_20260118_2142648.xml,6,tkt_oid,Woking,rt_0005,js_6,PK1109969:8
+Guildford,Friary Bus Station,outbound,FALC_28_FALCPK1109969828_20250804_20260118_2142648.xml,7,tkt_oid,Woking,rt_0006,js_7,PK1109969:8
+Guildford,Friary Bus Station,outbound,FALC_28_FALCPK1109969828_20250804_20260118_2142648.xml,8,tkt_oid,Woking,rt_0007,js_8,PK1109969:8
+Guildford,Friary Bus Station,outbound,FALC_28_FALCPK1109969828_20250804_20260118_2142648.xml,9,tkt_oid,Woking,rt_0008,js_9,PK1109969:8
+Guildford,Friary Bus Station,outbound,FALC_28_FALCPK1109969828_20250804_20260118_2142648.xml,10,tkt_oid,Woking,rt_0009,js_10,PK1109969:8
+Guildford,Friary Bus Station,outbound,FALC_28_FALCPK1109969828_20250804_20260118_2142648.xml,11,tkt_oid,Woking,rt_00010,js_11,PK1109969:8
+Guildford,Friary Bus Station,outbound,FALC_28_FALCPK1109969828_20250804_20260118_2142648.xml,12,tkt_oid,Woking,rt_00011,js_12,PK1109969:8
+Guildford,Woking Railway Station stop2,inbound,FALC_28_FALCPK1109969828_20250804_20260118_2251480.xml,1,tkt_oid,Woking,rt_0000,js_1,PK1109969:8
+Guildford,Woking Railway Station stop2,inbound,FALC_28_FALCPK1109969828_20250804_20260118_2251480.xml,2,tkt_oid,Woking,rt_0001,js_2,PK1109969:8
+Guildford,Woking Railway Station stop2,inbound,FALC_28_FALCPK1109969828_20250804_20260118_2251480.xml,3,tkt_oid,Woking,rt_0002,js_3,PK1109969:8
+Guildford,Woking Railway Station stop2,inbound,FALC_28_FALCPK1109969828_20250804_20260118_2251480.xml,4,tkt_oid,Woking,rt_0003,js_4,PK1109969:8
+Guildford,Friary Bus Station,outbound,FALC_28_FALCPK1109969828_20250804_20260118_2251480.xml,5,tkt_oid,Woking,rt_0004,js_5,PK1109969:8
+Guildford,Friary Bus Station,outbound,FALC_28_FALCPK1109969828_20250804_20260118_2251480.xml,6,tkt_oid,Woking,rt_0005,js_6,PK1109969:8
+Guildford,Friary Bus Station,outbound,FALC_28_FALCPK1109969828_20250804_20260118_2251480.xml,7,tkt_oid,Woking,rt_0006,js_7,PK1109969:8
+Guildford,Friary Bus Station,outbound,FALC_28_FALCPK1109969828_20250804_20260118_2251480.xml,8,tkt_oid,Woking,rt_0007,js_8,PK1109969:8
+Guildford,Friary Bus Station,outbound,FALC_28_FALCPK1109969828_20250804_20260118_2251480.xml,9,tkt_oid,Woking,rt_0008,js_9,PK1109969:8
+Guildford,Friary Bus Station,outbound,FALC_28_FALCPK1109969828_20250804_20260118_2251480.xml,10,tkt_oid,Woking,rt_0009,js_10,PK1109969:8
+Guildford,Woking Railway Station stop2,inbound,FALC_28_FALCPK1109969828_20251229_20251231_2142649.xml,1,tkt_oid,Woking,rt_0000,js_1,PK1109969:8
+Guildford,Woking Railway Station stop2,inbound,FALC_28_FALCPK1109969828_20251229_20251231_2142649.xml,2,tkt_oid,Woking,rt_0001,js_2,PK1109969:8
+Guildford,Woking Railway Station stop2,inbound,FALC_28_FALCPK1109969828_20251229_20251231_2142649.xml,3,tkt_oid,Woking,rt_0002,js_3,PK1109969:8
+Guildford,Woking Railway Station stop2,inbound,FALC_28_FALCPK1109969828_20251229_20251231_2142649.xml,4,tkt_oid,Woking,rt_0003,js_4,PK1109969:8
+Guildford,Friary Bus Station,outbound,FALC_28_FALCPK1109969828_20251229_20251231_2142649.xml,5,tkt_oid,Woking,rt_0004,js_5,PK1109969:8
+Guildford,Friary Bus Station,outbound,FALC_28_FALCPK1109969828_20251229_20251231_2142649.xml,6,tkt_oid,Woking,rt_0005,js_6,PK1109969:8
+Guildford,Friary Bus Station,outbound,FALC_28_FALCPK1109969828_20251229_20251231_2142649.xml,7,tkt_oid,Woking,rt_0006,js_7,PK1109969:8
+Guildford,Friary Bus Station,outbound,FALC_28_FALCPK1109969828_20251229_20251231_2142649.xml,8,tkt_oid,Woking,rt_0007,js_8,PK1109969:8
+Guildford,Friary Bus Station,outbound,FALC_28_FALCPK1109969828_20251229_20251231_2142649.xml,9,tkt_oid,Woking,rt_0008,js_9,PK1109969:8
+Guildford,Friary Bus Station,outbound,FALC_28_FALCPK1109969828_20251229_20251231_2142649.xml,10,tkt_oid,Woking,rt_0009,js_10,PK1109969:8
+Guildford,Woking Railway Station stop2,inbound,FALC_28_FALCPK1109969828_20260119_-_2268190.xml,1,tkt_oid,Woking,rt_0000,js_1,PK1109969:8
+Guildford,Woking Railway Station stop2,inbound,FALC_28_FALCPK1109969828_20260119_-_2268190.xml,2,tkt_oid,Woking,rt_0001,js_2,PK1109969:8
+Guildford,Woking Railway Station stop2,inbound,FALC_28_FALCPK1109969828_20260119_-_2268190.xml,3,tkt_oid,Woking,rt_0002,js_3,PK1109969:8
+Guildford,Woking Railway Station stop2,inbound,FALC_28_FALCPK1109969828_20260119_-_2268190.xml,4,tkt_oid,Woking,rt_0003,js_4,PK1109969:8
+Guildford,Woking Railway Station stop2,inbound,FALC_28_FALCPK1109969828_20260119_-_2268190.xml,5,tkt_oid,Woking,rt_0004,js_5,PK1109969:8
+Guildford,Woking Railway Station stop2,inbound,FALC_28_FALCPK1109969828_20260119_-_2268190.xml,6,tkt_oid,Woking,rt_0005,js_6,PK1109969:8
+Guildford,Friary Bus Station,outbound,FALC_28_FALCPK1109969828_20260119_-_2268190.xml,7,tkt_oid,Woking,rt_0006,js_7,PK1109969:8
+Guildford,Friary Bus Station,outbound,FALC_28_FALCPK1109969828_20260119_-_2268190.xml,8,tkt_oid,Woking,rt_0007,js_8,PK1109969:8
+Guildford,Friary Bus Station,outbound,FALC_28_FALCPK1109969828_20260119_-_2268190.xml,9,tkt_oid,Woking,rt_0008,js_9,PK1109969:8
+Guildford,Friary Bus Station,outbound,FALC_28_FALCPK1109969828_20260119_-_2268190.xml,10,tkt_oid,Woking,rt_0009,js_10,PK1109969:8
+Guildford,Friary Bus Station,outbound,FALC_28_FALCPK1109969828_20260119_-_2268190.xml,11,tkt_oid,Woking,rt_00010,js_11,PK1109969:8
+Guildford,Friary Bus Station,outbound,FALC_28_FALCPK1109969828_20260119_-_2268190.xml,12,tkt_oid,Woking,rt_00011,js_12,PK1109969:8
+Guildford,Woking Railway Station stop2,inbound,FALC_28_FALCPK1109969828_20260119_-_2268475.xml,1,tkt_oid,Woking,rt_0000,js_1,PK1109969:8
+Guildford,Woking Railway Station stop2,inbound,FALC_28_FALCPK1109969828_20260119_-_2268475.xml,2,tkt_oid,Woking,rt_0001,js_2,PK1109969:8
+Guildford,Woking Railway Station stop2,inbound,FALC_28_FALCPK1109969828_20260119_-_2268475.xml,3,tkt_oid,Woking,rt_0002,js_3,PK1109969:8
+Guildford,Friary Bus Station,outbound,FALC_28_FALCPK1109969828_20260119_-_2268475.xml,4,tkt_oid,Woking,rt_0003,js_4,PK1109969:8
+Guildford,Friary Bus Station,outbound,FALC_28_FALCPK1109969828_20260119_-_2268475.xml,5,tkt_oid,Woking,rt_0004,js_5,PK1109969:8
+Guildford,Friary Bus Station,outbound,FALC_28_FALCPK1109969828_20260119_-_2268475.xml,6,tkt_oid,Woking,rt_0005,js_6,PK1109969:8
+Guildford,Friary Bus Station,outbound,FALC_28_FALCPK1109969828_20260119_-_2268475.xml,7,tkt_oid,Woking,rt_0006,js_7,PK1109969:8
+Guildford,Friary Bus Station,outbound,FALC_28_FALCPK1109969828_20260119_-_2268475.xml,8,tkt_oid,Woking,rt_0007,js_8,PK1109969:8
+Woking,Delta Road,inbound,FALC_39A_FALCPK11099692439A_20250901_-_2139173.xml,1,tkt_oid,Chobham,rt_0000,js_1,PK1109969:24
+Woking,Delta Road,inbound,FALC_39A_FALCPK11099692439A_20250901_-_2139173.xml,2,tkt_oid,Chobham,rt_0001,js_2,PK1109969:24
+Woking,Bingham Drive,inbound,FALC_39A_FALCPK11099692439A_20250901_-_2139173.xml,3,tkt_oid,Chobham,rt_0002,js_3,PK1109969:24
+Woking,Woking Railway Station stop 6,outbound,FALC_39A_FALCPK11099692439A_20250901_-_2139173.xml,4,tkt_oid,Chobham,rt_0003,js_4,PK1109969:24
+Woking,Sainsbury's,outbound,FALC_39A_FALCPK11099692439A_20250901_-_2139173.xml,5,tkt_oid,Chobham,rt_0004,js_5,PK1109969:24
+Woking,Woking Railway Station stop 6,outbound,FALC_39A_FALCPK11099692439A_20250901_-_2139173.xml,6,tkt_oid,Chobham,rt_0005,js_6,PK1109969:24
+Woking,Woking Railway Station stop 6,outbound,FALC_39A_FALCPK11099692439A_20250901_-_2139173.xml,7,tkt_oid,Chobham,rt_0006,js_7,PK1109969:24
+Woking,Woking Railway Station stop 6,outbound,FALC_39B_FALCPK11099692639B_20250901_-_2139179.xml,1,tkt_oid,Hermitage Estate,rt_0000,js_1,PK1109969:26
+Woking,Brackenwood Road,inbound,FALC_39B_FALCPK11099692639B_20250901_-_2139179.xml,2,tkt_oid,Hermitage Estate,rt_0001,js_2,PK1109969:26
+Woking,Arthur's Bridge Road,inbound,FALC_39C_FALCPK11099693039C_20250901_-_2139212.xml,1,tkt_oid,Horsell,rt_0000,js_1,PK1109969:30
+Woking,Woking Railway Station stop 6,outbound,FALC_39C_FALCPK11099693039C_20250901_-_2139212.xml,2,tkt_oid,Horsell,rt_0001,js_2,PK1109969:30
+Staines,Elmsleigh Bus Station,inbound,FALC_400_FALCPK110996915400_20250203_20250831_2047007.xml,1,tkt_oid,Walton on Thames,rt_0000,js_1,PK1109969:15
+Staines,Elmsleigh Bus Station,inbound,FALC_400_FALCPK110996915400_20250203_20250831_2047007.xml,2,tkt_oid,Walton on Thames,rt_0001,js_2,PK1109969:15
+Staines,Hepworth Way,outbound,FALC_400_FALCPK110996915400_20250203_20250831_2047007.xml,3,tkt_oid,Walton on Thames,rt_0002,js_3,PK1109969:15
+Staines,Hepworth Way,outbound,FALC_400_FALCPK110996915400_20250203_20250831_2047007.xml,4,tkt_oid,Walton on Thames,rt_0003,js_4,PK1109969:15
+Staines,Hepworth Way,outbound,FALC_400_FALCPK110996915400_20250203_20250831_2047007.xml,5,tkt_oid,Walton on Thames,rt_0004,js_5,PK1109969:15
+Staines,Elmsleigh Bus Station,inbound,FALC_400_FALCPK110996915400_20250901_-_2162408.xml,1,tkt_oid,Walton on Thames,rt_0000,js_1,PK1109969:15
+Staines,Elmsleigh Bus Station,inbound,FALC_400_FALCPK110996915400_20250901_-_2162408.xml,2,tkt_oid,Walton on Thames,rt_0001,js_2,PK1109969:15
+Staines,Hepworth Way,outbound,FALC_400_FALCPK110996915400_20250901_-_2162408.xml,3,tkt_oid,Walton on Thames,rt_0002,js_3,PK1109969:15
+Staines,Hepworth Way,outbound,FALC_400_FALCPK110996915400_20250901_-_2162408.xml,4,tkt_oid,Walton on Thames,rt_0003,js_4,PK1109969:15
+Staines,Hepworth Way,outbound,FALC_400_FALCPK110996915400_20250901_-_2162408.xml,5,tkt_oid,Walton on Thames,rt_0004,js_5,PK1109969:15
+Cobham,Cobham Sainsbury's,outbound,FALC_408_FALCPK110996911408_20251117_-_2142652.xml,1,tkt_oid,Woodmansterne,rt_0000,js_1,PK1109969:11
+Cobham,Cobham Sainsbury's,outbound,FALC_408_FALCPK110996911408_20251117_-_2142652.xml,2,tkt_oid,Woodmansterne,rt_0001,js_2,PK1109969:11
+Cobham,Epsom Railway Station,inbound,FALC_408_FALCPK110996911408_20251117_-_2142652.xml,3,tkt_oid,Woodmansterne,rt_0002,js_3,PK1109969:11
+Cobham,Chipstead Rectory Lane,inbound,FALC_408_FALCPK110996911408_20251117_-_2142652.xml,4,tkt_oid,Woodmansterne,rt_0003,js_4,PK1109969:11
+Cobham,Epsom Railway Station,inbound,FALC_408_FALCPK110996911408_20251117_-_2205763.xml,1,tkt_oid,Woodmansterne,rt_0000,js_1,PK1109969:11
+Cobham,Epsom Railway Station,inbound,FALC_408_FALCPK110996911408_20251117_-_2205763.xml,2,tkt_oid,Woodmansterne,rt_0001,js_2,PK1109969:11
+Cobham,Epsom Railway Station,inbound,FALC_408_FALCPK110996911408_20251117_-_2205763.xml,3,tkt_oid,Woodmansterne,rt_0002,js_3,PK1109969:11
+Cobham,Epsom Railway Station,inbound,FALC_408_FALCPK110996911408_20251117_-_2205763.xml,4,tkt_oid,Woodmansterne,rt_0003,js_4,PK1109969:11
+Cobham,Cobham Sainsbury's,outbound,FALC_408_FALCPK110996911408_20251117_-_2205763.xml,5,tkt_oid,Woodmansterne,rt_0004,js_5,PK1109969:11
+Cobham,Cobham Sainsbury's,outbound,FALC_408_FALCPK110996911408_20251117_-_2205763.xml,6,tkt_oid,Woodmansterne,rt_0005,js_6,PK1109969:11
+Cobham,Cobham Sainsbury's,outbound,FALC_408_FALCPK110996911408_20251117_-_2205763.xml,7,tkt_oid,Woodmansterne,rt_0006,js_7,PK1109969:11
+Cobham,Cobham Sainsbury's,outbound,FALC_408_FALCPK110996911408_20251117_-_2205763.xml,8,tkt_oid,Woodmansterne,rt_0007,js_8,PK1109969:11
+Cobham,Cobham Sainsbury's,outbound,FALC_408_FALCPK110996911408_20251117_-_2205764.xml,1,tkt_oid,Woodmansterne,rt_0000,js_1,PK1109969:11
+Cobham,Cobham Sainsbury's,outbound,FALC_408_FALCPK110996911408_20251117_-_2205764.xml,2,tkt_oid,Woodmansterne,rt_0001,js_2,PK1109969:11
+Cobham,Epsom Railway Station,inbound,FALC_408_FALCPK110996911408_20251117_-_2205764.xml,3,tkt_oid,Woodmansterne,rt_0002,js_3,PK1109969:11
+Cobham,Epsom Railway Station,inbound,FALC_408_FALCPK110996911408_20251117_-_2205764.xml,4,tkt_oid,Woodmansterne,rt_0003,js_4,PK1109969:11
+Burntcommon/Ripley,Send Marsh Green,outbound,FALC_40_FALCPK11099692740_20250901_-_2139858.xml,1,tkt_oid,Woking,rt_0000,js_1,PK1109969:27
+Burntcommon/Ripley,Woking Railway Station stop 6,inbound,FALC_40_FALCPK11099692740_20250901_-_2139858.xml,2,tkt_oid,Woking,rt_0001,js_2,PK1109969:27
+Weybridge,Ship Hotel,inbound,FALC_436A_FALCPK110996913436_20250901_-_2162409.xml,1,tkt_oid,Woking,rt_0000,js_1,PK1109969:13
+Weybridge,Marks and Spencers,inbound,FALC_436A_FALCPK110996913436_20250901_-_2162409.xml,2,tkt_oid,Woking,rt_0001,js_2,PK1109969:13
+Weybridge,Woking Railway Station (stop 5),outbound,FALC_436A_FALCPK110996913436_20250901_-_2162409.xml,3,tkt_oid,Woking,rt_0002,js_3,PK1109969:13
+Weybridge,Marks and Spencers,outbound,FALC_436A_FALCPK110996913436_20250901_-_2162409.xml,4,tkt_oid,Woking,rt_0003,js_4,PK1109969:13
+Weybridge,Ship Hotel,inbound,FALC_436A_FALCPK110996913436_20250901_-_2162410.xml,1,tkt_oid,Woking,rt_0000,js_1,PK1109969:13
+Weybridge,Marks and Spencers,inbound,FALC_436A_FALCPK110996913436_20250901_-_2162410.xml,2,tkt_oid,Woking,rt_0001,js_2,PK1109969:13
+Weybridge,Woking Railway Station (stop 5),outbound,FALC_436A_FALCPK110996913436_20250901_-_2162410.xml,3,tkt_oid,Woking,rt_0002,js_3,PK1109969:13
+Weybridge,Woking Railway Station (stop 5),outbound,FALC_436A_FALCPK110996913436_20250901_-_2162410.xml,4,tkt_oid,Woking,rt_0003,js_4,PK1109969:13
+Weybridge,Marks and Spencers,outbound,FALC_436A_FALCPK110996913436_20250901_-_2162410.xml,5,tkt_oid,Woking,rt_0004,js_5,PK1109969:13
+Weybridge,Ship Hotel,inbound,FALC_436A_FALCPK110996913436_20250901_-_2162411.xml,1,tkt_oid,Woking,rt_0000,js_1,PK1109969:13
+Weybridge,Marks and Spencers,inbound,FALC_436A_FALCPK110996913436_20250901_-_2162411.xml,2,tkt_oid,Woking,rt_0001,js_2,PK1109969:13
+Weybridge,Woking Railway Station (stop 5),outbound,FALC_436A_FALCPK110996913436_20250901_-_2162411.xml,3,tkt_oid,Woking,rt_0002,js_3,PK1109969:13
+Weybridge,Woking Railway Station (stop 5),outbound,FALC_436A_FALCPK110996913436_20250901_-_2162411.xml,4,tkt_oid,Woking,rt_0003,js_4,PK1109969:13
+Weybridge,Ship Hotel,inbound,FALC_436A_FALCPK110996913436_20251229_20251231_2251482.xml,1,tkt_oid,Woking,rt_0000,js_1,PK1109969:13
+Weybridge,Marks and Spencers,inbound,FALC_436A_FALCPK110996913436_20251229_20251231_2251482.xml,2,tkt_oid,Woking,rt_0001,js_2,PK1109969:13
+Weybridge,Woking Railway Station (stop 5),outbound,FALC_436A_FALCPK110996913436_20251229_20251231_2251482.xml,3,tkt_oid,Woking,rt_0002,js_3,PK1109969:13
+Weybridge,Woking Railway Station (stop 5),outbound,FALC_436A_FALCPK110996913436_20251229_20251231_2251482.xml,4,tkt_oid,Woking,rt_0003,js_4,PK1109969:13
+Weybridge,Marks and Spencers,outbound,FALC_436A_FALCPK110996913436_20251229_20251231_2251482.xml,5,tkt_oid,Woking,rt_0004,js_5,PK1109969:13
+Weybridge,Ship Hotel,inbound,FALC_436_FALCPK110996913436_20250527_-_2103772.xml,1,tkt_oid,Woking,rt_0000,js_1,PK1109969:13
+Weybridge,Ship Hotel,inbound,FALC_436_FALCPK110996913436_20250527_-_2103772.xml,2,tkt_oid,Woking,rt_0001,js_2,PK1109969:13
+Weybridge,Ship Hotel,inbound,FALC_436_FALCPK110996913436_20250527_-_2103772.xml,3,tkt_oid,Woking,rt_0002,js_3,PK1109969:13
+Weybridge,Ship Hotel,inbound,FALC_436_FALCPK110996913436_20250527_-_2103772.xml,4,tkt_oid,Woking,rt_0003,js_4,PK1109969:13
+Weybridge,Ship Hotel,inbound,FALC_436_FALCPK110996913436_20250527_-_2103772.xml,5,tkt_oid,Woking,rt_0004,js_5,PK1109969:13
+Weybridge,Ship Hotel,inbound,FALC_436_FALCPK110996913436_20250527_-_2103772.xml,6,tkt_oid,Woking,rt_0005,js_6,PK1109969:13
+Weybridge,Marks and Spencers,inbound,FALC_436_FALCPK110996913436_20250527_-_2103772.xml,7,tkt_oid,Woking,rt_0006,js_7,PK1109969:13
+Weybridge,Woking Railway Station (stop 5),outbound,FALC_436_FALCPK110996913436_20250527_-_2103772.xml,8,tkt_oid,Woking,rt_0007,js_8,PK1109969:13
+Weybridge,Woking Railway Station (stop 5),outbound,FALC_436_FALCPK110996913436_20250527_-_2103772.xml,9,tkt_oid,Woking,rt_0008,js_9,PK1109969:13
+Weybridge,Woking Railway Station (stop 5),outbound,FALC_436_FALCPK110996913436_20250527_-_2103772.xml,10,tkt_oid,Woking,rt_0009,js_10,PK1109969:13
+Weybridge,Woking Railway Station (stop 5),outbound,FALC_436_FALCPK110996913436_20250527_-_2103772.xml,11,tkt_oid,Woking,rt_00010,js_11,PK1109969:13
+Weybridge,Woking Railway Station (stop 5),outbound,FALC_436_FALCPK110996913436_20250527_-_2103772.xml,12,tkt_oid,Woking,rt_00011,js_12,PK1109969:13
+Weybridge,Woking Railway Station (stop 5),outbound,FALC_436_FALCPK110996913436_20250527_-_2103772.xml,13,tkt_oid,Woking,rt_00012,js_13,PK1109969:13
+Weybridge,Woking Railway Station (stop 5),outbound,FALC_436_FALCPK110996913436_20250527_-_2103772.xml,14,tkt_oid,Woking,rt_00013,js_14,PK1109969:13
+Weybridge,Marks and Spencers,outbound,FALC_436_FALCPK110996913436_20250527_-_2103772.xml,15,tkt_oid,Woking,rt_00014,js_15,PK1109969:13
+Weybridge,Woking Railway Station (stop 5),outbound,FALC_436_FALCPK110996913436_20250527_-_2103772.xml,16,tkt_oid,Woking,rt_00015,js_16,PK1109969:13
+Weybridge,Ship Hotel,inbound,FALC_436_FALCPK110996913436_20250527_-_2103855.xml,1,tkt_oid,Woking,rt_0000,js_1,PK1109969:13
+Weybridge,Ship Hotel,inbound,FALC_436_FALCPK110996913436_20250527_-_2103855.xml,2,tkt_oid,Woking,rt_0001,js_2,PK1109969:13
+Weybridge,Ship Hotel,inbound,FALC_436_FALCPK110996913436_20250527_-_2103855.xml,3,tkt_oid,Woking,rt_0002,js_3,PK1109969:13
+Weybridge,Marks and Spencers,inbound,FALC_436_FALCPK110996913436_20250527_-_2103855.xml,4,tkt_oid,Woking,rt_0003,js_4,PK1109969:13
+Weybridge,Ship Hotel,inbound,FALC_436_FALCPK110996913436_20250527_-_2103855.xml,5,tkt_oid,Woking,rt_0004,js_5,PK1109969:13
+Weybridge,Woking Railway Station (stop 5),outbound,FALC_436_FALCPK110996913436_20250527_-_2103855.xml,6,tkt_oid,Woking,rt_0005,js_6,PK1109969:13
+Weybridge,Woking Railway Station (stop 5),outbound,FALC_436_FALCPK110996913436_20250527_-_2103855.xml,7,tkt_oid,Woking,rt_0006,js_7,PK1109969:13
+Weybridge,Marks and Spencers,outbound,FALC_436_FALCPK110996913436_20250527_-_2103855.xml,8,tkt_oid,Woking,rt_0007,js_8,PK1109969:13
+Weybridge,Ship Hotel,inbound,FALC_436_FALCPK110996913436_20250527_-_2113999.xml,1,tkt_oid,Woking,rt_0000,js_1,PK1109969:13
+Weybridge,Ship Hotel,inbound,FALC_436_FALCPK110996913436_20250527_-_2113999.xml,2,tkt_oid,Woking,rt_0001,js_2,PK1109969:13
+Weybridge,Woking Railway Station (stop 5),outbound,FALC_436_FALCPK110996913436_20250527_-_2113999.xml,3,tkt_oid,Woking,rt_0002,js_3,PK1109969:13
+Weybridge,Marks and Spencers,outbound,FALC_436_FALCPK110996913436_20250527_-_2113999.xml,4,tkt_oid,Woking,rt_0003,js_4,PK1109969:13
+Weybridge,Ship Hotel,inbound,FALC_436_FALCPK110996913436_20250901_-_2142653.xml,1,tkt_oid,Woking,rt_0000,js_1,PK1109969:13
+Weybridge,Ship Hotel,inbound,FALC_436_FALCPK110996913436_20250901_-_2142653.xml,2,tkt_oid,Woking,rt_0001,js_2,PK1109969:13
+Weybridge,Ship Hotel,inbound,FALC_436_FALCPK110996913436_20250901_-_2142654.xml,1,tkt_oid,Woking,rt_0000,js_1,PK1109969:13
+Weybridge,Ship Hotel,inbound,FALC_436_FALCPK110996913436_20251229_20251231_2251481.xml,1,tkt_oid,Woking,rt_0000,js_1,PK1109969:13
+Weybridge,Ship Hotel,inbound,FALC_436_FALCPK110996913436_20251229_20251231_2251481.xml,2,tkt_oid,Woking,rt_0001,js_2,PK1109969:13
+Weybridge,Ship Hotel,inbound,FALC_436_FALCPK110996913436_20251229_20251231_2251481.xml,3,tkt_oid,Woking,rt_0002,js_3,PK1109969:13
+Weybridge,Marks and Spencers,inbound,FALC_436_FALCPK110996913436_20251229_20251231_2251481.xml,4,tkt_oid,Woking,rt_0003,js_4,PK1109969:13
+Weybridge,Ship Hotel,inbound,FALC_436_FALCPK110996913436_20251229_20251231_2251481.xml,5,tkt_oid,Woking,rt_0004,js_5,PK1109969:13
+Weybridge,Woking Railway Station (stop 5),outbound,FALC_436_FALCPK110996913436_20251229_20251231_2251481.xml,6,tkt_oid,Woking,rt_0005,js_6,PK1109969:13
+Weybridge,Woking Railway Station (stop 5),outbound,FALC_436_FALCPK110996913436_20251229_20251231_2251481.xml,7,tkt_oid,Woking,rt_0006,js_7,PK1109969:13
+Weybridge,Marks and Spencers,outbound,FALC_436_FALCPK110996913436_20251229_20251231_2251481.xml,8,tkt_oid,Woking,rt_0007,js_8,PK1109969:13
+Brooklands,Marks and Spencers,outbound,FALC_437_FALCPK110996917437_20250804_20260118_2139983.xml,1,tkt_oid,Woking,rt_0000,js_1,PK1109969:17
+Brooklands,Marks and Spencers,outbound,FALC_437_FALCPK110996917437_20250804_20260118_2139983.xml,2,tkt_oid,Woking,rt_0001,js_2,PK1109969:17
+Brooklands,Kingfield Green,inbound,FALC_437_FALCPK110996917437_20250804_20260118_2139983.xml,3,tkt_oid,Woking,rt_0002,js_3,PK1109969:17
+Brooklands,Marks and Spencers,outbound,FALC_437_FALCPK110996917437_20250804_20260118_2140066.xml,1,tkt_oid,Woking,rt_0000,js_1,PK1109969:17
+Brooklands,Woking Railway Station (stop 5),inbound,FALC_437_FALCPK110996917437_20250804_20260118_2140066.xml,2,tkt_oid,Woking,rt_0001,js_2,PK1109969:17
+Brooklands,Woking Railway Station (stop 5),inbound,FALC_437_FALCPK110996917437_20250804_20260118_2140067.xml,1,tkt_oid,Woking,rt_0000,js_1,PK1109969:17
+Brooklands,Woking Railway Station (stop 5),inbound,FALC_437_FALCPK110996917437_20250804_20260118_2140067.xml,2,tkt_oid,Woking,rt_0001,js_2,PK1109969:17
+Brooklands,Woking Railway Station (stop 5),inbound,FALC_437_FALCPK110996917437_20250804_20260118_2140067.xml,3,tkt_oid,Woking,rt_0002,js_3,PK1109969:17
+Brooklands,Marks and Spencers,outbound,FALC_437_FALCPK110996917437_20250804_20260118_2140067.xml,4,tkt_oid,Woking,rt_0003,js_4,PK1109969:17
+Brooklands,Marks and Spencers,outbound,FALC_437_FALCPK110996917437_20250804_20260118_2140067.xml,5,tkt_oid,Woking,rt_0004,js_5,PK1109969:17
+Brooklands,Woking Railway Station (stop 5),inbound,FALC_437_FALCPK110996917437_20250804_20260118_2140068.xml,1,tkt_oid,Woking,rt_0000,js_1,PK1109969:17
+Brooklands,Woking Railway Station (stop 5),inbound,FALC_437_FALCPK110996917437_20250804_20260118_2140068.xml,2,tkt_oid,Woking,rt_0001,js_2,PK1109969:17
+Brooklands,Marks and Spencers,outbound,FALC_437_FALCPK110996917437_20250804_20260118_2140068.xml,3,tkt_oid,Woking,rt_0002,js_3,PK1109969:17
+Brooklands,Woking Railway Station (stop 5),inbound,FALC_437_FALCPK110996917437_20251229_20251231_2251483.xml,1,tkt_oid,Woking,rt_0000,js_1,PK1109969:17
+Brooklands,Woking Railway Station (stop 5),inbound,FALC_437_FALCPK110996917437_20251229_20251231_2251483.xml,2,tkt_oid,Woking,rt_0001,js_2,PK1109969:17
+Brooklands,Marks and Spencers,outbound,FALC_437_FALCPK110996917437_20251229_20251231_2251483.xml,3,tkt_oid,Woking,rt_0002,js_3,PK1109969:17
+Brooklands,Woking Railway Station (stop 5),inbound,FALC_437_FALCPK110996917437_20260119_-_2268747.xml,1,tkt_oid,Woking,rt_0000,js_1,PK1109969:17
+Brooklands,Woking Railway Station (stop 5),inbound,FALC_437_FALCPK110996917437_20260119_-_2268747.xml,2,tkt_oid,Woking,rt_0001,js_2,PK1109969:17
+Brooklands,Woking Railway Station (stop 5),inbound,FALC_437_FALCPK110996917437_20260119_-_2268747.xml,3,tkt_oid,Woking,rt_0002,js_3,PK1109969:17
+Brooklands,Woking Railway Station (stop 5),inbound,FALC_437_FALCPK110996917437_20260119_-_2268747.xml,4,tkt_oid,Woking,rt_0003,js_4,PK1109969:17
+Brooklands,Marks and Spencers,outbound,FALC_437_FALCPK110996917437_20260119_-_2268747.xml,5,tkt_oid,Woking,rt_0004,js_5,PK1109969:17
+Brooklands,Marks and Spencers,outbound,FALC_437_FALCPK110996917437_20260119_-_2268747.xml,6,tkt_oid,Woking,rt_0005,js_6,PK1109969:17
+Brooklands,West Byfleet Railway Station,outbound,FALC_437_FALCPK110996917437_20260119_-_2269161.xml,1,tkt_oid,Woking,rt_0000,js_1,PK1109969:17
+Brooklands,Marks and Spencers,outbound,FALC_437_FALCPK110996917437_20260119_-_2269161.xml,2,tkt_oid,Woking,rt_0001,js_2,PK1109969:17
+Brooklands,Woking Railway Station (stop 5),inbound,FALC_437_FALCPK110996917437_20260119_-_2269161.xml,3,tkt_oid,Woking,rt_0002,js_3,PK1109969:17
+Brooklands,Woking Railway Station (stop 5),inbound,FALC_437_FALCPK110996917437_20260119_-_2269161.xml,4,tkt_oid,Woking,rt_0003,js_4,PK1109969:17
+Brooklands,Marks and Spencers,outbound,FALC_437_FALCPK110996917437_20260119_-_2269162.xml,1,tkt_oid,Woking,rt_0000,js_1,PK1109969:17
+Brooklands,Woking Railway Station (stop 5),inbound,FALC_437_FALCPK110996917437_20260119_-_2269162.xml,2,tkt_oid,Woking,rt_0001,js_2,PK1109969:17
+Brooklands,Woking Railway Station (stop 5),inbound,FALC_437_FALCPK110996917437_20260119_-_2269504.xml,1,tkt_oid,Woking,rt_0000,js_1,PK1109969:17
+Brooklands,Woking Railway Station (stop 5),inbound,FALC_437_FALCPK110996917437_20260119_-_2269504.xml,2,tkt_oid,Woking,rt_0001,js_2,PK1109969:17
+Brooklands,Marks and Spencers,outbound,FALC_437_FALCPK110996917437_20260119_-_2269504.xml,3,tkt_oid,Woking,rt_0002,js_3,PK1109969:17
+Woking,Elmsleigh Bus Station,inbound,FALC_456S_FALCPK11099693456_20251109_-_2226905.xml,1,tkt_oid,Staines,rt_0000,js_1,PK1109969:3
+Woking,Tesco,inbound,FALC_456S_FALCPK11099693456_20251109_-_2226905.xml,2,tkt_oid,Staines,rt_0001,js_2,PK1109969:3
+Woking,Tesco,inbound,FALC_456S_FALCPK11099693456_20251109_-_2226905.xml,3,tkt_oid,Staines,rt_0002,js_3,PK1109969:3
+Woking,Woking Railway Station (stop 5),outbound,FALC_456S_FALCPK11099693456_20251109_-_2226905.xml,4,tkt_oid,Staines,rt_0003,js_4,PK1109969:3
+Woking,Woking Railway Station (stop 5),outbound,FALC_456S_FALCPK11099693456_20251109_-_2226905.xml,5,tkt_oid,Staines,rt_0004,js_5,PK1109969:3
+Woking,Woking Railway Station (stop 5),outbound,FALC_456S_FALCPK11099693456_20251109_-_2226905.xml,6,tkt_oid,Staines,rt_0005,js_6,PK1109969:3
+Woking,Elmsleigh Bus Station,inbound,FALC_456_FALCPK11099693456_20250106_-_2023316.xml,1,tkt_oid,Staines,rt_0000,js_1,PK1109969:3
+Woking,Elmsleigh Bus Station,inbound,FALC_456_FALCPK11099693456_20250106_-_2023316.xml,2,tkt_oid,Staines,rt_0001,js_2,PK1109969:3
+Woking,Elmsleigh Bus Station,inbound,FALC_456_FALCPK11099693456_20250106_-_2023316.xml,3,tkt_oid,Staines,rt_0002,js_3,PK1109969:3
+Woking,Elmsleigh Bus Station,inbound,FALC_456_FALCPK11099693456_20250106_-_2023316.xml,4,tkt_oid,Staines,rt_0003,js_4,PK1109969:3
+Woking,Elmsleigh Bus Station,inbound,FALC_456_FALCPK11099693456_20250106_-_2023316.xml,5,tkt_oid,Staines,rt_0004,js_5,PK1109969:3
+Woking,Elmsleigh Bus Station,inbound,FALC_456_FALCPK11099693456_20250106_-_2023316.xml,6,tkt_oid,Staines,rt_0005,js_6,PK1109969:3
+Woking,Elmsleigh Bus Station,inbound,FALC_456_FALCPK11099693456_20250106_-_2023316.xml,7,tkt_oid,Staines,rt_0006,js_7,PK1109969:3
+Woking,Elmsleigh Bus Station,inbound,FALC_456_FALCPK11099693456_20250106_-_2023316.xml,8,tkt_oid,Staines,rt_0007,js_8,PK1109969:3
+Woking,Elmsleigh Bus Station,inbound,FALC_456_FALCPK11099693456_20250106_-_2023316.xml,9,tkt_oid,Staines,rt_0008,js_9,PK1109969:3
+Woking,Elmsleigh Bus Station,inbound,FALC_456_FALCPK11099693456_20250106_-_2023316.xml,10,tkt_oid,Staines,rt_0009,js_10,PK1109969:3
+Woking,Heriot Road,inbound,FALC_456_FALCPK11099693456_20250106_-_2023316.xml,11,tkt_oid,Staines,rt_00010,js_11,PK1109969:3
+Woking,Woking Railway Station (stop 5),outbound,FALC_456_FALCPK11099693456_20250106_-_2023316.xml,12,tkt_oid,Staines,rt_00011,js_12,PK1109969:3
+Woking,Woking Railway Station (stop 5),outbound,FALC_456_FALCPK11099693456_20250106_-_2023316.xml,13,tkt_oid,Staines,rt_00012,js_13,PK1109969:3
+Woking,Woking Railway Station (stop 5),outbound,FALC_456_FALCPK11099693456_20250106_-_2023316.xml,14,tkt_oid,Staines,rt_00013,js_14,PK1109969:3
+Woking,Woking Railway Station (stop 5),outbound,FALC_456_FALCPK11099693456_20250106_-_2023316.xml,15,tkt_oid,Staines,rt_00014,js_15,PK1109969:3
+Woking,Woking Railway Station (stop 5),outbound,FALC_456_FALCPK11099693456_20250106_-_2023316.xml,16,tkt_oid,Staines,rt_00015,js_16,PK1109969:3
+Woking,Woking Railway Station (stop 5),outbound,FALC_456_FALCPK11099693456_20250106_-_2023316.xml,17,tkt_oid,Staines,rt_00016,js_17,PK1109969:3
+Woking,Woking Railway Station (stop 5),outbound,FALC_456_FALCPK11099693456_20250106_-_2023316.xml,18,tkt_oid,Staines,rt_00017,js_18,PK1109969:3
+Woking,Woking Railway Station (stop 5),outbound,FALC_456_FALCPK11099693456_20250106_-_2023316.xml,19,tkt_oid,Staines,rt_00018,js_19,PK1109969:3
+Woking,Woking Railway Station (stop 5),outbound,FALC_456_FALCPK11099693456_20250106_-_2023316.xml,20,tkt_oid,Staines,rt_00019,js_20,PK1109969:3
+Woking,Woking Railway Station (stop 5),outbound,FALC_456_FALCPK11099693456_20250106_-_2023316.xml,21,tkt_oid,Staines,rt_00020,js_21,PK1109969:3
+Woking,Woking Railway Station (stop 5),outbound,FALC_456_FALCPK11099693456_20250106_-_2023316.xml,22,tkt_oid,Staines,rt_00021,js_22,PK1109969:3
+Woking,Woking Railway Station (stop 5),outbound,FALC_456_FALCPK11099693456_20250106_-_2023316.xml,23,tkt_oid,Staines,rt_00022,js_23,PK1109969:3
+Woking,Tesco,outbound,FALC_456_FALCPK11099693456_20250106_-_2023316.xml,24,tkt_oid,Staines,rt_00023,js_24,PK1109969:3
+Woking,Woking Railway Station (stop 5),outbound,FALC_456_FALCPK11099693456_20250106_-_2023316.xml,25,tkt_oid,Staines,rt_00024,js_25,PK1109969:3
+Woking,Elmsleigh Bus Station,inbound,FALC_456_FALCPK11099693456_20250106_-_2023317.xml,1,tkt_oid,Staines,rt_0000,js_1,PK1109969:3
+Woking,Heriot Road,inbound,FALC_456_FALCPK11099693456_20250106_-_2023317.xml,2,tkt_oid,Staines,rt_0001,js_2,PK1109969:3
+Woking,Woking Railway Station (stop 5),outbound,FALC_456_FALCPK11099693456_20250106_-_2023317.xml,3,tkt_oid,Staines,rt_0002,js_3,PK1109969:3
+Woking,Woking Railway Station (stop 5),outbound,FALC_456_FALCPK11099693456_20250106_-_2023317.xml,4,tkt_oid,Staines,rt_0003,js_4,PK1109969:3
+Woking,Tesco,outbound,FALC_456_FALCPK11099693456_20250106_-_2023317.xml,5,tkt_oid,Staines,rt_0004,js_5,PK1109969:3
+Woking,Elmsleigh Bus Station,inbound,FALC_456_FALCPK11099693456_20251229_20251231_2251484.xml,1,tkt_oid,Staines,rt_0000,js_1,PK1109969:3
+Woking,Heriot Road,inbound,FALC_456_FALCPK11099693456_20251229_20251231_2251484.xml,2,tkt_oid,Staines,rt_0001,js_2,PK1109969:3
+Woking,Woking Railway Station (stop 5),outbound,FALC_456_FALCPK11099693456_20251229_20251231_2251484.xml,3,tkt_oid,Staines,rt_0002,js_3,PK1109969:3
+Woking,Woking Railway Station (stop 5),outbound,FALC_456_FALCPK11099693456_20251229_20251231_2251484.xml,4,tkt_oid,Staines,rt_0003,js_4,PK1109969:3
+Woking,Tesco,outbound,FALC_456_FALCPK11099693456_20251229_20251231_2251484.xml,5,tkt_oid,Staines,rt_0004,js_5,PK1109969:3
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461A_FALCPK11099696461_20250527_-_2103900.xml,1,tkt_oid,Kingston,rt_0000,js_1,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461A_FALCPK11099696461_20250527_-_2103900.xml,2,tkt_oid,Kingston,rt_0001,js_2,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461A_FALCPK11099696461_20250527_-_2103900.xml,3,tkt_oid,Kingston,rt_0002,js_3,PK1109969:6
+Addlestone,Tesco,outbound,FALC_461A_FALCPK11099696461_20250527_-_2103900.xml,4,tkt_oid,Kingston,rt_0003,js_4,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461A_FALCPK11099696461_20250527_-_2103904.xml,1,tkt_oid,Kingston,rt_0000,js_1,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461A_FALCPK11099696461_20250527_-_2103904.xml,2,tkt_oid,Kingston,rt_0001,js_2,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461A_FALCPK11099696461_20250527_-_2103904.xml,3,tkt_oid,Kingston,rt_0002,js_3,PK1109969:6
+Addlestone,Tesco,outbound,FALC_461A_FALCPK11099696461_20250527_-_2103904.xml,4,tkt_oid,Kingston,rt_0003,js_4,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461A_FALCPK11099696461_20251229_20251231_2251486.xml,1,tkt_oid,Kingston,rt_0000,js_1,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461A_FALCPK11099696461_20251229_20251231_2251486.xml,2,tkt_oid,Kingston,rt_0001,js_2,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461A_FALCPK11099696461_20251229_20251231_2251486.xml,3,tkt_oid,Kingston,rt_0002,js_3,PK1109969:6
+Addlestone,Tesco,outbound,FALC_461A_FALCPK11099696461_20251229_20251231_2251486.xml,4,tkt_oid,Kingston,rt_0003,js_4,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461E_FALCPK11099696461_20250527_-_2103914.xml,1,tkt_oid,Kingston,rt_0000,js_1,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461E_FALCPK11099696461_20250527_-_2103914.xml,2,tkt_oid,Kingston,rt_0001,js_2,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461E_FALCPK11099696461_20250527_-_2103914.xml,3,tkt_oid,Kingston,rt_0002,js_3,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461E_FALCPK11099696461_20250527_-_2103914.xml,4,tkt_oid,Kingston,rt_0003,js_4,PK1109969:6
+Addlestone,Tesco,outbound,FALC_461E_FALCPK11099696461_20250527_-_2103914.xml,5,tkt_oid,Kingston,rt_0004,js_5,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461E_FALCPK11099696461_20250527_-_2105157.xml,1,tkt_oid,Kingston,rt_0000,js_1,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461E_FALCPK11099696461_20250527_-_2105157.xml,2,tkt_oid,Kingston,rt_0001,js_2,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461E_FALCPK11099696461_20250527_-_2105157.xml,3,tkt_oid,Kingston,rt_0002,js_3,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461E_FALCPK11099696461_20250527_-_2105157.xml,4,tkt_oid,Kingston,rt_0003,js_4,PK1109969:6
+Addlestone,Tesco,outbound,FALC_461E_FALCPK11099696461_20250527_-_2105157.xml,5,tkt_oid,Kingston,rt_0004,js_5,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461E_FALCPK11099696461_20250527_-_2113368.xml,1,tkt_oid,Kingston,rt_0000,js_1,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461E_FALCPK11099696461_20250527_-_2113368.xml,2,tkt_oid,Kingston,rt_0001,js_2,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461E_FALCPK11099696461_20250527_-_2113368.xml,3,tkt_oid,Kingston,rt_0002,js_3,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461E_FALCPK11099696461_20250527_-_2113368.xml,4,tkt_oid,Kingston,rt_0003,js_4,PK1109969:6
+Addlestone,Heriot Road,outbound,FALC_461E_FALCPK11099696461_20250527_-_2113368.xml,5,tkt_oid,Kingston,rt_0004,js_5,PK1109969:6
+Addlestone,Heriot Road,outbound,FALC_461E_FALCPK11099696461_20250527_-_2113368.xml,6,tkt_oid,Kingston,rt_0005,js_6,PK1109969:6
+Addlestone,Heriot Road,outbound,FALC_461E_FALCPK11099696461_20250527_-_2113368.xml,7,tkt_oid,Kingston,rt_0006,js_7,PK1109969:6
+Addlestone,Tesco,outbound,FALC_461E_FALCPK11099696461_20250527_-_2113368.xml,8,tkt_oid,Kingston,rt_0007,js_8,PK1109969:6
+Addlestone,Tesco,outbound,FALC_461E_FALCPK11099696461_20250527_-_2113368.xml,9,tkt_oid,Kingston,rt_0008,js_9,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461E_FALCPK11099696461_20251229_20251231_2251488.xml,1,tkt_oid,Kingston,rt_0000,js_1,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461E_FALCPK11099696461_20251229_20251231_2251488.xml,2,tkt_oid,Kingston,rt_0001,js_2,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461E_FALCPK11099696461_20251229_20251231_2251488.xml,3,tkt_oid,Kingston,rt_0002,js_3,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461E_FALCPK11099696461_20251229_20251231_2251488.xml,4,tkt_oid,Kingston,rt_0003,js_4,PK1109969:6
+Addlestone,Tesco,outbound,FALC_461E_FALCPK11099696461_20251229_20251231_2251488.xml,5,tkt_oid,Kingston,rt_0004,js_5,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461_FALCPK11099696461_20250527_-_2105169.xml,1,tkt_oid,Kingston,rt_0000,js_1,PK1109969:6
+Addlestone,Tesco,outbound,FALC_461_FALCPK11099696461_20250527_-_2105169.xml,2,tkt_oid,Kingston,rt_0001,js_2,PK1109969:6
+Addlestone,Heriot Road,outbound,FALC_461_FALCPK11099696461_20250527_-_2105169.xml,3,tkt_oid,Kingston,rt_0002,js_3,PK1109969:6
+Addlestone,Tesco,outbound,FALC_461_FALCPK11099696461_20250527_-_2105169.xml,4,tkt_oid,Kingston,rt_0003,js_4,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461_FALCPK11099696461_20250527_-_2113366.xml,1,tkt_oid,Kingston,rt_0000,js_1,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461_FALCPK11099696461_20250527_-_2113366.xml,2,tkt_oid,Kingston,rt_0001,js_2,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461_FALCPK11099696461_20250527_-_2113366.xml,3,tkt_oid,Kingston,rt_0002,js_3,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461_FALCPK11099696461_20250527_-_2113366.xml,4,tkt_oid,Kingston,rt_0003,js_4,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461_FALCPK11099696461_20250527_-_2113366.xml,5,tkt_oid,Kingston,rt_0004,js_5,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461_FALCPK11099696461_20250527_-_2113366.xml,6,tkt_oid,Kingston,rt_0005,js_6,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461_FALCPK11099696461_20250527_-_2113366.xml,7,tkt_oid,Kingston,rt_0006,js_7,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461_FALCPK11099696461_20250527_-_2113366.xml,8,tkt_oid,Kingston,rt_0007,js_8,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461_FALCPK11099696461_20250527_-_2113366.xml,9,tkt_oid,Kingston,rt_0008,js_9,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461_FALCPK11099696461_20250527_-_2113366.xml,10,tkt_oid,Kingston,rt_0009,js_10,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461_FALCPK11099696461_20250527_-_2113366.xml,11,tkt_oid,Kingston,rt_00010,js_11,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461_FALCPK11099696461_20250527_-_2113366.xml,12,tkt_oid,Kingston,rt_00011,js_12,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461_FALCPK11099696461_20250527_-_2113366.xml,13,tkt_oid,Kingston,rt_00012,js_13,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461_FALCPK11099696461_20250527_-_2113366.xml,14,tkt_oid,Kingston,rt_00013,js_14,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461_FALCPK11099696461_20250527_-_2113366.xml,15,tkt_oid,Kingston,rt_00014,js_15,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461_FALCPK11099696461_20250527_-_2113366.xml,16,tkt_oid,Kingston,rt_00015,js_16,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461_FALCPK11099696461_20250527_-_2113366.xml,17,tkt_oid,Kingston,rt_00016,js_17,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461_FALCPK11099696461_20250527_-_2113366.xml,18,tkt_oid,Kingston,rt_00017,js_18,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461_FALCPK11099696461_20250527_-_2113366.xml,19,tkt_oid,Kingston,rt_00018,js_19,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461_FALCPK11099696461_20250527_-_2113366.xml,20,tkt_oid,Kingston,rt_00019,js_20,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461_FALCPK11099696461_20250527_-_2113366.xml,21,tkt_oid,Kingston,rt_00020,js_21,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461_FALCPK11099696461_20250527_-_2113366.xml,22,tkt_oid,Kingston,rt_00021,js_22,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461_FALCPK11099696461_20250527_-_2113366.xml,23,tkt_oid,Kingston,rt_00022,js_23,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461_FALCPK11099696461_20250527_-_2113366.xml,24,tkt_oid,Kingston,rt_00023,js_24,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461_FALCPK11099696461_20250527_-_2113366.xml,25,tkt_oid,Kingston,rt_00024,js_25,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461_FALCPK11099696461_20250527_-_2113366.xml,26,tkt_oid,Kingston,rt_00025,js_26,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461_FALCPK11099696461_20250527_-_2113366.xml,27,tkt_oid,Kingston,rt_00026,js_27,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461_FALCPK11099696461_20250527_-_2113366.xml,28,tkt_oid,Kingston,rt_00027,js_28,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461_FALCPK11099696461_20250527_-_2113366.xml,29,tkt_oid,Kingston,rt_00028,js_29,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461_FALCPK11099696461_20250527_-_2113366.xml,30,tkt_oid,Kingston,rt_00029,js_30,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461_FALCPK11099696461_20250527_-_2113366.xml,31,tkt_oid,Kingston,rt_00030,js_31,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461_FALCPK11099696461_20250527_-_2113367.xml,1,tkt_oid,Kingston,rt_0000,js_1,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461_FALCPK11099696461_20250527_-_2113367.xml,2,tkt_oid,Kingston,rt_0001,js_2,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461_FALCPK11099696461_20250527_-_2113367.xml,3,tkt_oid,Kingston,rt_0002,js_3,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461_FALCPK11099696461_20250527_-_2113367.xml,4,tkt_oid,Kingston,rt_0003,js_4,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461_FALCPK11099696461_20250527_-_2113367.xml,5,tkt_oid,Kingston,rt_0004,js_5,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461_FALCPK11099696461_20250527_-_2113367.xml,6,tkt_oid,Kingston,rt_0005,js_6,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461_FALCPK11099696461_20250527_-_2113367.xml,7,tkt_oid,Kingston,rt_0006,js_7,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461_FALCPK11099696461_20250527_-_2113367.xml,8,tkt_oid,Kingston,rt_0007,js_8,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461_FALCPK11099696461_20250527_-_2113367.xml,9,tkt_oid,Kingston,rt_0008,js_9,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461_FALCPK11099696461_20250527_-_2113367.xml,10,tkt_oid,Kingston,rt_0009,js_10,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461_FALCPK11099696461_20250527_-_2113367.xml,11,tkt_oid,Kingston,rt_00010,js_11,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461_FALCPK11099696461_20250527_-_2113367.xml,12,tkt_oid,Kingston,rt_00011,js_12,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461_FALCPK11099696461_20250901_-_2142655.xml,1,tkt_oid,Kingston,rt_0000,js_1,PK1109969:6
+Addlestone,Park Way,inbound,FALC_461_FALCPK11099696461_20250901_-_2142655.xml,2,tkt_oid,Kingston,rt_0001,js_2,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461_FALCPK11099696461_20250901_-_2142655.xml,3,tkt_oid,Kingston,rt_0002,js_3,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461_FALCPK11099696461_20250901_-_2142656.xml,1,tkt_oid,Kingston,rt_0000,js_1,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461_FALCPK11099696461_20250901_-_2142656.xml,2,tkt_oid,Kingston,rt_0001,js_2,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461_FALCPK11099696461_20251229_20251231_2251485.xml,1,tkt_oid,Kingston,rt_0000,js_1,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461_FALCPK11099696461_20251229_20251231_2251485.xml,2,tkt_oid,Kingston,rt_0001,js_2,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461_FALCPK11099696461_20251229_20251231_2251485.xml,3,tkt_oid,Kingston,rt_0002,js_3,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461_FALCPK11099696461_20251229_20251231_2251485.xml,4,tkt_oid,Kingston,rt_0003,js_4,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461_FALCPK11099696461_20251229_20251231_2251485.xml,5,tkt_oid,Kingston,rt_0004,js_5,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461_FALCPK11099696461_20251229_20251231_2251485.xml,6,tkt_oid,Kingston,rt_0005,js_6,PK1109969:6
+Addlestone,Cromwell Road Bus Station,inbound,FALC_461_FALCPK11099696461_20251229_20251231_2251485.xml,7,tkt_oid,Kingston,rt_0006,js_7,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461_FALCPK11099696461_20251229_20251231_2251485.xml,8,tkt_oid,Kingston,rt_0007,js_8,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461_FALCPK11099696461_20251229_20251231_2251485.xml,9,tkt_oid,Kingston,rt_0008,js_9,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461_FALCPK11099696461_20251229_20251231_2251485.xml,10,tkt_oid,Kingston,rt_0009,js_10,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461_FALCPK11099696461_20251229_20251231_2251485.xml,11,tkt_oid,Kingston,rt_00010,js_11,PK1109969:6
+Addlestone,St Peter's Hospital,outbound,FALC_461_FALCPK11099696461_20251229_20251231_2251485.xml,12,tkt_oid,Kingston,rt_00011,js_12,PK1109969:6
+Epsom,Friary Bus Station,inbound,FALC_479_FALCPK110996914479_20240902_-_2024218.xml,1,tkt_oid,Guildford,rt_0000,js_1,PK1109969:14
+Epsom,Friary Bus Station,inbound,FALC_479_FALCPK110996914479_20240902_-_2024218.xml,2,tkt_oid,Guildford,rt_0001,js_2,PK1109969:14
+Epsom,Friary Bus Station,inbound,FALC_479_FALCPK110996914479_20240902_-_2024218.xml,3,tkt_oid,Guildford,rt_0002,js_3,PK1109969:14
+Epsom,Clock Tower Epsom,outbound,FALC_479_FALCPK110996914479_20240902_-_2024218.xml,4,tkt_oid,Guildford,rt_0003,js_4,PK1109969:14
+Epsom,Clock Tower Epsom,outbound,FALC_479_FALCPK110996914479_20240902_-_2024218.xml,5,tkt_oid,Guildford,rt_0004,js_5,PK1109969:14
+Epsom,Bookham Railway Station,outbound,FALC_479_FALCPK110996914479_20240902_-_2024218.xml,6,tkt_oid,Guildford,rt_0005,js_6,PK1109969:14
+Epsom,Friary Bus Station,inbound,FALC_479_FALCPK110996914479_20240902_-_2024219.xml,1,tkt_oid,Guildford,rt_0000,js_1,PK1109969:14
+Epsom,Clock Tower Epsom,outbound,FALC_479_FALCPK110996914479_20240902_-_2024219.xml,2,tkt_oid,Guildford,rt_0001,js_2,PK1109969:14
+Epsom,Clock Tower Epsom,outbound,FALC_479_FALCPK110996914479_20240902_-_2024219.xml,3,tkt_oid,Guildford,rt_0002,js_3,PK1109969:14
+Epsom,Leatherhead Railway Station,outbound,FALC_479_FALCPK110996914479_20240902_-_2024219.xml,4,tkt_oid,Guildford,rt_0003,js_4,PK1109969:14
+Epsom,Friary Bus Station,inbound,FALC_479_FALCPK110996914479_20251124_-_2220065.xml,1,tkt_oid,Guildford,rt_0000,js_1,PK1109969:14
+Epsom,Friary Bus Station,inbound,FALC_479_FALCPK110996914479_20251124_-_2220065.xml,2,tkt_oid,Guildford,rt_0001,js_2,PK1109969:14
+Epsom,Clock Tower Epsom,outbound,FALC_479_FALCPK110996914479_20251124_-_2220065.xml,3,tkt_oid,Guildford,rt_0002,js_3,PK1109969:14
+Epsom,Clock Tower Epsom,outbound,FALC_479_FALCPK110996914479_20251124_-_2220065.xml,4,tkt_oid,Guildford,rt_0003,js_4,PK1109969:14
+Epsom,Friary Bus Station,inbound,FALC_479_FALCPK110996914479_20251124_-_2220092.xml,1,tkt_oid,Guildford,rt_0000,js_1,PK1109969:14
+Epsom,Friary Bus Station,inbound,FALC_479_FALCPK110996914479_20251124_-_2220092.xml,2,tkt_oid,Guildford,rt_0001,js_2,PK1109969:14
+Epsom,Clock Tower Epsom,outbound,FALC_479_FALCPK110996914479_20251124_-_2220092.xml,3,tkt_oid,Guildford,rt_0002,js_3,PK1109969:14
+Epsom,Clock Tower Epsom,outbound,FALC_479_FALCPK110996914479_20251124_-_2220092.xml,4,tkt_oid,Guildford,rt_0003,js_4,PK1109969:14
+Epsom,Friary Bus Station,inbound,FALC_479_FALCPK110996914479_20251124_-_2220093.xml,1,tkt_oid,Guildford,rt_0000,js_1,PK1109969:14
+Epsom,Friary Bus Station,inbound,FALC_479_FALCPK110996914479_20251124_-_2220093.xml,2,tkt_oid,Guildford,rt_0001,js_2,PK1109969:14
+Epsom,Friary Bus Station,inbound,FALC_479_FALCPK110996914479_20251124_-_2220093.xml,3,tkt_oid,Guildford,rt_0002,js_3,PK1109969:14
+Epsom,Friary Bus Station,inbound,FALC_479_FALCPK110996914479_20251124_-_2220093.xml,4,tkt_oid,Guildford,rt_0003,js_4,PK1109969:14
+Epsom,Friary Bus Station,inbound,FALC_479_FALCPK110996914479_20251124_-_2220093.xml,5,tkt_oid,Guildford,rt_0004,js_5,PK1109969:14
+Epsom,Friary Bus Station,inbound,FALC_479_FALCPK110996914479_20251124_-_2220093.xml,6,tkt_oid,Guildford,rt_0005,js_6,PK1109969:14
+Epsom,Friary Bus Station,inbound,FALC_479_FALCPK110996914479_20251124_-_2220093.xml,7,tkt_oid,Guildford,rt_0006,js_7,PK1109969:14
+Epsom,Friary Bus Station,inbound,FALC_479_FALCPK110996914479_20251124_-_2220093.xml,8,tkt_oid,Guildford,rt_0007,js_8,PK1109969:14
+Epsom,Friary Bus Station,inbound,FALC_479_FALCPK110996914479_20251124_-_2220093.xml,9,tkt_oid,Guildford,rt_0008,js_9,PK1109969:14
+Epsom,Friary Bus Station,inbound,FALC_479_FALCPK110996914479_20251124_-_2220093.xml,10,tkt_oid,Guildford,rt_0009,js_10,PK1109969:14
+Epsom,Bookham Railway Station,inbound,FALC_479_FALCPK110996914479_20251124_-_2220093.xml,11,tkt_oid,Guildford,rt_00010,js_11,PK1109969:14
+Epsom,Clock Tower Epsom,outbound,FALC_479_FALCPK110996914479_20251124_-_2220093.xml,12,tkt_oid,Guildford,rt_00011,js_12,PK1109969:14
+Epsom,Clock Tower Epsom,outbound,FALC_479_FALCPK110996914479_20251124_-_2220093.xml,13,tkt_oid,Guildford,rt_00012,js_13,PK1109969:14
+Epsom,Clock Tower Epsom,outbound,FALC_479_FALCPK110996914479_20251124_-_2220093.xml,14,tkt_oid,Guildford,rt_00013,js_14,PK1109969:14
+Epsom,Clock Tower Epsom,outbound,FALC_479_FALCPK110996914479_20251124_-_2220093.xml,15,tkt_oid,Guildford,rt_00014,js_15,PK1109969:14
+Epsom,Clock Tower Epsom,outbound,FALC_479_FALCPK110996914479_20251124_-_2220093.xml,16,tkt_oid,Guildford,rt_00015,js_16,PK1109969:14
+Epsom,Clock Tower Epsom,outbound,FALC_479_FALCPK110996914479_20251124_-_2220093.xml,17,tkt_oid,Guildford,rt_00016,js_17,PK1109969:14
+Epsom,Clock Tower Epsom,outbound,FALC_479_FALCPK110996914479_20251124_-_2220093.xml,18,tkt_oid,Guildford,rt_00017,js_18,PK1109969:14
+Epsom,Clock Tower Epsom,outbound,FALC_479_FALCPK110996914479_20251124_-_2220093.xml,19,tkt_oid,Guildford,rt_00018,js_19,PK1109969:14
+Epsom,Clock Tower Epsom,outbound,FALC_479_FALCPK110996914479_20251124_-_2220093.xml,20,tkt_oid,Guildford,rt_00019,js_20,PK1109969:14
+Epsom,Clock Tower Epsom,outbound,FALC_479_FALCPK110996914479_20251124_-_2220093.xml,21,tkt_oid,Guildford,rt_00020,js_21,PK1109969:14
+Epsom,Clock Tower Epsom,outbound,FALC_479_FALCPK110996914479_20251124_-_2220093.xml,22,tkt_oid,Guildford,rt_00021,js_22,PK1109969:14
+Epsom,Friary Bus Station,inbound,FALC_479_FALCPK110996914479_20251229_20251231_2251490.xml,1,tkt_oid,Guildford,rt_0000,js_1,PK1109969:14
+Epsom,Friary Bus Station,inbound,FALC_479_FALCPK110996914479_20251229_20251231_2251490.xml,2,tkt_oid,Guildford,rt_0001,js_2,PK1109969:14
+Epsom,Friary Bus Station,inbound,FALC_479_FALCPK110996914479_20251229_20251231_2251490.xml,3,tkt_oid,Guildford,rt_0002,js_3,PK1109969:14
+Epsom,Clock Tower Epsom,outbound,FALC_479_FALCPK110996914479_20251229_20251231_2251490.xml,4,tkt_oid,Guildford,rt_0003,js_4,PK1109969:14
+Epsom,Clock Tower Epsom,outbound,FALC_479_FALCPK110996914479_20251229_20251231_2251490.xml,5,tkt_oid,Guildford,rt_0004,js_5,PK1109969:14
+Epsom,Bookham Railway Station,outbound,FALC_479_FALCPK110996914479_20251229_20251231_2251490.xml,6,tkt_oid,Guildford,rt_0005,js_6,PK1109969:14
+Addlestone,Cromwell Road Bus Station,inbound,FALC_514_FALCPK11099692514_20241116_-_2024735.xml,1,tkt_oid,Kingston,rt_0000,js_1,PK1109969:2
+Addlestone,Marks and Spencers,outbound,FALC_514_FALCPK11099692514_20241116_-_2024735.xml,2,tkt_oid,Kingston,rt_0001,js_2,PK1109969:2
+Addlestone,Cromwell Road Bus Station,inbound,FALC_514_FALCPK11099692514_20241116_-_2024736.xml,1,tkt_oid,Kingston,rt_0000,js_1,PK1109969:2
+Addlestone,Marks and Spencers,outbound,FALC_514_FALCPK11099692514_20241116_-_2024736.xml,2,tkt_oid,Kingston,rt_0001,js_2,PK1109969:2
+Addlestone,Esher High School,outbound,FALC_514_FALCPK11099692514_20250901_-_2142659.xml,1,tkt_oid,Kingston,rt_0000,js_1,PK1109969:2
+Addlestone,Cromwell Road Bus Station,inbound,FALC_514_FALCPK11099692514_20250901_-_2142659.xml,2,tkt_oid,Kingston,rt_0001,js_2,PK1109969:2
+Addlestone,Hersham Library,outbound,FALC_514_FALCPK11099692514_20250901_-_2142660.xml,1,tkt_oid,Kingston,rt_0000,js_1,PK1109969:2
+Addlestone,Cromwell Road Bus Station,inbound,FALC_514_FALCPK11099692514_20251229_20251231_2251491.xml,1,tkt_oid,Kingston,rt_0000,js_1,PK1109969:2
+Addlestone,Marks and Spencers,outbound,FALC_514_FALCPK11099692514_20251229_20251231_2251491.xml,2,tkt_oid,Kingston,rt_0001,js_2,PK1109969:2
+Addlestone,Cromwell Road Bus Station,inbound,FALC_515_FALCPK11099691515_20241116_-_2025172.xml,1,tkt_oid,Kingston,rt_0000,js_1,PK1109969:1
+Addlestone,Cromwell Road Bus Station,inbound,FALC_515_FALCPK11099691515_20241116_-_2025172.xml,2,tkt_oid,Kingston,rt_0001,js_2,PK1109969:1
+Addlestone,Marks and Spencers,outbound,FALC_515_FALCPK11099691515_20241116_-_2025172.xml,3,tkt_oid,Kingston,rt_0002,js_3,PK1109969:1
+Addlestone,Cromwell Road Bus Station,inbound,FALC_515_FALCPK11099691515_20241116_20260104_2025171.xml,1,tkt_oid,Kingston,rt_0000,js_1,PK1109969:1
+Addlestone,Cromwell Road Bus Station,inbound,FALC_515_FALCPK11099691515_20241116_20260104_2025171.xml,2,tkt_oid,Kingston,rt_0001,js_2,PK1109969:1
+Addlestone,Cromwell Road Bus Station,inbound,FALC_515_FALCPK11099691515_20241116_20260104_2025171.xml,3,tkt_oid,Kingston,rt_0002,js_3,PK1109969:1
+Addlestone,Cromwell Road Bus Station,inbound,FALC_515_FALCPK11099691515_20241116_20260104_2025171.xml,4,tkt_oid,Kingston,rt_0003,js_4,PK1109969:1
+Addlestone,Cromwell Road Bus Station,inbound,FALC_515_FALCPK11099691515_20241116_20260104_2025171.xml,5,tkt_oid,Kingston,rt_0004,js_5,PK1109969:1
+Addlestone,Cromwell Road Bus Station,inbound,FALC_515_FALCPK11099691515_20241116_20260104_2025171.xml,6,tkt_oid,Kingston,rt_0005,js_6,PK1109969:1
+Addlestone,Marks and Spencers,outbound,FALC_515_FALCPK11099691515_20241116_20260104_2025171.xml,7,tkt_oid,Kingston,rt_0006,js_7,PK1109969:1
+Addlestone,Weybridge Railway Station North,outbound,FALC_515_FALCPK11099691515_20241116_20260104_2025171.xml,8,tkt_oid,Kingston,rt_0007,js_8,PK1109969:1
+Addlestone,Marks and Spencers,outbound,FALC_515_FALCPK11099691515_20241116_20260104_2025171.xml,9,tkt_oid,Kingston,rt_0008,js_9,PK1109969:1
+Addlestone,Marks and Spencers,outbound,FALC_515_FALCPK11099691515_20241116_20260104_2025171.xml,10,tkt_oid,Kingston,rt_0009,js_10,PK1109969:1
+Addlestone,Marks and Spencers,outbound,FALC_515_FALCPK11099691515_20241116_20260104_2025171.xml,11,tkt_oid,Kingston,rt_00010,js_11,PK1109969:1
+Addlestone,Marks and Spencers,outbound,FALC_515_FALCPK11099691515_20241116_20260104_2025171.xml,12,tkt_oid,Kingston,rt_00011,js_12,PK1109969:1
+Addlestone,Marks and Spencers,outbound,FALC_515_FALCPK11099691515_20241116_20260104_2025171.xml,13,tkt_oid,Kingston,rt_00012,js_13,PK1109969:1
+Addlestone,Cromwell Road Bus Station,inbound,FALC_515_FALCPK11099691515_20250901_-_2142661.xml,1,tkt_oid,Kingston,rt_0000,js_1,PK1109969:1
+Addlestone,Marks and Spencers,outbound,FALC_515_FALCPK11099691515_20250901_-_2142661.xml,2,tkt_oid,Kingston,rt_0001,js_2,PK1109969:1
+Addlestone,Barley Mow,outbound,FALC_515_FALCPK11099691515_20250901_-_2142662.xml,1,tkt_oid,Kingston,rt_0000,js_1,PK1109969:1
+Addlestone,Cromwell Road Bus Station,inbound,FALC_515_FALCPK11099691515_20251229_20251231_2251493.xml,1,tkt_oid,Kingston,rt_0000,js_1,PK1109969:1
+Addlestone,Cromwell Road Bus Station,inbound,FALC_515_FALCPK11099691515_20251229_20251231_2251493.xml,2,tkt_oid,Kingston,rt_0001,js_2,PK1109969:1
+Addlestone,Marks and Spencers,outbound,FALC_515_FALCPK11099691515_20251229_20251231_2251493.xml,3,tkt_oid,Kingston,rt_0002,js_3,PK1109969:1
+Addlestone,Cromwell Road Bus Station,inbound,FALC_515_FALCPK11099691515_20260105_-_2258080.xml,1,tkt_oid,Kingston,rt_0000,js_1,PK1109969:1
+Addlestone,Cromwell Road Bus Station,inbound,FALC_515_FALCPK11099691515_20260105_-_2258080.xml,2,tkt_oid,Kingston,rt_0001,js_2,PK1109969:1
+Addlestone,Cromwell Road Bus Station,inbound,FALC_515_FALCPK11099691515_20260105_-_2258080.xml,3,tkt_oid,Kingston,rt_0002,js_3,PK1109969:1
+Addlestone,Cromwell Road Bus Station,inbound,FALC_515_FALCPK11099691515_20260105_-_2258080.xml,4,tkt_oid,Kingston,rt_0003,js_4,PK1109969:1
+Addlestone,Cromwell Road Bus Station,inbound,FALC_515_FALCPK11099691515_20260105_-_2258080.xml,5,tkt_oid,Kingston,rt_0004,js_5,PK1109969:1
+Addlestone,Cromwell Road Bus Station,inbound,FALC_515_FALCPK11099691515_20260105_-_2258080.xml,6,tkt_oid,Kingston,rt_0005,js_6,PK1109969:1
+Addlestone,Marks and Spencers,outbound,FALC_515_FALCPK11099691515_20260105_-_2258080.xml,7,tkt_oid,Kingston,rt_0006,js_7,PK1109969:1
+Addlestone,Weybridge Railway Station North,outbound,FALC_515_FALCPK11099691515_20260105_-_2258080.xml,8,tkt_oid,Kingston,rt_0007,js_8,PK1109969:1
+Addlestone,Marks and Spencers,outbound,FALC_515_FALCPK11099691515_20260105_-_2258080.xml,9,tkt_oid,Kingston,rt_0008,js_9,PK1109969:1
+Addlestone,Marks and Spencers,outbound,FALC_515_FALCPK11099691515_20260105_-_2258080.xml,10,tkt_oid,Kingston,rt_0009,js_10,PK1109969:1
+Addlestone,Marks and Spencers,outbound,FALC_515_FALCPK11099691515_20260105_-_2258080.xml,11,tkt_oid,Kingston,rt_00010,js_11,PK1109969:1
+Addlestone,Marks and Spencers,outbound,FALC_515_FALCPK11099691515_20260105_-_2258080.xml,12,tkt_oid,Kingston,rt_00011,js_12,PK1109969:1
+Addlestone,Marks and Spencers,outbound,FALC_515_FALCPK11099691515_20260105_-_2258080.xml,13,tkt_oid,Kingston,rt_00012,js_13,PK1109969:1
+Addlestone Tesco,Sunbury Tesco,inbound,FALC_557_FALCPK110996916557_20240901_-_2025175.xml,1,tkt_oid,"Sunbury, Tesco",rt_0000,js_1,PK1109969:16
+Addlestone Tesco,Tesco,outbound,FALC_557_FALCPK110996916557_20240901_-_2025175.xml,2,tkt_oid,"Sunbury, Tesco",rt_0001,js_2,PK1109969:16
+Addlestone Tesco,Sunbury Tesco,inbound,FALC_557_FALCPK110996916557_20250901_-_2158161.xml,1,tkt_oid,"Sunbury, Tesco",rt_0000,js_1,PK1109969:16
+Addlestone Tesco,Sunbury Tesco,inbound,FALC_557_FALCPK110996916557_20250901_-_2158161.xml,2,tkt_oid,"Sunbury, Tesco",rt_0001,js_2,PK1109969:16
+Addlestone Tesco,Sunbury Tesco,inbound,FALC_557_FALCPK110996916557_20250901_-_2158161.xml,3,tkt_oid,"Sunbury, Tesco",rt_0002,js_3,PK1109969:16
+Addlestone Tesco,Sunbury Tesco,inbound,FALC_557_FALCPK110996916557_20250901_-_2158161.xml,4,tkt_oid,"Sunbury, Tesco",rt_0003,js_4,PK1109969:16
+Addlestone Tesco,Sunbury Tesco,inbound,FALC_557_FALCPK110996916557_20250901_-_2158161.xml,5,tkt_oid,"Sunbury, Tesco",rt_0004,js_5,PK1109969:16
+Addlestone Tesco,Sunbury Tesco,inbound,FALC_557_FALCPK110996916557_20250901_-_2158161.xml,6,tkt_oid,"Sunbury, Tesco",rt_0005,js_6,PK1109969:16
+Addlestone Tesco,Tesco,outbound,FALC_557_FALCPK110996916557_20250901_-_2158161.xml,7,tkt_oid,"Sunbury, Tesco",rt_0006,js_7,PK1109969:16
+Addlestone Tesco,Tesco,outbound,FALC_557_FALCPK110996916557_20250901_-_2158161.xml,8,tkt_oid,"Sunbury, Tesco",rt_0007,js_8,PK1109969:16
+Addlestone Tesco,Tesco,outbound,FALC_557_FALCPK110996916557_20250901_-_2158161.xml,9,tkt_oid,"Sunbury, Tesco",rt_0008,js_9,PK1109969:16
+Addlestone Tesco,Tesco,outbound,FALC_557_FALCPK110996916557_20250901_-_2158161.xml,10,tkt_oid,"Sunbury, Tesco",rt_0009,js_10,PK1109969:16
+Addlestone Tesco,Tesco,outbound,FALC_557_FALCPK110996916557_20250901_-_2158161.xml,11,tkt_oid,"Sunbury, Tesco",rt_00010,js_11,PK1109969:16
+Addlestone Tesco,Tesco,outbound,FALC_557_FALCPK110996916557_20250901_-_2158161.xml,12,tkt_oid,"Sunbury, Tesco",rt_00011,js_12,PK1109969:16
+Addlestone Tesco,Tesco,outbound,FALC_557_FALCPK110996916557_20250901_-_2158161.xml,13,tkt_oid,"Sunbury, Tesco",rt_00012,js_13,PK1109969:16
+Addlestone Tesco,Tesco,outbound,FALC_557_FALCPK110996916557_20250901_-_2158161.xml,14,tkt_oid,"Sunbury, Tesco",rt_00013,js_14,PK1109969:16
+Addlestone Tesco,Sunbury Tesco,inbound,FALC_557_FALCPK110996916557_20251229_20251231_2251494.xml,1,tkt_oid,"Sunbury, Tesco",rt_0000,js_1,PK1109969:16
+Addlestone Tesco,Tesco,outbound,FALC_557_FALCPK110996916557_20251229_20251231_2251494.xml,2,tkt_oid,"Sunbury, Tesco",rt_0001,js_2,PK1109969:16
+Vicarage Fields Estate,The Green,outbound,FALC_564_FALCPK11099694564_20250830_-_2028277.xml,1,tkt_oid,Brooklands,rt_0000,js_1,PK1109969:4
+Vicarage Fields Estate,The Green,outbound,FALC_564_FALCPK11099694564_20250830_-_2140089.xml,1,tkt_oid,Brooklands,rt_0000,js_1,PK1109969:4
+Vicarage Fields Estate,The Green,outbound,FALC_564_FALCPK11099694564_20251229_20251231_2251495.xml,1,tkt_oid,Brooklands,rt_0000,js_1,PK1109969:4
+St Andrews School,Chipstead Rectory Lane,inbound,FALC_615_FALCPK110996921615_20250901_-_2142663.xml,1,tkt_oid,Chipstead Valley,rt_0000,js_1,PK1109969:21
+St Andrews School,St. Andrew's School,outbound,FALC_615_FALCPK110996921615_20250901_-_2142663.xml,2,tkt_oid,Chipstead Valley,rt_0001,js_2,PK1109969:21
+Howard of Effingham School,Royal Kent School,inbound,FALC_621_FALCPK110996912621_20240901_20250831_1909136.xml,1,tkt_oid,Oxshott,rt_0000,js_1,PK1109969:12
+Howard of Effingham School,Howard of Effingham School,outbound,FALC_621_FALCPK110996912621_20240901_20250831_1909136.xml,2,tkt_oid,Oxshott,rt_0001,js_2,PK1109969:12
+Howard of Effingham School,Royal Kent School,inbound,FALC_621_FALCPK110996912621_20250901_-_2142664.xml,1,tkt_oid,Oxshott,rt_0000,js_1,PK1109969:12
+Howard of Effingham School,Howard of Effingham School,outbound,FALC_621_FALCPK110996912621_20250901_-_2142664.xml,2,tkt_oid,Oxshott,rt_0001,js_2,PK1109969:12
+Esher High School,Esher High School,outbound,FALC_663_FALCPK110996920663_20240901_20250831_1916052.xml,1,tkt_oid,Walton on Thames,rt_0000,js_1,PK1109969:20
+Esher High School,Church Street,inbound,FALC_663_FALCPK110996920663_20240901_20250831_1916052.xml,2,tkt_oid,Walton on Thames,rt_0001,js_2,PK1109969:20
+Esher High School,Esher High School,outbound,FALC_663_FALCPK110996920663_20250901_-_2142665.xml,1,tkt_oid,Walton on Thames,rt_0000,js_1,PK1109969:20
+Esher High School,Church Street,inbound,FALC_663_FALCPK110996920663_20250901_-_2142665.xml,2,tkt_oid,Walton on Thames,rt_0001,js_2,PK1109969:20
+Kingfield Green,Coombe Lane,inbound,FALC_690_FALCPK110996923690_20250901_-_2139000.xml,1,tkt_oid,Worplesdon,rt_0000,js_1,PK1109969:23
+Kingfield Green,The Old School House,inbound,FALC_690_FALCPK110996923690_20250901_-_2139000.xml,2,tkt_oid,Worplesdon,rt_0001,js_2,PK1109969:23
+Kingfield Green,Kingfield Green,outbound,FALC_690_FALCPK110996923690_20250901_-_2139000.xml,3,tkt_oid,Worplesdon,rt_0002,js_3,PK1109969:23
+Wisley Gardens,Cromwell Road Bus Station,inbound,FALC_714_FALCPK110996922714_20250527_-_2101801.xml,1,tkt_oid,Kingston,rt_0000,js_1,PK1109969:22
+Wisley Gardens,Cromwell Road Bus Station,inbound,FALC_714_FALCPK110996922714_20250527_-_2101801.xml,2,tkt_oid,Kingston,rt_0001,js_2,PK1109969:22
+Wisley Gardens,Cromwell Road Bus Station,inbound,FALC_714_FALCPK110996922714_20250527_-_2101801.xml,3,tkt_oid,Kingston,rt_0002,js_3,PK1109969:22
+Wisley Gardens,Cromwell Road Bus Station,inbound,FALC_714_FALCPK110996922714_20250527_-_2101801.xml,4,tkt_oid,Kingston,rt_0003,js_4,PK1109969:22
+Wisley Gardens,Cromwell Road Bus Station,inbound,FALC_714_FALCPK110996922714_20250527_-_2101801.xml,5,tkt_oid,Kingston,rt_0004,js_5,PK1109969:22
+Wisley Gardens,RHS Gardens,outbound,FALC_714_FALCPK110996922714_20250527_-_2101801.xml,6,tkt_oid,Kingston,rt_0005,js_6,PK1109969:22
+Wisley Gardens,RHS Gardens,outbound,FALC_714_FALCPK110996922714_20250527_-_2101801.xml,7,tkt_oid,Kingston,rt_0006,js_7,PK1109969:22
+Wisley Gardens,Waitrose,outbound,FALC_714_FALCPK110996922714_20250527_-_2101801.xml,8,tkt_oid,Kingston,rt_0007,js_8,PK1109969:22
+Wisley Gardens,Waitrose,outbound,FALC_714_FALCPK110996922714_20250527_-_2101801.xml,9,tkt_oid,Kingston,rt_0008,js_9,PK1109969:22
+Wisley Gardens,Cromwell Road Bus Station,inbound,FALC_714_FALCPK110996922714_20250722_-_2154963.xml,1,tkt_oid,Kingston,rt_0000,js_1,PK1109969:22
+Wisley Gardens,Cromwell Road Bus Station,inbound,FALC_714_FALCPK110996922714_20250722_-_2154963.xml,2,tkt_oid,Kingston,rt_0001,js_2,PK1109969:22
+Wisley Gardens,RHS Gardens,outbound,FALC_714_FALCPK110996922714_20250722_-_2154963.xml,3,tkt_oid,Kingston,rt_0002,js_3,PK1109969:22
+Wisley Gardens,Waitrose,outbound,FALC_714_FALCPK110996922714_20250722_-_2154963.xml,4,tkt_oid,Kingston,rt_0003,js_4,PK1109969:22
+Wisley Gardens,Waitrose,outbound,FALC_714_FALCPK110996922714_20250722_-_2154963.xml,5,tkt_oid,Kingston,rt_0004,js_5,PK1109969:22
+Wisley Gardens,Cromwell Road Bus Station,inbound,FALC_714_FALCPK110996922714_20251229_20251231_2251496.xml,1,tkt_oid,Kingston,rt_0000,js_1,PK1109969:22
+Wisley Gardens,Cromwell Road Bus Station,inbound,FALC_714_FALCPK110996922714_20251229_20251231_2251496.xml,2,tkt_oid,Kingston,rt_0001,js_2,PK1109969:22
+Wisley Gardens,RHS Gardens,outbound,FALC_714_FALCPK110996922714_20251229_20251231_2251496.xml,3,tkt_oid,Kingston,rt_0002,js_3,PK1109969:22
+Wisley Gardens,Waitrose,outbound,FALC_714_FALCPK110996922714_20251229_20251231_2251496.xml,4,tkt_oid,Kingston,rt_0003,js_4,PK1109969:22
+Wisley Gardens,Waitrose,outbound,FALC_714_FALCPK110996922714_20251229_20251231_2251496.xml,5,tkt_oid,Kingston,rt_0004,js_5,PK1109969:22
+Guildford,Cromwell Road Bus Station,inbound,FALC_715S_FALCPK110996918715_20250722_-_2114016.xml,1,tkt_oid,Kingston,rt_0000,js_1,PK1109969:18
+Guildford,Cromwell Road Bus Station,inbound,FALC_715S_FALCPK110996918715_20250722_-_2114016.xml,2,tkt_oid,Kingston,rt_0001,js_2,PK1109969:18
+Guildford,Cromwell Road Bus Station,inbound,FALC_715S_FALCPK110996918715_20250722_-_2114016.xml,3,tkt_oid,Kingston,rt_0002,js_3,PK1109969:18
+Guildford,Friary Bus Station,outbound,FALC_715S_FALCPK110996918715_20250722_-_2114016.xml,4,tkt_oid,Kingston,rt_0003,js_4,PK1109969:18
+Guildford,Friary Bus Station,outbound,FALC_715S_FALCPK110996918715_20250722_-_2114016.xml,5,tkt_oid,Kingston,rt_0004,js_5,PK1109969:18
+Guildford,Friary Bus Station,outbound,FALC_715S_FALCPK110996918715_20250722_-_2114016.xml,6,tkt_oid,Kingston,rt_0005,js_6,PK1109969:18
+Guildford,Cromwell Road Bus Station,inbound,FALC_715_FALCPK110996918715_20250722_-_2154921.xml,1,tkt_oid,Kingston,rt_0000,js_1,PK1109969:18
+Guildford,Cromwell Road Bus Station,inbound,FALC_715_FALCPK110996918715_20250722_-_2154921.xml,2,tkt_oid,Kingston,rt_0001,js_2,PK1109969:18
+Guildford,Cromwell Road Bus Station,inbound,FALC_715_FALCPK110996918715_20250722_-_2154921.xml,3,tkt_oid,Kingston,rt_0002,js_3,PK1109969:18
+Guildford,Cromwell Road Bus Station,inbound,FALC_715_FALCPK110996918715_20250722_-_2154921.xml,4,tkt_oid,Kingston,rt_0003,js_4,PK1109969:18
+Guildford,Cromwell Road Bus Station,inbound,FALC_715_FALCPK110996918715_20250722_-_2154921.xml,5,tkt_oid,Kingston,rt_0004,js_5,PK1109969:18
+Guildford,Cromwell Road Bus Station,inbound,FALC_715_FALCPK110996918715_20250722_-_2154921.xml,6,tkt_oid,Kingston,rt_0005,js_6,PK1109969:18
+Guildford,Cromwell Road Bus Station,inbound,FALC_715_FALCPK110996918715_20250722_-_2154921.xml,7,tkt_oid,Kingston,rt_0006,js_7,PK1109969:18
+Guildford,Friary Bus Station,outbound,FALC_715_FALCPK110996918715_20250722_-_2154921.xml,8,tkt_oid,Kingston,rt_0007,js_8,PK1109969:18
+Guildford,Friary Bus Station,outbound,FALC_715_FALCPK110996918715_20250722_-_2154921.xml,9,tkt_oid,Kingston,rt_0008,js_9,PK1109969:18
+Guildford,Friary Bus Station,outbound,FALC_715_FALCPK110996918715_20250722_-_2154921.xml,10,tkt_oid,Kingston,rt_0009,js_10,PK1109969:18
+Guildford,Friary Bus Station,outbound,FALC_715_FALCPK110996918715_20250722_-_2154921.xml,11,tkt_oid,Kingston,rt_00010,js_11,PK1109969:18
+Guildford,Friary Bus Station,outbound,FALC_715_FALCPK110996918715_20250722_-_2154921.xml,12,tkt_oid,Kingston,rt_00011,js_12,PK1109969:18
+Guildford,Friary Bus Station,outbound,FALC_715_FALCPK110996918715_20250722_-_2154921.xml,13,tkt_oid,Kingston,rt_00012,js_13,PK1109969:18
+Guildford,Waitrose,outbound,FALC_715_FALCPK110996918715_20250722_-_2154921.xml,14,tkt_oid,Kingston,rt_00013,js_14,PK1109969:18
+Guildford,Cromwell Road Bus Station,inbound,FALC_715_FALCPK110996918715_20250722_-_2154923.xml,1,tkt_oid,Kingston,rt_0000,js_1,PK1109969:18
+Guildford,Cromwell Road Bus Station,inbound,FALC_715_FALCPK110996918715_20250722_-_2154923.xml,2,tkt_oid,Kingston,rt_0001,js_2,PK1109969:18
+Guildford,Cromwell Road Bus Station,inbound,FALC_715_FALCPK110996918715_20250722_-_2154923.xml,3,tkt_oid,Kingston,rt_0002,js_3,PK1109969:18
+Guildford,Cromwell Road Bus Station,inbound,FALC_715_FALCPK110996918715_20250722_-_2154923.xml,4,tkt_oid,Kingston,rt_0003,js_4,PK1109969:18
+Guildford,Cromwell Road Bus Station,inbound,FALC_715_FALCPK110996918715_20250722_-_2154923.xml,5,tkt_oid,Kingston,rt_0004,js_5,PK1109969:18
+Guildford,Cromwell Road Bus Station,inbound,FALC_715_FALCPK110996918715_20250722_-_2154923.xml,6,tkt_oid,Kingston,rt_0005,js_6,PK1109969:18
+Guildford,Cromwell Road Bus Station,inbound,FALC_715_FALCPK110996918715_20250722_-_2154923.xml,7,tkt_oid,Kingston,rt_0006,js_7,PK1109969:18
+Guildford,Friary Bus Station,outbound,FALC_715_FALCPK110996918715_20250722_-_2154923.xml,8,tkt_oid,Kingston,rt_0007,js_8,PK1109969:18
+Guildford,Friary Bus Station,outbound,FALC_715_FALCPK110996918715_20250722_-_2154923.xml,9,tkt_oid,Kingston,rt_0008,js_9,PK1109969:18
+Guildford,Friary Bus Station,outbound,FALC_715_FALCPK110996918715_20250722_-_2154923.xml,10,tkt_oid,Kingston,rt_0009,js_10,PK1109969:18
+Guildford,Friary Bus Station,outbound,FALC_715_FALCPK110996918715_20250722_-_2154923.xml,11,tkt_oid,Kingston,rt_00010,js_11,PK1109969:18
+Guildford,Friary Bus Station,outbound,FALC_715_FALCPK110996918715_20250722_-_2154923.xml,12,tkt_oid,Kingston,rt_00011,js_12,PK1109969:18
+Guildford,Friary Bus Station,outbound,FALC_715_FALCPK110996918715_20250722_-_2154923.xml,13,tkt_oid,Kingston,rt_00012,js_13,PK1109969:18
+Guildford,Waitrose,outbound,FALC_715_FALCPK110996918715_20250722_-_2154923.xml,14,tkt_oid,Kingston,rt_00013,js_14,PK1109969:18
+Guildford,Friary Bus Station,outbound,FALC_715_FALCPK110996918715_20250722_-_2154923.xml,15,tkt_oid,Kingston,rt_00014,js_15,PK1109969:18
+Guildford,Cromwell Road Bus Station,inbound,FALC_715_FALCPK110996918715_20250901_-_2142666.xml,1,tkt_oid,Kingston,rt_0000,js_1,PK1109969:18
+Guildford,Cromwell Road Bus Station,inbound,FALC_715_FALCPK110996918715_20250901_-_2142666.xml,2,tkt_oid,Kingston,rt_0001,js_2,PK1109969:18
+Guildford,Friary Bus Station,outbound,FALC_715_FALCPK110996918715_20250901_-_2142666.xml,3,tkt_oid,Kingston,rt_0002,js_3,PK1109969:18
+Guildford,Friary Bus Station,outbound,FALC_715_FALCPK110996918715_20250901_-_2142666.xml,4,tkt_oid,Kingston,rt_0003,js_4,PK1109969:18
+Guildford,Cromwell Road Bus Station,inbound,FALC_715_FALCPK110996918715_20250901_-_2142667.xml,1,tkt_oid,Kingston,rt_0000,js_1,PK1109969:18
+Guildford,Cromwell Road Bus Station,inbound,FALC_715_FALCPK110996918715_20250901_-_2142667.xml,2,tkt_oid,Kingston,rt_0001,js_2,PK1109969:18
+Guildford,Friary Bus Station,outbound,FALC_715_FALCPK110996918715_20250901_-_2142667.xml,3,tkt_oid,Kingston,rt_0002,js_3,PK1109969:18
+Guildford,Friary Bus Station,outbound,FALC_715_FALCPK110996918715_20250901_-_2142667.xml,4,tkt_oid,Kingston,rt_0003,js_4,PK1109969:18
+Guildford,Cromwell Road Bus Station,inbound,FALC_715_FALCPK110996918715_20251229_20251231_2251497.xml,1,tkt_oid,Kingston,rt_0000,js_1,PK1109969:18
+Guildford,Cromwell Road Bus Station,inbound,FALC_715_FALCPK110996918715_20251229_20251231_2251497.xml,2,tkt_oid,Kingston,rt_0001,js_2,PK1109969:18
+Guildford,Cromwell Road Bus Station,inbound,FALC_715_FALCPK110996918715_20251229_20251231_2251497.xml,3,tkt_oid,Kingston,rt_0002,js_3,PK1109969:18
+Guildford,Cromwell Road Bus Station,inbound,FALC_715_FALCPK110996918715_20251229_20251231_2251497.xml,4,tkt_oid,Kingston,rt_0003,js_4,PK1109969:18
+Guildford,Cromwell Road Bus Station,inbound,FALC_715_FALCPK110996918715_20251229_20251231_2251497.xml,5,tkt_oid,Kingston,rt_0004,js_5,PK1109969:18
+Guildford,Cromwell Road Bus Station,inbound,FALC_715_FALCPK110996918715_20251229_20251231_2251497.xml,6,tkt_oid,Kingston,rt_0005,js_6,PK1109969:18
+Guildford,Cromwell Road Bus Station,inbound,FALC_715_FALCPK110996918715_20251229_20251231_2251497.xml,7,tkt_oid,Kingston,rt_0006,js_7,PK1109969:18
+Guildford,Friary Bus Station,outbound,FALC_715_FALCPK110996918715_20251229_20251231_2251497.xml,8,tkt_oid,Kingston,rt_0007,js_8,PK1109969:18
+Guildford,Friary Bus Station,outbound,FALC_715_FALCPK110996918715_20251229_20251231_2251497.xml,9,tkt_oid,Kingston,rt_0008,js_9,PK1109969:18
+Guildford,Friary Bus Station,outbound,FALC_715_FALCPK110996918715_20251229_20251231_2251497.xml,10,tkt_oid,Kingston,rt_0009,js_10,PK1109969:18
+Guildford,Friary Bus Station,outbound,FALC_715_FALCPK110996918715_20251229_20251231_2251497.xml,11,tkt_oid,Kingston,rt_00010,js_11,PK1109969:18
+Guildford,Friary Bus Station,outbound,FALC_715_FALCPK110996918715_20251229_20251231_2251497.xml,12,tkt_oid,Kingston,rt_00011,js_12,PK1109969:18
+Guildford,Friary Bus Station,outbound,FALC_715_FALCPK110996918715_20251229_20251231_2251497.xml,13,tkt_oid,Kingston,rt_00012,js_13,PK1109969:18
+Guildford,Waitrose,outbound,FALC_715_FALCPK110996918715_20251229_20251231_2251497.xml,14,tkt_oid,Kingston,rt_00013,js_14,PK1109969:18
+Guildford,Friary Bus Station,outbound,FALC_715_FALCPK110996918715_20251229_20251231_2251497.xml,15,tkt_oid,Kingston,rt_00014,js_15,PK1109969:18
+Esher High School,Fleetside,inbound,FALC_814_FALCPK110996919814_20250903_-_2142650.xml,1,tkt_oid,West Molesey,rt_0000,js_1,PK1109969:19
+Esher High School,Esher High School,outbound,FALC_814_FALCPK110996919814_20250903_-_2142650.xml,2,tkt_oid,West Molesey,rt_0001,js_2,PK1109969:19
+Barnsbury Estate,Woking Railway Station stop 6,outbound,FALC_81_FALCPK11099692881_20250830_-_2138865.xml,1,tkt_oid,Woking,rt_0000,js_1,PK1109969:28
+Barnsbury Estate,Woking Railway Station stop 6,outbound,FALC_81_FALCPK11099692881_20250830_-_2138865.xml,2,tkt_oid,Woking,rt_0001,js_2,PK1109969:28
+Barnsbury Estate,Woking Railway Station stop 6,outbound,FALC_81_FALCPK11099692881_20250830_-_2138865.xml,3,tkt_oid,Woking,rt_0002,js_3,PK1109969:28
+Barnsbury Estate,Woking Railway Station stop 6,outbound,FALC_81_FALCPK11099692881_20250830_-_2138981.xml,1,tkt_oid,Woking,rt_0000,js_1,PK1109969:28
+Barnsbury Estate,Woking Railway Station stop 6,outbound,FALC_81_FALCPK11099692881_20251229_20251231_2251498.xml,1,tkt_oid,Woking,rt_0000,js_1,PK1109969:28
+Worcester Park,Clock Tower Epsom,clockwise,FALC_E16_FALCPK110996910E16_20250901_-_2158166.xml,1,tkt_oid,Clock Tower,rt_0000,js_1,PK1109969:10
+Worcester Park,Clock Tower Epsom,clockwise,FALC_E16_FALCPK110996910E16_20250901_-_2158166.xml,2,tkt_oid,Clock Tower,rt_0001,js_2,PK1109969:10
+Worcester Park,Clock Tower Epsom,clockwise,FALC_E16_FALCPK110996910E16_20250901_-_2158166.xml,3,tkt_oid,Clock Tower,rt_0002,js_3,PK1109969:10
+Worcester Park,Clock Tower Epsom,clockwise,FALC_E16_FALCPK110996910E16_20250901_-_2158166.xml,4,tkt_oid,Clock Tower,rt_0003,js_4,PK1109969:10
+Worcester Park,Clock Tower Epsom,antiClockwise,FALC_E16_FALCPK110996910E16_20250901_-_2158166.xml,5,tkt_oid,Clock Tower,rt_0004,js_5,PK1109969:10
+Worcester Park,Clock Tower Epsom,antiClockwise,FALC_E16_FALCPK110996910E16_20250901_-_2158166.xml,6,tkt_oid,Clock Tower,rt_0005,js_6,PK1109969:10
+Worcester Park,Clock Tower Epsom,clockwise,FALC_E16_FALCPK110996910E16_20250901_-_2158167.xml,1,tkt_oid,Clock Tower,rt_0000,js_1,PK1109969:10
+Worcester Park,Clock Tower Epsom,clockwise,FALC_E16_FALCPK110996910E16_20250901_-_2158167.xml,2,tkt_oid,Clock Tower,rt_0001,js_2,PK1109969:10
+Worcester Park,Clock Tower Epsom,clockwise,FALC_E16_FALCPK110996910E16_20250901_-_2158167.xml,3,tkt_oid,Clock Tower,rt_0002,js_3,PK1109969:10
+Worcester Park,Clock Tower Epsom,antiClockwise,FALC_E16_FALCPK110996910E16_20250901_-_2158167.xml,4,tkt_oid,Clock Tower,rt_0003,js_4,PK1109969:10
+Worcester Park,Clock Tower Epsom,antiClockwise,FALC_E16_FALCPK110996910E16_20250901_-_2158167.xml,5,tkt_oid,Clock Tower,rt_0004,js_5,PK1109969:10
+Worcester Park,Clock Tower Epsom,clockwise,FALC_E16_FALCPK110996910E16_20251229_20251231_2251499.xml,1,tkt_oid,Clock Tower,rt_0000,js_1,PK1109969:10
+Worcester Park,Clock Tower Epsom,clockwise,FALC_E16_FALCPK110996910E16_20251229_20251231_2251499.xml,2,tkt_oid,Clock Tower,rt_0001,js_2,PK1109969:10
+Worcester Park,Clock Tower Epsom,clockwise,FALC_E16_FALCPK110996910E16_20251229_20251231_2251499.xml,3,tkt_oid,Clock Tower,rt_0002,js_3,PK1109969:10
+Worcester Park,Clock Tower Epsom,antiClockwise,FALC_E16_FALCPK110996910E16_20251229_20251231_2251499.xml,4,tkt_oid,Clock Tower,rt_0003,js_4,PK1109969:10
+Worcester Park,Clock Tower Epsom,antiClockwise,FALC_E16_FALCPK110996910E16_20251229_20251231_2251499.xml,5,tkt_oid,Clock Tower,rt_0004,js_5,PK1109969:10
+Watersedge,Harding Road,inbound,FALC_E5_FALCPK11099699E5_20250901_-_2158164.xml,1,tkt_oid,Langley Vale,rt_0000,js_1,PK1109969:9
+Watersedge,Harding Road,inbound,FALC_E5_FALCPK11099699E5_20250901_-_2158164.xml,2,tkt_oid,Langley Vale,rt_0001,js_2,PK1109969:9
+Watersedge,Clock Tower Epsom,inbound,FALC_E5_FALCPK11099699E5_20250901_-_2158164.xml,3,tkt_oid,Langley Vale,rt_0002,js_3,PK1109969:9
+Watersedge,Clock Tower Epsom,inbound,FALC_E5_FALCPK11099699E5_20250901_-_2158164.xml,4,tkt_oid,Langley Vale,rt_0003,js_4,PK1109969:9
+Watersedge,Waterloo Road,inbound,FALC_E5_FALCPK11099699E5_20250901_-_2158164.xml,5,tkt_oid,Langley Vale,rt_0004,js_5,PK1109969:9
+Watersedge,Harding Road,inbound,FALC_E5_FALCPK11099699E5_20250901_-_2158164.xml,6,tkt_oid,Langley Vale,rt_0005,js_6,PK1109969:9
+Watersedge,Hogsmill Way,outbound,FALC_E5_FALCPK11099699E5_20250901_-_2158164.xml,7,tkt_oid,Langley Vale,rt_0006,js_7,PK1109969:9
+Watersedge,Hogsmill Way,outbound,FALC_E5_FALCPK11099699E5_20250901_-_2158164.xml,8,tkt_oid,Langley Vale,rt_0007,js_8,PK1109969:9
+Watersedge,Hogsmill Way,outbound,FALC_E5_FALCPK11099699E5_20250901_-_2158164.xml,9,tkt_oid,Langley Vale,rt_0008,js_9,PK1109969:9
+Watersedge,Hogsmill Way,outbound,FALC_E5_FALCPK11099699E5_20250901_-_2158164.xml,10,tkt_oid,Langley Vale,rt_0009,js_10,PK1109969:9
+Watersedge,Clock Tower Epsom,outbound,FALC_E5_FALCPK11099699E5_20250901_-_2158164.xml,11,tkt_oid,Langley Vale,rt_00010,js_11,PK1109969:9
+Watersedge,Hogsmill Way,outbound,FALC_E5_FALCPK11099699E5_20250901_-_2158164.xml,12,tkt_oid,Langley Vale,rt_00011,js_12,PK1109969:9
+Watersedge,Clock Tower Epsom,outbound,FALC_E5_FALCPK11099699E5_20250901_-_2158164.xml,13,tkt_oid,Langley Vale,rt_00012,js_13,PK1109969:9
+Watersedge,Harding Road,inbound,FALC_E5_FALCPK11099699E5_20250901_-_2158165.xml,1,tkt_oid,Langley Vale,rt_0000,js_1,PK1109969:9
+Watersedge,Harding Road,inbound,FALC_E5_FALCPK11099699E5_20250901_-_2158165.xml,2,tkt_oid,Langley Vale,rt_0001,js_2,PK1109969:9
+Watersedge,Clock Tower Epsom,inbound,FALC_E5_FALCPK11099699E5_20250901_-_2158165.xml,3,tkt_oid,Langley Vale,rt_0002,js_3,PK1109969:9
+Watersedge,Harding Road,inbound,FALC_E5_FALCPK11099699E5_20250901_-_2158165.xml,4,tkt_oid,Langley Vale,rt_0003,js_4,PK1109969:9
+Watersedge,Hogsmill Way,outbound,FALC_E5_FALCPK11099699E5_20250901_-_2158165.xml,5,tkt_oid,Langley Vale,rt_0004,js_5,PK1109969:9
+Watersedge,Hogsmill Way,outbound,FALC_E5_FALCPK11099699E5_20250901_-_2158165.xml,6,tkt_oid,Langley Vale,rt_0005,js_6,PK1109969:9
+Watersedge,Hogsmill Way,outbound,FALC_E5_FALCPK11099699E5_20250901_-_2158165.xml,7,tkt_oid,Langley Vale,rt_0006,js_7,PK1109969:9
+Watersedge,Clock Tower Epsom,outbound,FALC_E5_FALCPK11099699E5_20250901_-_2158165.xml,8,tkt_oid,Langley Vale,rt_0007,js_8,PK1109969:9
+Watersedge,Hogsmill Way,outbound,FALC_E5_FALCPK11099699E5_20250901_-_2158165.xml,9,tkt_oid,Langley Vale,rt_0008,js_9,PK1109969:9
+Watersedge,Clock Tower Epsom,outbound,FALC_E5_FALCPK11099699E5_20250901_-_2158165.xml,10,tkt_oid,Langley Vale,rt_0009,js_10,PK1109969:9
+Watersedge,Harding Road,inbound,FALC_E5_FALCPK11099699E5_20251229_20251231_2251500.xml,1,tkt_oid,Langley Vale,rt_0000,js_1,PK1109969:9
+Watersedge,Harding Road,inbound,FALC_E5_FALCPK11099699E5_20251229_20251231_2251500.xml,2,tkt_oid,Langley Vale,rt_0001,js_2,PK1109969:9
+Watersedge,Clock Tower Epsom,inbound,FALC_E5_FALCPK11099699E5_20251229_20251231_2251500.xml,3,tkt_oid,Langley Vale,rt_0002,js_3,PK1109969:9
+Watersedge,Harding Road,inbound,FALC_E5_FALCPK11099699E5_20251229_20251231_2251500.xml,4,tkt_oid,Langley Vale,rt_0003,js_4,PK1109969:9
+Watersedge,Hogsmill Way,outbound,FALC_E5_FALCPK11099699E5_20251229_20251231_2251500.xml,5,tkt_oid,Langley Vale,rt_0004,js_5,PK1109969:9
+Watersedge,Hogsmill Way,outbound,FALC_E5_FALCPK11099699E5_20251229_20251231_2251500.xml,6,tkt_oid,Langley Vale,rt_0005,js_6,PK1109969:9
+Watersedge,Hogsmill Way,outbound,FALC_E5_FALCPK11099699E5_20251229_20251231_2251500.xml,7,tkt_oid,Langley Vale,rt_0006,js_7,PK1109969:9
+Watersedge,Clock Tower Epsom,outbound,FALC_E5_FALCPK11099699E5_20251229_20251231_2251500.xml,8,tkt_oid,Langley Vale,rt_0007,js_8,PK1109969:9
+Watersedge,Hogsmill Way,outbound,FALC_E5_FALCPK11099699E5_20251229_20251231_2251500.xml,9,tkt_oid,Langley Vale,rt_0008,js_9,PK1109969:9
+Watersedge,Clock Tower Epsom,outbound,FALC_E5_FALCPK11099699E5_20251229_20251231_2251500.xml,10,tkt_oid,Langley Vale,rt_0009,js_10,PK1109969:9
