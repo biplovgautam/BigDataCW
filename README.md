@@ -1,7 +1,7 @@
 ## ST5011CEM Big Data Programming Project CW
 ### CourseWork Details
 - [Assignment (PDF)](ST5011CEM_CW.pdf)
-- Module Leader: **Siddhartha Neupane**
+- Module Leader: **Mr. Siddhartha Neupane**
 
 ### Status
  

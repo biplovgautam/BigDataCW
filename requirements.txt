@@ -1,0 +1,9 @@
+streamlit
+pandas
+pydeck
+pyarrow
+scikit-learn
+matplotlib
+seaborn
+pyspark
+dill
