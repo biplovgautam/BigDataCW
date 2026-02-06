@@ -1,0 +1,1088 @@
+LineRef,OperatorName,OperatorRef,PublishedLineName,SituationNumber,VehicleMode
+9,Squarepeg,YSQU,9,2b9e1d8f-b0ee-43a7-8ca5-7334d6fc4587,bus
+579,FIRST WEST YORKSHIRE LTD,FHUD,579,75e92a90-d4f1-4124-9cf4-633abacf8b81,bus
+586,FIRST WEST YORKSHIRE LTD,FHUD,586,75e92a90-d4f1-4124-9cf4-633abacf8b81,bus
+587,Team Pennine,TPEN,587,75e92a90-d4f1-4124-9cf4-633abacf8b81,bus
+590,FIRST WEST YORKSHIRE LTD,FHUD,590,75e92a90-d4f1-4124-9cf4-633abacf8b81,bus
+591,FIRST WEST YORKSHIRE LTD,FHUD,591,75e92a90-d4f1-4124-9cf4-633abacf8b81,bus
+592,FIRST WEST YORKSHIRE LTD,FHUD,592,75e92a90-d4f1-4124-9cf4-633abacf8b81,bus
+43,First Bristol Limited,FBRI,43,ba174836-2698-4f06-8f22-e6c90aca9a7d,bus
+1,First Bristol Limited,FBRI,1,8e8d2259-4d28-490b-9785-c08b0fd034bd,bus
+2,First Bristol Limited,FBRI,2,8e8d2259-4d28-490b-9785-c08b0fd034bd,bus
+2a,First Bristol Limited,FBRI,2a,8e8d2259-4d28-490b-9785-c08b0fd034bd,bus
+39,First Bristol Limited,FBRI,39,8e8d2259-4d28-490b-9785-c08b0fd034bd,bus
+72,First Bristol Limited,FBRI,72,8e8d2259-4d28-490b-9785-c08b0fd034bd,bus
+172,First Bristol Limited,FBRI,172,8e8d2259-4d28-490b-9785-c08b0fd034bd,bus
+349,First Bristol Limited,FBRI,349,8e8d2259-4d28-490b-9785-c08b0fd034bd,bus
+374,First Bristol Limited,FBRI,374,8e8d2259-4d28-490b-9785-c08b0fd034bd,bus
+375,First Bristol Limited,FBRI,375,8e8d2259-4d28-490b-9785-c08b0fd034bd,bus
+376,First Bristol Limited,FBRI,376,8e8d2259-4d28-490b-9785-c08b0fd034bd,bus
+376a,First Bristol Limited,FBRI,376a,8e8d2259-4d28-490b-9785-c08b0fd034bd,bus
+522,First Bristol Limited,FBRI,522,8e8d2259-4d28-490b-9785-c08b0fd034bd,bus
+P1,The Big Lemon,LEMB,P1,8e8d2259-4d28-490b-9785-c08b0fd034bd,bus
+X39,First Bristol Limited,FBRI,X39,8e8d2259-4d28-490b-9785-c08b0fd034bd,bus
+71,Stagecoach,SCGL,71,8e8d2259-4d28-490b-9785-c08b0fd034bd,bus
+11,Bee Network,BNSM,11,da0d2e77-edc7-4b4c-8e54-2552c5bdd5ee,bus
+309,Bee Network,BNDB,309,da0d2e77-edc7-4b4c-8e54-2552c5bdd5ee,bus
+310,Bee Network,BNDB,310,da0d2e77-edc7-4b4c-8e54-2552c5bdd5ee,bus
+312,Bee Network,BNSM,312,da0d2e77-edc7-4b4c-8e54-2552c5bdd5ee,bus
+313,Bee Network,BNML,313,da0d2e77-edc7-4b4c-8e54-2552c5bdd5ee,bus
+368,Bee Network,BNML,368,da0d2e77-edc7-4b4c-8e54-2552c5bdd5ee,bus
+374,Bee Network,BNSM,374,da0d2e77-edc7-4b4c-8e54-2552c5bdd5ee,bus
+374,Bee Network,BNML,374,da0d2e77-edc7-4b4c-8e54-2552c5bdd5ee,bus
+813,Bee Network,BNDB,813,da0d2e77-edc7-4b4c-8e54-2552c5bdd5ee,bus
+852,Bee Network,BNML,852,da0d2e77-edc7-4b4c-8e54-2552c5bdd5ee,bus
+852,Bee Network,BNML,852,da0d2e77-edc7-4b4c-8e54-2552c5bdd5ee,bus
+863,Bee Network,BNML,863,da0d2e77-edc7-4b4c-8e54-2552c5bdd5ee,bus
+874,Bee Network,BNML,874,da0d2e77-edc7-4b4c-8e54-2552c5bdd5ee,bus
+877,Bee Network,BNML,877,da0d2e77-edc7-4b4c-8e54-2552c5bdd5ee,bus
+City_Tour,Bath Bus Company,BBCL,City_Tour,526571b9-9ead-4d5a-a7f0-511c879be31e,bus
+1,First Bristol Limited,FBRI,1,31e19fef-b34f-4da4-b59e-fd9a3579a261,bus
+73,First South Yorkshire,FSYO,73,ab3e67f3-fd60-41e4-b1e2-54464fecfc8f,bus
+95,First South Yorkshire,FSYO,95,ab3e67f3-fd60-41e4-b1e2-54464fecfc8f,bus
+95s,First South Yorkshire,FSYO,95s,ab3e67f3-fd60-41e4-b1e2-54464fecfc8f,bus
+136,Stagecoach,SYRK,136,ab3e67f3-fd60-41e4-b1e2-54464fecfc8f,bus
+137,Stagecoach,SYRK,137,ab3e67f3-fd60-41e4-b1e2-54464fecfc8f,bus
+138,Stagecoach,SYRK,138,ab3e67f3-fd60-41e4-b1e2-54464fecfc8f,bus
+X3,First South Yorkshire,FSYO,X3,ab3e67f3-fd60-41e4-b1e2-54464fecfc8f,bus
+39,First Bristol Limited,FBRI,39,27af5646-f0ca-41cb-bdfd-228a7146bb88,bus
+716,CT Coaches,CTCO,716,27af5646-f0ca-41cb-bdfd-228a7146bb88,bus
+A4,Bath Bus Company,BBCL,A4,27af5646-f0ca-41cb-bdfd-228a7146bb88,bus
+X39,First Bristol Limited,FBRI,X39,27af5646-f0ca-41cb-bdfd-228a7146bb88,bus
+55,First Leeds,FLDS,55,f1977790-376a-4c36-9e0d-f0e64a9e0866,bus
+55C,First Leeds,FLDS,55C,f1977790-376a-4c36-9e0d-f0e64a9e0866,bus
+65,First Leeds,FLDS,65,f1977790-376a-4c36-9e0d-f0e64a9e0866,bus
+74,First Leeds,FLDS,74,f1977790-376a-4c36-9e0d-f0e64a9e0866,bus
+75,First Leeds,FLDS,75,f1977790-376a-4c36-9e0d-f0e64a9e0866,bus
+229,Arriva Yorkshire,WRAY,229,f1977790-376a-4c36-9e0d-f0e64a9e0866,bus
+254,Arriva Yorkshire,WRAY,254,f1977790-376a-4c36-9e0d-f0e64a9e0866,bus
+255,Arriva Yorkshire,WRAY,255,f1977790-376a-4c36-9e0d-f0e64a9e0866,bus
+18,First South Yorkshire,FSYO,18,702ddd21-1ca6-4c49-bc3c-6c6f1c60fdfd,bus
+31,T M Travel,TMTL,31,702ddd21-1ca6-4c49-bc3c-6c6f1c60fdfd,bus
+97,First South Yorkshire,FSYO,97,702ddd21-1ca6-4c49-bc3c-6c6f1c60fdfd,bus
+98,First South Yorkshire,FSYO,98,702ddd21-1ca6-4c49-bc3c-6c6f1c60fdfd,bus
+18,First South Yorkshire,FSYO,18,702ddd21-1ca6-4c49-bc3c-6c6f1c60fdfd,bus
+252,T M Travel,TMTL,252,702ddd21-1ca6-4c49-bc3c-6c6f1c60fdfd,bus
+73,First South Yorkshire,FSYO,73,702ddd21-1ca6-4c49-bc3c-6c6f1c60fdfd,bus
+95,First South Yorkshire,FSYO,95,702ddd21-1ca6-4c49-bc3c-6c6f1c60fdfd,bus
+137,Stagecoach,SYRK,137,702ddd21-1ca6-4c49-bc3c-6c6f1c60fdfd,bus
+138,Stagecoach,SYRK,138,702ddd21-1ca6-4c49-bc3c-6c6f1c60fdfd,bus
+X3,First South Yorkshire,FSYO,X3,702ddd21-1ca6-4c49-bc3c-6c6f1c60fdfd,bus
+27a,Stagecoach,SYRK,27a,702ddd21-1ca6-4c49-bc3c-6c6f1c60fdfd,bus
+28,Stagecoach,SYRK,28,702ddd21-1ca6-4c49-bc3c-6c6f1c60fdfd,bus
+32,Stagecoach,SYRK,32,702ddd21-1ca6-4c49-bc3c-6c6f1c60fdfd,bus
+86,Stagecoach,SYRK,86,702ddd21-1ca6-4c49-bc3c-6c6f1c60fdfd,bus
+2,Stagecoach,SYRK,2,702ddd21-1ca6-4c49-bc3c-6c6f1c60fdfd,bus
+Y8,The Big Lemon,LEMB,Y8,6de2b8a5-19fe-4850-865e-508587aadc46,bus
+16,First Leeds,FLDS,16,de178bce-11a5-4a61-9897-5360b40c0e37,bus
+16A,First Leeds,FLDS,16A,de178bce-11a5-4a61-9897-5360b40c0e37,bus
+72,First Bradford,FBRA,72,de178bce-11a5-4a61-9897-5360b40c0e37,bus
+80,Squarepeg,YSQU,80,de178bce-11a5-4a61-9897-5360b40c0e37,bus
+91,First Leeds,FLDS,91,de178bce-11a5-4a61-9897-5360b40c0e37,bus
+205,TLC,TLCT,205,de178bce-11a5-4a61-9897-5360b40c0e37,bus
+508,FIRST WEST YORKSHIRE LTD,FHUD,508,de178bce-11a5-4a61-9897-5360b40c0e37,bus
+X6,First Bradford,FBRA,X6,de178bce-11a5-4a61-9897-5360b40c0e37,bus
+X11,First Bradford,FBRA,X11,de178bce-11a5-4a61-9897-5360b40c0e37,bus
+46,Arriva Merseyside,AMSY,46,dcc63451-d2c0-412e-8d23-d2970838300b,bus
+46B,Arriva Merseyside,AMSY,46B,dcc63451-d2c0-412e-8d23-d2970838300b,bus
+A4,Bath Bus Company,BBCL,A4,a0220993-a170-40ba-b081-3087e2bf92fd,bus
+X39,First Bristol Limited,FBRI,X39,a0220993-a170-40ba-b081-3087e2bf92fd,bus
+343,Team Pennine,TPEN,343,7981e4c2-9c35-44c7-9424-314a39f618c0,bus
+90,Bee Network,BNSM,90,baf058ed-617e-4281-9206-38211625277f,bus
+94,Bee Network,BNSM,94,baf058ed-617e-4281-9206-38211625277f,bus
+66,Bee Network,BNDB,66,baf058ed-617e-4281-9206-38211625277f,bus
+Y2C,VIA Transportation,VITR,Y2C,e2c38f8d-c4c4-4143-bc45-e496e0894096,bus
+140,Arriva Yorkshire,WRAY,140,5771e84c-9257-4006-b2fd-b80b7e0085b0,bus
+141,Arriva Yorkshire,WRAY,141,5771e84c-9257-4006-b2fd-b80b7e0085b0,bus
+168,Arriva Yorkshire,WRAY,168,5771e84c-9257-4006-b2fd-b80b7e0085b0,bus
+918,Eurocoaches (Bristol),EUTX,918,da4b5a73-60c4-4d94-9993-b5dd0e59df68,bus
+CS7,Taylors Travel,TYSW,CS7,da4b5a73-60c4-4d94-9993-b5dd0e59df68,bus
+T1,First Bristol Limited,FBRI,T1,da4b5a73-60c4-4d94-9993-b5dd0e59df68,bus
+m2,First Bristol Limited,FBRI,m2,862b4d56-cf1f-4561-bc8a-5fead0c2b9ae,bus
+3,Arriva Merseyside,AMSY,3,8880cfda-f194-433a-b9ec-3d50d023ae12,bus
+38,Arriva Merseyside,AMSY,38,d37f4283-a9bc-4a05-b3be-b1b0ae2d7246,bus
+38A,Arriva Merseyside,AMSY,38A,d37f4283-a9bc-4a05-b3be-b1b0ae2d7246,bus
+86,Go Cornwall Bus,TFCN,86,fa01f6e4-1c4c-4b89-bac9-c2355fe82810,bus
+86,Go Cornwall Bus,TFCN,86,fa01f6e4-1c4c-4b89-bac9-c2355fe82810,bus
+87,First South West,FCWL,87,fa01f6e4-1c4c-4b89-bac9-c2355fe82810,bus
+87,First South West,FCWL,87,fa01f6e4-1c4c-4b89-bac9-c2355fe82810,bus
+88,Go Cornwall Bus,TFCN,88,fa01f6e4-1c4c-4b89-bac9-c2355fe82810,bus
+93,Go Cornwall Bus,TFCN,93,fa01f6e4-1c4c-4b89-bac9-c2355fe82810,bus
+93E,Go Cornwall Bus,TFCN,93E,fa01f6e4-1c4c-4b89-bac9-c2355fe82810,bus
+277,Go Cornwall Bus,TFCN,277,fa01f6e4-1c4c-4b89-bac9-c2355fe82810,bus
+SA3,Stagecoach,SDVN,SA3,fa01f6e4-1c4c-4b89-bac9-c2355fe82810,bus
+59,Go Cornwall Bus,TFCN,59,fa01f6e4-1c4c-4b89-bac9-c2355fe82810,bus
+254,Arriva Yorkshire,WRAY,254,289217e6-6830-4718-97f9-59621a5064f2,bus
+360,Team Pennine,TPEN,360,289217e6-6830-4718-97f9-59621a5064f2,bus
+363,"First Halifax, Calder Va",FHUD,363,289217e6-6830-4718-97f9-59621a5064f2,bus
+549,"First Halifax, Calder Va",FHUD,549,289217e6-6830-4718-97f9-59621a5064f2,bus
+B10,First West Yorkshire Ltd,FWYO,B10,289217e6-6830-4718-97f9-59621a5064f2,bus
+X63,"First Halifax, Calder Va",FHUD,X63,289217e6-6830-4718-97f9-59621a5064f2,bus
+384,Stotts Coaches,ESTS,384,289217e6-6830-4718-97f9-59621a5064f2,bus
+385,Stotts Coaches,ESTS,385,289217e6-6830-4718-97f9-59621a5064f2,bus
+PR1,First Leeds,FLDS,PR1,f258b9b9-0c10-4e73-b4f9-830781431919,bus
+48,Go Cornwall Bus,TFCN,48,a024f054-d739-479f-835e-92b39fed017a,bus
+49,Go Cornwall Bus,TFCN,49,a024f054-d739-479f-835e-92b39fed017a,bus
+49A,Go Cornwall Bus,TFCN,49A,a024f054-d739-479f-835e-92b39fed017a,bus
+49S,Go Cornwall Bus,TFCN,49S,a024f054-d739-479f-835e-92b39fed017a,bus
+310,Arriva Merseyside,AMSY,310,7ca298fa-1fab-4b05-bf29-03b8e0a5a1ec,bus
+6,Stagecoach,SYRK,6,1996f1de-5ce2-41aa-848b-9e20023b7b96,bus
+10,Stagecoach,SYRK,10,1996f1de-5ce2-41aa-848b-9e20023b7b96,bus
+30,T M Travel,TMTL,30,1996f1de-5ce2-41aa-848b-9e20023b7b96,bus
+51,First South Yorkshire,FSYO,51,1996f1de-5ce2-41aa-848b-9e20023b7b96,bus
+51,First South Yorkshire,FSYO,51,1996f1de-5ce2-41aa-848b-9e20023b7b96,bus
+52,Stagecoach,SYRK,52,1996f1de-5ce2-41aa-848b-9e20023b7b96,bus
+52,Stagecoach,SYRK,52,1996f1de-5ce2-41aa-848b-9e20023b7b96,bus
+52a,First South Yorkshire,FSYO,52a,1996f1de-5ce2-41aa-848b-9e20023b7b96,bus
+95,First South Yorkshire,FSYO,95,1996f1de-5ce2-41aa-848b-9e20023b7b96,bus
+120,First South Yorkshire,FSYO,120,1996f1de-5ce2-41aa-848b-9e20023b7b96,bus
+120,Stagecoach,SYRK,120,1996f1de-5ce2-41aa-848b-9e20023b7b96,bus
+120k,First South Yorkshire,FSYO,120k,1996f1de-5ce2-41aa-848b-9e20023b7b96,bus
+181,South Pennine,SPCT,181,1996f1de-5ce2-41aa-848b-9e20023b7b96,bus
+257,Andrews Coaches of Tides,ANTR,257,1996f1de-5ce2-41aa-848b-9e20023b7b96,bus
+257a,Andrews Coaches of Tides,ANTR,257a,1996f1de-5ce2-41aa-848b-9e20023b7b96,bus
+271,High Peak,HIPK,271,1996f1de-5ce2-41aa-848b-9e20023b7b96,bus
+271,High Peak,HIPK,271,1996f1de-5ce2-41aa-848b-9e20023b7b96,bus
+X30,TM Travel,TMTL,X30,1996f1de-5ce2-41aa-848b-9e20023b7b96,bus
+756,Bee Network,BNML,756,ffc57dab-6102-405c-a631-7d74ae76a68f,bus
+789,Bee Network,BNDB,789,ffc57dab-6102-405c-a631-7d74ae76a68f,bus
+795,Bee Network,BNDB,795,ffc57dab-6102-405c-a631-7d74ae76a68f,bus
+798,Bee Network,BNML,798,ffc57dab-6102-405c-a631-7d74ae76a68f,bus
+799,Bee Network,BNML,799,ffc57dab-6102-405c-a631-7d74ae76a68f,bus
+255,Bee Network,BNML,255,ffc57dab-6102-405c-a631-7d74ae76a68f,bus
+384,First South Yorkshire,FSYO,384,85868339-416f-4cb3-b348-2ab00f76b9bf,bus
+384a,First South Yorkshire,FSYO,384a,85868339-416f-4cb3-b348-2ab00f76b9bf,bus
+387,First South Yorkshire,FSYO,387,85868339-416f-4cb3-b348-2ab00f76b9bf,bus
+387a,First South Yorkshire,FSYO,387a,85868339-416f-4cb3-b348-2ab00f76b9bf,bus
+17,Bee Network,BNSM,17,708b59e8-a286-4038-890e-fbaf17ab5aeb,bus
+18,Bee Network,BNSM,18,708b59e8-a286-4038-890e-fbaf17ab5aeb,bus
+56,Bee Network,BNSM,56,708b59e8-a286-4038-890e-fbaf17ab5aeb,bus
+81,Bee Network,BNSM,81,708b59e8-a286-4038-890e-fbaf17ab5aeb,bus
+112,Bee Network,BNSM,112,708b59e8-a286-4038-890e-fbaf17ab5aeb,bus
+114,Bee Network,BNSM,114,708b59e8-a286-4038-890e-fbaf17ab5aeb,bus
+117,Bee Network,BNSM,117,708b59e8-a286-4038-890e-fbaf17ab5aeb,bus
+118,Bee Network,BNSM,118,708b59e8-a286-4038-890e-fbaf17ab5aeb,bus
+119,Bee Network,BNSM,119,708b59e8-a286-4038-890e-fbaf17ab5aeb,bus
+163,Bee Network,BNGN,163,708b59e8-a286-4038-890e-fbaf17ab5aeb,bus
+41,First Bristol Limited,FBRI,41,59c2ae66-08ce-47a3-bdee-83212068e6d5,bus
+41,Coachstyle,COAC,41,59c2ae66-08ce-47a3-bdee-83212068e6d5,bus
+620,Stagecoach,SCGL,620,59c2ae66-08ce-47a3-bdee-83212068e6d5,bus
+620,Stagecoach,SCGL,620,59c2ae66-08ce-47a3-bdee-83212068e6d5,bus
+C62,Swindon's Bus Company,TDTR,C62,59c2ae66-08ce-47a3-bdee-83212068e6d5,bus
+KLB8_Chipping_Sodbury_and_Yate,Taylors Travel,TYSW,KLB8_Chipping_Sodbury_and_Yate,59c2ae66-08ce-47a3-bdee-83212068e6d5,bus
+SB6,First Bristol Limited,FBRI,SB6,59c2ae66-08ce-47a3-bdee-83212068e6d5,bus
+Y6,First Bristol Limited,FBRI,Y6,59c2ae66-08ce-47a3-bdee-83212068e6d5,bus
+495,Go Cornwall Bus,TFCN,495,27c26713-06f9-40fd-b9e8-a5f6e466719d,bus
+495,Go Cornwall Bus,TFCN,495,27c26713-06f9-40fd-b9e8-a5f6e466719d,bus
+15,First Leeds,FLDS,15,a58dd0c1-3f45-4fd2-859b-6a9a04d7becd,bus
+80,Squarepeg,YSQU,80,a58dd0c1-3f45-4fd2-859b-6a9a04d7becd,bus
+4,First Leeds,FLDS,4,a58dd0c1-3f45-4fd2-859b-6a9a04d7becd,bus
+4F,First Leeds,FLDS,4F,a58dd0c1-3f45-4fd2-859b-6a9a04d7becd,bus
+24,First Bristol Limited,FBRI,24,5b3c1e9d-fefd-40a7-88ee-f82173449727,bus
+46,First Bristol Limited,FBRI,46,5b3c1e9d-fefd-40a7-88ee-f82173449727,bus
+47,First Bristol Limited,FBRI,47,5b3c1e9d-fefd-40a7-88ee-f82173449727,bus
+47x,First Bristol Limited,FBRI,47x,5b3c1e9d-fefd-40a7-88ee-f82173449727,bus
+48,First Bristol Limited,FBRI,48,5b3c1e9d-fefd-40a7-88ee-f82173449727,bus
+48x,First Bristol Limited,FBRI,48x,5b3c1e9d-fefd-40a7-88ee-f82173449727,bus
+49,First Bristol Limited,FBRI,49,5b3c1e9d-fefd-40a7-88ee-f82173449727,bus
+49x,First Bristol Limited,FBRI,49x,5b3c1e9d-fefd-40a7-88ee-f82173449727,bus
+50,First Bristol Limited,FBRI,50,5b3c1e9d-fefd-40a7-88ee-f82173449727,bus
+406,Bee Network,BNFM,406,555a5cd0-3710-48c1-ab6c-a6efe11cf0cb,bus
+434,Bee Network,BNFM,434,555a5cd0-3710-48c1-ab6c-a6efe11cf0cb,bus
+8,First Bristol Limited,FBRI,8,bcf2b399-d7e9-4f7e-8f7e-115d1549933c,bus
+9,Stagecoach,SCGL,9,bcf2b399-d7e9-4f7e-8f7e-115d1549933c,bus
+72,First Bristol Limited,FBRI,72,bcf2b399-d7e9-4f7e-8f7e-115d1549933c,bus
+376,First Bristol Limited,FBRI,376,bcf2b399-d7e9-4f7e-8f7e-115d1549933c,bus
+SB7,First Bristol Limited,FBRI,SB7,bcf2b399-d7e9-4f7e-8f7e-115d1549933c,bus
+94,Bee Network,BNSM,94,b576aae6-c52f-4d6a-bfb3-ce03cbc1030d,bus
+95,Bee Network,BNSM,95,b576aae6-c52f-4d6a-bfb3-ce03cbc1030d,bus
+97,Bee Network,BNSM,97,b576aae6-c52f-4d6a-bfb3-ce03cbc1030d,bus
+V1,Bee Network,BNGN,V1,901564d2-a252-4310-9f92-c45f9f4442e1,bus
+V2,Bee Network,BNGN,V2,901564d2-a252-4310-9f92-c45f9f4442e1,bus
+V4,Bee Network,BNGN,V4,901564d2-a252-4310-9f92-c45f9f4442e1,bus
+9,Stagecoach,SCGL,9,c1b9a6a0-edad-4645-8f52-8eb69be04596,bus
+37,First Bristol Limited,FBRI,37,c1b9a6a0-edad-4645-8f52-8eb69be04596,bus
+41,First Bristol Limited,FBRI,41,c1b9a6a0-edad-4645-8f52-8eb69be04596,bus
+CS7,Taylors Travel,TYSW,CS7,db20f911-6034-4145-b075-5d3fb2aac4d8,bus
+T1,First Bristol Limited,FBRI,T1,db20f911-6034-4145-b075-5d3fb2aac4d8,bus
+8,First Bristol Limited,FBRI,8,b2b9feb6-4b52-4731-a8a0-b0d80bcb7355,bus
+9,Stagecoach,SCGL,9,b2b9feb6-4b52-4731-a8a0-b0d80bcb7355,bus
+72,First Bristol Limited,FBRI,72,b2b9feb6-4b52-4731-a8a0-b0d80bcb7355,bus
+376,First Bristol Limited,FBRI,376,b2b9feb6-4b52-4731-a8a0-b0d80bcb7355,bus
+SB7,First Bristol Limited,FBRI,SB7,b2b9feb6-4b52-4731-a8a0-b0d80bcb7355,bus
+3,Arriva Merseyside,AMSY,3,5baddf73-ac02-4ab8-8688-99d25d5f75ac,bus
+75,Arriva Merseyside,AMSY,75,5baddf73-ac02-4ab8-8688-99d25d5f75ac,bus
+78,Arriva Merseyside,AMSY,78,5baddf73-ac02-4ab8-8688-99d25d5f75ac,bus
+217,Stagecoach,SCMY,217,5baddf73-ac02-4ab8-8688-99d25d5f75ac,bus
+217A,Stagecoach,SCMY,217A,5baddf73-ac02-4ab8-8688-99d25d5f75ac,bus
+166,Arriva Merseyside,AMSY,166,5baddf73-ac02-4ab8-8688-99d25d5f75ac,bus
+188,Arriva Merseyside,AMSY,188,5baddf73-ac02-4ab8-8688-99d25d5f75ac,bus
+183,Bee Network,BNSM,183,113ccbb8-d620-4f1f-938a-19f6096d2ffb,bus
+22A,Warrington's Own Buses,WBTR,22A,2365400b-f253-4951-bb79-a795907303ac,bus
+320,Arriva,AMSY,320,2365400b-f253-4951-bb79-a795907303ac,bus
+609,Bee Network,BNGN,609,2365400b-f253-4951-bb79-a795907303ac,bus
+22A,Warrington's Own Buses,WBTR,22A,4bafe71a-22f7-4eb9-85c6-5fb04f282849,bus
+48,Go Cornwall Bus,TFCN,48,7065de97-da03-4743-b0a2-a8ffbb2132c1,bus
+X4,First Bristol Limited,FBRI,X4,64156b6e-7b1c-48f3-8187-31c76f654713,bus
+192,Bee Network,BNSM,192,6a29b58a-4c6d-45ee-b552-75ede42ccac8,bus
+9,T M Travel,TMTL,9,83695087-cbc6-49a7-9555-eb4b34a14077,bus
+9a,T M Travel,TMTL,9a,83695087-cbc6-49a7-9555-eb4b34a14077,bus
+207,First South Yorkshire,FSYO,207,83695087-cbc6-49a7-9555-eb4b34a14077,bus
+X3,First South Yorkshire,FSYO,X3,83695087-cbc6-49a7-9555-eb4b34a14077,bus
+7,First Bristol Limited,FBRI,7,4f7d65a5-a7dc-4a22-9561-6b817979832c,bus
+2,First Bristol Limited,FBRI,2,c5c0e7db-092e-48d3-bfa1-4e4df1161783,bus
+2a,First Bristol Limited,FBRI,2a,c5c0e7db-092e-48d3-bfa1-4e4df1161783,bus
+36,First Bristol Limited,FBRI,36,c5c0e7db-092e-48d3-bfa1-4e4df1161783,bus
+515,The Big Lemon,LEMB,515,c5c0e7db-092e-48d3-bfa1-4e4df1161783,bus
+304,Hopleys Coaches,HOPE,304,fa68cf14-f6f8-439c-96bc-1b6c10acb097,bus
+1,Blackburn Bus Company,LNUD,1,9cc048c0-b018-4b35-82f6-ef6de5f85ab4,bus
+534,Bee Network,BNGN,534,9cc048c0-b018-4b35-82f6-ef6de5f85ab4,bus
+535,Bee Network,BNDB,535,9cc048c0-b018-4b35-82f6-ef6de5f85ab4,bus
+537,Bee Network,BNDB,537,9cc048c0-b018-4b35-82f6-ef6de5f85ab4,bus
+371,Bee Network,BNML,371,28a9e646-fb54-4c9a-9462-f20d3a3b3319,bus
+5,First Leeds,FLDS,5,630d9779-55de-4b37-9a2c-fe0c70285bb1,bus
+5A,First Leeds,FLDS,5A,630d9779-55de-4b37-9a2c-fe0c70285bb1,bus
+22,First Leeds,FLDS,22,630d9779-55de-4b37-9a2c-fe0c70285bb1,bus
+23,First Leeds,FLDS,23,630d9779-55de-4b37-9a2c-fe0c70285bb1,bus
+24,First Leeds,FLDS,24,630d9779-55de-4b37-9a2c-fe0c70285bb1,bus
+25,First Leeds,FLDS,25,630d9779-55de-4b37-9a2c-fe0c70285bb1,bus
+27,First Leeds,FLDS,27,630d9779-55de-4b37-9a2c-fe0c70285bb1,bus
+28,First Leeds,FLDS,28,630d9779-55de-4b37-9a2c-fe0c70285bb1,bus
+56,First Leeds,FLDS,56,630d9779-55de-4b37-9a2c-fe0c70285bb1,bus
+874,York Pullman Bus Company,KJTR,874,630d9779-55de-4b37-9a2c-fe0c70285bb1,bus
+X10,Arriva Yorkshire,WRAY,X10,630d9779-55de-4b37-9a2c-fe0c70285bb1,bus
+940,Wharfeconnexions,HGCT,940,b7c13147-1090-4652-96fb-5742c375e75a,bus
+88,D&G Bus,DAGC,88,c3a3f86a-7443-4d9b-accb-3aa40d6b3392,bus
+12,Faresaver,FSRV,12,1ea9e94e-d6f2-4f2a-8acf-30b57684b69a,bus
+58,First Bristol Limited,FBRI,58,1ea9e94e-d6f2-4f2a-8acf-30b57684b69a,bus
+U2,First Bristol Limited,FBRI,U2,1ea9e94e-d6f2-4f2a-8acf-30b57684b69a,bus
+436,Bee Network,BNFM,436,c3f3f689-2a81-46ef-be2a-015367ce8d91,bus
+23,Go Cornwall Bus,TFCN,23,93e049ca-09bd-488a-a2c6-f3cc694bf3d5,bus
+88,Go Cornwall Bus,TFCN,88,fecd2535-2938-4429-bcee-7683aaf9b05b,bus
+214,Huyton Travel,HUYT,214,7ef6731e-fab9-41b3-a496-32484d1c4eb8,bus
+215,Huyton Travel,HUYT,215,7ef6731e-fab9-41b3-a496-32484d1c4eb8,bus
+903,Bee Network,BNVB,903,08554d66-e6d3-4c18-be64-d8d33a91a618,bus
+919,Bee Network,BNVB,919,08554d66-e6d3-4c18-be64-d8d33a91a618,bus
+935,Bee Network,BNSM,935,08554d66-e6d3-4c18-be64-d8d33a91a618,bus
+94,Bee Network,BNSM,94,e9871283-ac65-4f74-937e-d98bab5d0c37,bus
+1,First Bristol Limited,FBRI,1,691a12e7-1e9d-43ce-8f19-de6bdcd7ca2f,bus
+61,Eurocoaches (Bristol),EUTX,61,691a12e7-1e9d-43ce-8f19-de6bdcd7ca2f,bus
+72,First Bristol Limited,FBRI,72,691a12e7-1e9d-43ce-8f19-de6bdcd7ca2f,bus
+376,First Bristol Limited,FBRI,376,691a12e7-1e9d-43ce-8f19-de6bdcd7ca2f,bus
+P1,The Big Lemon,LEMB,P1,691a12e7-1e9d-43ce-8f19-de6bdcd7ca2f,bus
+X39,First Bristol Limited,FBRI,X39,691a12e7-1e9d-43ce-8f19-de6bdcd7ca2f,bus
+13,First Bristol Limited,FBRI,13,67f90006-dbc2-41dc-9716-51e906f8b55c,bus
+58,First Bristol Limited,FBRI,58,67f90006-dbc2-41dc-9716-51e906f8b55c,bus
+171,First Bristol Limited,FBRI,171,67f90006-dbc2-41dc-9716-51e906f8b55c,bus
+522,First Bristol Limited,FBRI,522,67f90006-dbc2-41dc-9716-51e906f8b55c,bus
+D2,First Bristol Limited,FBRI,D2,67f90006-dbc2-41dc-9716-51e906f8b55c,bus
+D2x,First Bristol Limited,FBRI,D2x,67f90006-dbc2-41dc-9716-51e906f8b55c,bus
+17,Bee Network,BNSM,17,3caf9957-329c-4781-be77-10fe2025f619,bus
+17A,Bee Network,BNSM,17A,3caf9957-329c-4781-be77-10fe2025f619,bus
+18,Bee Network,BNSM,18,3caf9957-329c-4781-be77-10fe2025f619,bus
+56,Bee Network,BNSM,56,3caf9957-329c-4781-be77-10fe2025f619,bus
+81,Bee Network,BNSM,81,3caf9957-329c-4781-be77-10fe2025f619,bus
+112,Bee Network,BNSM,112,3caf9957-329c-4781-be77-10fe2025f619,bus
+113,Bee Network,BNSM,113,3caf9957-329c-4781-be77-10fe2025f619,bus
+117,Bee Network,BNSM,117,3caf9957-329c-4781-be77-10fe2025f619,bus
+118,Bee Network,BNSM,118,3caf9957-329c-4781-be77-10fe2025f619,bus
+119,Bee Network,BNSM,119,3caf9957-329c-4781-be77-10fe2025f619,bus
+156,Bee Network,BNSM,156,3caf9957-329c-4781-be77-10fe2025f619,bus
+163,Bee Network,BNGN,163,3caf9957-329c-4781-be77-10fe2025f619,bus
+163A,Bee Network,BNGN,163A,3caf9957-329c-4781-be77-10fe2025f619,bus
+898,Arriva Merseyside,AMSY,898,04e43558-c798-4d22-be55-78f76aadc3c8,bus
+898,Huyton Travel,HUYT,898,04e43558-c798-4d22-be55-78f76aadc3c8,bus
+899,Arriva Merseyside,AMSY,899,04e43558-c798-4d22-be55-78f76aadc3c8,bus
+882,Bee Network,BNGN,882,3fe9b06e-b394-4eae-bfa8-cbdf5f070396,bus
+882,Bee Network,BNGN,882,3fe9b06e-b394-4eae-bfa8-cbdf5f070396,bus
+214,Huyton Travel,HUYT,214,a27a4f35-f92e-4050-9b2c-9dc9734bf968,bus
+215,Huyton Travel,HUYT,215,a27a4f35-f92e-4050-9b2c-9dc9734bf968,bus
+574,Team Pennine,TPEN,574,36cae26e-124f-4f08-bc30-0e031177859d,bus
+19A,Stagecoach,SCEM,19A,e8fe83e3-05f7-4299-b904-b812fc3214e9,bus
+T1,First South West,FCWL,T1,eb583e2f-a813-4cbd-89f1-fb895a47a435,bus
+T2,First South West,FCWL,T2,eb583e2f-a813-4cbd-89f1-fb895a47a435,bus
+U2,First South West,FCWL,U2,eb583e2f-a813-4cbd-89f1-fb895a47a435,bus
+482,Go Cornwall Bus,TFCN,482,1d34a241-40df-480b-9129-6a296dbd35a0,bus
+482,Go Cornwall Bus,TFCN,482,1d34a241-40df-480b-9129-6a296dbd35a0,bus
+408,Arriva Yorkshire,WRAY,408,cb20bfdc-af9e-43da-9c89-c3bcf0897bea,bus
+24,First Bristol Limited,FBRI,24,4dfd73c1-921c-474a-a9b4-40ec35e3d469,bus
+46,First Bristol Limited,FBRI,46,4dfd73c1-921c-474a-a9b4-40ec35e3d469,bus
+47,First Bristol Limited,FBRI,47,4dfd73c1-921c-474a-a9b4-40ec35e3d469,bus
+48,First Bristol Limited,FBRI,48,4dfd73c1-921c-474a-a9b4-40ec35e3d469,bus
+49,First Bristol Limited,FBRI,49,4dfd73c1-921c-474a-a9b4-40ec35e3d469,bus
+50,First Bristol Limited,FBRI,50,4dfd73c1-921c-474a-a9b4-40ec35e3d469,bus
+415,Bee Network,BNSM,415,c2e312bd-905d-4378-8bf8-2a4274ed59e8,bus
+1,Blackburn Bus Company,LNUD,1,8d74b1f7-9e26-4cbb-8d83-6207698edebe,bus
+534,Bee Network,BNGN,534,8d74b1f7-9e26-4cbb-8d83-6207698edebe,bus
+537,Bee Network,BNDB,537,8d74b1f7-9e26-4cbb-8d83-6207698edebe,bus
+91,Go Cornwall Bus,TFCN,91,28876973-1da0-495e-93b1-b6ec4783a6e8,bus
+93,Go Cornwall Bus,TFCN,93,28876973-1da0-495e-93b1-b6ec4783a6e8,bus
+93A,Go Cornwall Bus,TFCN,93A,28876973-1da0-495e-93b1-b6ec4783a6e8,bus
+93T,Go Cornwall Bus,TFCN,93T,28876973-1da0-495e-93b1-b6ec4783a6e8,bus
+276,Go Cornwall Bus,TFCN,276,28876973-1da0-495e-93b1-b6ec4783a6e8,bus
+484,Go Cornwall Bus,TFCN,484,28876973-1da0-495e-93b1-b6ec4783a6e8,bus
+485,Go Cornwall Bus,TFCN,485,28876973-1da0-495e-93b1-b6ec4783a6e8,bus
+19,Stagecoach,SCEM,19,1b6e34b0-b59f-4928-b4cc-d5f5c17fb6bd,bus
+19A,Stagecoach,SCEM,19A,1b6e34b0-b59f-4928-b4cc-d5f5c17fb6bd,bus
+X5,First South Yorkshire,FSYO,X5,1b6e34b0-b59f-4928-b4cc-d5f5c17fb6bd,bus
+20,T M Travel,TMTL,20,0b1aff3e-6bb4-45c1-9eba-7d06427b606a,bus
+268,Arriva Yorkshire,WRAY,268,706b6b5f-532e-4e92-ba5b-80418e2c5807,bus
+310,"First Halifax, Calder Va",FHUD,310,b7bd396e-a2cf-479b-95f8-16adb9a65230,bus
+314,"First Halifax, Calder Va",FHUD,314,b7bd396e-a2cf-479b-95f8-16adb9a65230,bus
+315,South Pennine Community,SPCT,315,b7bd396e-a2cf-479b-95f8-16adb9a65230,bus
+316,"First Halifax, Calder Va",FHUD,316,b7bd396e-a2cf-479b-95f8-16adb9a65230,bus
+323,"First Halifax, Calder Va",FHUD,323,b7bd396e-a2cf-479b-95f8-16adb9a65230,bus
+324,"First Halifax, Calder Va",FHUD,324,b7bd396e-a2cf-479b-95f8-16adb9a65230,bus
+355,South Pennine Community,SPCT,355,b7bd396e-a2cf-479b-95f8-16adb9a65230,bus
+3,Cawthornes Travel,CAWT,3,25279def-35b6-485b-aff1-a697ed4c12bd,bus
+4,First Leeds,FLDS,4,7b4e17d3-95c1-46aa-99c0-08ff6e350bfd,bus
+4F,First Leeds,FLDS,4F,7b4e17d3-95c1-46aa-99c0-08ff6e350bfd,bus
+16,First Leeds,FLDS,16,7b4e17d3-95c1-46aa-99c0-08ff6e350bfd,bus
+16A,First Leeds,FLDS,16A,7b4e17d3-95c1-46aa-99c0-08ff6e350bfd,bus
+5,First Leeds,FLDS,5,7b4e17d3-95c1-46aa-99c0-08ff6e350bfd,bus
+5A,First Leeds,FLDS,5A,7b4e17d3-95c1-46aa-99c0-08ff6e350bfd,bus
+19,First Leeds,FLDS,19,7b4e17d3-95c1-46aa-99c0-08ff6e350bfd,bus
+19A,First Leeds,FLDS,19A,7b4e17d3-95c1-46aa-99c0-08ff6e350bfd,bus
+40,First Leeds,FLDS,40,7b4e17d3-95c1-46aa-99c0-08ff6e350bfd,bus
+64,Connexionsbuses,HCTY,64,7b4e17d3-95c1-46aa-99c0-08ff6e350bfd,bus
+75,First Leeds,FLDS,75,7b4e17d3-95c1-46aa-99c0-08ff6e350bfd,bus
+A1,Flyer,FLYE,A1,7b4e17d3-95c1-46aa-99c0-08ff6e350bfd,bus
+365,First South Yorkshire,FSYO,365,f494e780-1bf1-47f3-bdce-7d656c94b544,bus
+376,First South Yorkshire,FSYO,376,336cfbc5-963e-4d3d-a167-59aec15a144a,bus
+19,First Bristol Limited,FBRI,19,9a0a1c27-04c3-4e8f-923e-02849adbd528,bus
+42,First Bristol Limited,FBRI,42,9a0a1c27-04c3-4e8f-923e-02849adbd528,bus
+44,First Bristol Limited,FBRI,44,9a0a1c27-04c3-4e8f-923e-02849adbd528,bus
+48,Go Cornwall Bus,TFCN,48,911e3026-3b89-408e-90ea-c13cf4006393,bus
+49,Go Cornwall Bus,TFCN,49,911e3026-3b89-408e-90ea-c13cf4006393,bus
+49A,Go Cornwall Bus,TFCN,49A,911e3026-3b89-408e-90ea-c13cf4006393,bus
+217,Stagecoach,SYRK,217,d7a23124-eea8-4384-9949-a6d4a7e598b8,bus
+218,Stagecoach,SYRK,218,d7a23124-eea8-4384-9949-a6d4a7e598b8,bus
+41,First Bristol Limited,FBRI,41,d37deefe-aa5f-4cfb-826f-b250f6ce5433,bus
+FAL,Stagecoach,SDVN,FAL,d37deefe-aa5f-4cfb-826f-b250f6ce5433,bus
+X1,First Bristol Limited,FBRI,X1,d37deefe-aa5f-4cfb-826f-b250f6ce5433,bus
+371,First South Yorkshire,FSYO,371,5044ca74-0ef6-4a33-8558-4e67c755eb6b,bus
+372,First South Yorkshire,FSYO,372,5044ca74-0ef6-4a33-8558-4e67c755eb6b,bus
+373,First South Yorkshire,FSYO,373,5044ca74-0ef6-4a33-8558-4e67c755eb6b,bus
+22X,Stagecoach,SYRK,22X,344f4212-4114-4719-9f4a-cd9533a5185f,bus
+24,First Bristol Limited,FBRI,24,7362cd8e-da10-41ce-a4bf-16b1519f6d61,bus
+17,First Bristol Limited,FBRI,17,125565dd-bd9e-49ad-862d-6849802d4dcd,bus
+25,First Bristol Limited,FBRI,25,125565dd-bd9e-49ad-862d-6849802d4dcd,bus
+48x,First Bristol Limited,FBRI,48x,125565dd-bd9e-49ad-862d-6849802d4dcd,bus
+73,First South Yorkshire,FSYO,73,5bb928cc-6833-4f18-b4fc-ebab93827b67,bus
+136,Globe,GLCS,136,5bb928cc-6833-4f18-b4fc-ebab93827b67,bus
+137A,Stagecoach,SYRK,137A,5bb928cc-6833-4f18-b4fc-ebab93827b67,bus
+X3,First South Yorkshire,FSYO,X3,5bb928cc-6833-4f18-b4fc-ebab93827b67,bus
+9,T M Travel,TMTL,9,79aff4ed-2dcd-4164-9e47-db3209ced957,bus
+9a,T M Travel,TMTL,9a,79aff4ed-2dcd-4164-9e47-db3209ced957,bus
+52,Stagecoach,SYRK,52,79aff4ed-2dcd-4164-9e47-db3209ced957,bus
+52a,First South Yorkshire,FSYO,52a,79aff4ed-2dcd-4164-9e47-db3209ced957,bus
+207,First South Yorkshire,FSYO,207,79aff4ed-2dcd-4164-9e47-db3209ced957,bus
+X3,First South Yorkshire,FSYO,X3,79aff4ed-2dcd-4164-9e47-db3209ced957,bus
+192,Bee Network,BNSM,192,06d1890a-011d-4ed8-b7a0-ce49043b00c8,bus
+451,Bee Network,BNFM,451,e9061f5c-6754-41ff-b7ee-f7a5f3744f1d,bus
+12,Faresaver,FSRV,12,22368208-dd61-4479-b68a-c0231ea2b26c,bus
+522,First Bristol Limited,FBRI,522,1b56ef97-52dc-481b-bf0b-e9450cbb0645,bus
+522,First Bristol Limited,FBRI,522,1b56ef97-52dc-481b-bf0b-e9450cbb0645,bus
+128,Go Cornwall Bus,TFCN,128,b2c549a4-0375-4cc4-b441-0f3db19ffb66,bus
+217,Go Cornwall Bus,TFCN,217,b2c549a4-0375-4cc4-b441-0f3db19ffb66,bus
+218,Go Cornwall Bus,TFCN,218,b2c549a4-0375-4cc4-b441-0f3db19ffb66,bus
+219,Go Cornwall Bus,TFCN,219,b2c549a4-0375-4cc4-b441-0f3db19ffb66,bus
+402,Bee Network,BNSM,402,1846be84-6b18-49cd-8a1e-3ead3edea1a3,bus
+435,Bee Network,BNFM,435,1846be84-6b18-49cd-8a1e-3ead3edea1a3,bus
+49,Arriva Merseyside,AMSY,49,6d9bf93c-645f-493d-a6bf-89dbce69ea00,bus
+605,Bee Network,BNGN,605,4fe186d6-aa58-40fc-92d5-a73f49029244,bus
+976,Bee Network,BNVB,976,4fe186d6-aa58-40fc-92d5-a73f49029244,bus
+TT,SYFTL,SYFT,TT,f7d330f8-e1c4-4cc2-8dfa-edf305df5086,tram
+41,Bee Network,BNSM,41,b2eef77a-d31e-4c74-82ed-2fef31678b78,bus
+41,Bee Network,BNSM,41,b2eef77a-d31e-4c74-82ed-2fef31678b78,bus
+43,Bee Network,BNML,43,b2eef77a-d31e-4c74-82ed-2fef31678b78,bus
+103,Bee Network,BNML,103,b2eef77a-d31e-4c74-82ed-2fef31678b78,bus
+743,Bee Network,BNML,743,b2eef77a-d31e-4c74-82ed-2fef31678b78,bus
+184,Bee Network,BNSM,184,4a29c4ed-a258-4c37-a2b5-0207d92f449f,bus
+95,Go Cornwall Bus,TFCN,95,3a3d5564-d2c0-4c3c-9824-1a0f997fefd4,bus
+95A,Go Cornwall Bus,TFCN,95A,3a3d5564-d2c0-4c3c-9824-1a0f997fefd4,bus
+X11,First Bristol Limited,FBRI,X11,7f54871a-c1b2-4a63-b9b5-3a79202c6e9c,bus
+X18,First Bristol Limited,FBRI,X18,7f54871a-c1b2-4a63-b9b5-3a79202c6e9c,bus
+46,Go Cornwall Bus,TFCN,46,aeca2ed7-3503-4441-9a3d-6c184e739e10,bus
+46A,Go Cornwall Bus,TFCN,46A,aeca2ed7-3503-4441-9a3d-6c184e739e10,bus
+49,Go Cornwall Bus,TFCN,49,aeca2ed7-3503-4441-9a3d-6c184e739e10,bus
+49A,Go Cornwall Bus,TFCN,49A,aeca2ed7-3503-4441-9a3d-6c184e739e10,bus
+384,First South Yorkshire,FSYO,384,e65b3f18-436d-4538-8efd-c511a2ddda55,bus
+384a,First South Yorkshire,FSYO,384a,e65b3f18-436d-4538-8efd-c511a2ddda55,bus
+385,David Goodfellow Travel,DGTR,385,e65b3f18-436d-4538-8efd-c511a2ddda55,bus
+387,First South Yorkshire,FSYO,387,e65b3f18-436d-4538-8efd-c511a2ddda55,bus
+387a,First South Yorkshire,FSYO,387a,e65b3f18-436d-4538-8efd-c511a2ddda55,bus
+383,First South Yorkshire,FSYO,383,0e699fa0-2249-489f-88fa-f439a78d489a,bus
+57,Stagecoach,SYRK,57,3ac34bbf-de93-413d-bf4e-0a321caf8a8a,bus
+57A,Stagecoach,SYRK,57A,3ac34bbf-de93-413d-bf4e-0a321caf8a8a,bus
+24,First Bristol Limited,FBRI,24,34648a94-79a3-444d-9745-82464ccdbba2,bus
+43,First Bristol Limited,FBRI,43,34648a94-79a3-444d-9745-82464ccdbba2,bus
+74,First Bristol Limited,FBRI,74,34648a94-79a3-444d-9745-82464ccdbba2,bus
+75,First Bristol Limited,FBRI,75,34648a94-79a3-444d-9745-82464ccdbba2,bus
+76,First Bristol Limited,FBRI,76,34648a94-79a3-444d-9745-82464ccdbba2,bus
+512,Eurocoaches (Bristol),EUTX,512,34648a94-79a3-444d-9745-82464ccdbba2,bus
+A1,First Bristol Limited,FBRI,A1,34648a94-79a3-444d-9745-82464ccdbba2,bus
+m1,First Bristol Limited,FBRI,m1,34648a94-79a3-444d-9745-82464ccdbba2,bus
+P1,The Big Lemon,LEMB,P1,34648a94-79a3-444d-9745-82464ccdbba2,bus
+SB7,First Bristol Limited,FBRI,SB7,34648a94-79a3-444d-9745-82464ccdbba2,bus
+60,Stagecoach,SCGL,60,7079ab67-7dae-4ca6-8b53-afc2c0bec732,bus
+115,Bee Network,BNSM,115,7b7ed6c2-e064-4a34-9c66-1a4f3e0c9eda,bus
+116,Bee Network,BNSM,116,7b7ed6c2-e064-4a34-9c66-1a4f3e0c9eda,bus
+480,Bee Network,BNSM,480,ac18c800-24c9-440b-8ef8-a739c7034949,bus
+561,Bee Network,BNGN,561,ac18c800-24c9-440b-8ef8-a739c7034949,bus
+562,Bee Network,BNGN,562,ac18c800-24c9-440b-8ef8-a739c7034949,bus
+215,Huyton Travel,HUYT,215,88471164-802e-4711-8e6f-070f475a5101,bus
+216,Bee Network,BNML,216,2cd1b1d5-08ee-440b-90b2-568830611a0e,bus
+219,Bee Network (Metroline),BNML,219,2cd1b1d5-08ee-440b-90b2-568830611a0e,bus
+220,Bee Network,BNML,220,2cd1b1d5-08ee-440b-90b2-568830611a0e,bus
+237,Bee Network,BNML,237,2cd1b1d5-08ee-440b-90b2-568830611a0e,bus
+343,Bee Network,BNDB,343,2cd1b1d5-08ee-440b-90b2-568830611a0e,bus
+348,Bee Network,BNSM,348,2cd1b1d5-08ee-440b-90b2-568830611a0e,bus
+387,Bee Network,BNGN,387,2cd1b1d5-08ee-440b-90b2-568830611a0e,bus
+389,Bee Network,BNML,389,2cd1b1d5-08ee-440b-90b2-568830611a0e,bus
+820,Bee Network,BNGN,820,2cd1b1d5-08ee-440b-90b2-568830611a0e,bus
+870,Bee Network,BNGN,870,2cd1b1d5-08ee-440b-90b2-568830611a0e,bus
+870,Bee Network,BNML,870,2cd1b1d5-08ee-440b-90b2-568830611a0e,bus
+S237,Bee Network,BNGN,S237,2cd1b1d5-08ee-440b-90b2-568830611a0e,bus
+141,Arriva Yorkshire,WRAY,141,2330cf08-e4d5-4db0-aea0-c821bbcc3100,bus
+23,First Leeds,FLDS,23,910c96b7-8eea-48fb-bdf1-ea3f4fff3d9a,bus
+358,Bee Network,BNSM,358,17dbd3c6-d0ac-41ff-aecf-3fe0f7f0cd9d,bus
+14,Arriva Merseyside,AMSY,14,9be43aff-8751-41fd-95b4-7bc73ff7233b,bus
+14,Stagecoach,SCMY,14,9be43aff-8751-41fd-95b4-7bc73ff7233b,bus
+14A,Stagecoach,SCMY,14A,9be43aff-8751-41fd-95b4-7bc73ff7233b,bus
+19,Stagecoach,SCMY,19,9be43aff-8751-41fd-95b4-7bc73ff7233b,bus
+102,Huyton Travel,HUYT,102,9be43aff-8751-41fd-95b4-7bc73ff7233b,bus
+898,Arriva Merseyside,AMSY,898,9be43aff-8751-41fd-95b4-7bc73ff7233b,bus
+898,Huyton Travel,HUYT,898,9be43aff-8751-41fd-95b4-7bc73ff7233b,bus
+899,Arriva Merseyside,AMSY,899,9be43aff-8751-41fd-95b4-7bc73ff7233b,bus
+21,Stagecoach,SYRK,21,67ce6ca3-3b6e-4374-bdb2-547a96c288a7,bus
+3,First Bristol Limited,FBRI,3,97a2645c-4438-410d-8337-9a5e82370b55,bus
+13,First Bristol Limited,FBRI,13,97a2645c-4438-410d-8337-9a5e82370b55,bus
+228,Faresaver,FSRV,228,97a2645c-4438-410d-8337-9a5e82370b55,bus
+D1x,First Bristol Limited,FBRI,D1x,97a2645c-4438-410d-8337-9a5e82370b55,bus
+X83,Faresaver,FSRV,X83,97a2645c-4438-410d-8337-9a5e82370b55,bus
+X86,Faresaver,FSRV,X86,97a2645c-4438-410d-8337-9a5e82370b55,bus
+341,Bee Network,BNGN,341,622e4419-9546-4344-9bbc-a9c75a9a11b4,bus
+387,Bee Network,BNGN,387,622e4419-9546-4344-9bbc-a9c75a9a11b4,bus
+846,Bee Network,BNGN,846,622e4419-9546-4344-9bbc-a9c75a9a11b4,bus
+871,Bee Network,BNGN,871,622e4419-9546-4344-9bbc-a9c75a9a11b4,bus
+640,Bee Network,BNGN,640,68c9324e-38d1-438e-bcaf-4d96e0f53ce9,bus
+668,Bee Network,BNVB,668,68c9324e-38d1-438e-bcaf-4d96e0f53ce9,bus
+370,Bee Network,BNML,370,f90abe5c-6180-43e3-8f6b-aaa9e5bc84a4,bus
+746,Bee Network,BNDB,746,f90abe5c-6180-43e3-8f6b-aaa9e5bc84a4,bus
+755,Bee Network,BNDB,755,f90abe5c-6180-43e3-8f6b-aaa9e5bc84a4,bus
+762,Bee Network,BNDB,762,f90abe5c-6180-43e3-8f6b-aaa9e5bc84a4,bus
+480,Bee Network,BNSM,480,16968d53-1216-400e-8192-01c26725ea5e,bus
+908,Bee Network,BNSM,908,16968d53-1216-400e-8192-01c26725ea5e,bus
+201,Bee Network,BNML,201,ff646915-6cec-4129-8727-82f8b1cc3494,bus
+387,Bee Network,BNGN,387,ff646915-6cec-4129-8727-82f8b1cc3494,bus
+868,Bee Network,BNDB,868,ff646915-6cec-4129-8727-82f8b1cc3494,bus
+24,First Bristol Limited,FBRI,24,f246bf53-5850-4f25-a58d-a1e4ace97965,bus
+46,First Bristol Limited,FBRI,46,f246bf53-5850-4f25-a58d-a1e4ace97965,bus
+47,First Bristol Limited,FBRI,47,f246bf53-5850-4f25-a58d-a1e4ace97965,bus
+48,First Bristol Limited,FBRI,48,f246bf53-5850-4f25-a58d-a1e4ace97965,bus
+49,First Bristol Limited,FBRI,49,f246bf53-5850-4f25-a58d-a1e4ace97965,bus
+50,First Bristol Limited,FBRI,50,f246bf53-5850-4f25-a58d-a1e4ace97965,bus
+4,Hornsbys Bus & Coach,HNTS,4,abaaca6f-a4b0-4f83-9eb2-fd2ec5401ddc,bus
+6,Hornsbys Bus & Coach,HNTS,6,abaaca6f-a4b0-4f83-9eb2-fd2ec5401ddc,bus
+10a,Hornsbys Bus & Coach,HNTS,10a,abaaca6f-a4b0-4f83-9eb2-fd2ec5401ddc,bus
+596,Bee Network,BNDB,596,d04718fa-c5e2-4801-87f1-99c3b85e6863,bus
+356,First South Yorkshire,FSYO,356,a8b7bffa-cbdc-484d-807f-f9e3b056a26e,bus
+357,First South Yorkshire,FSYO,357,a8b7bffa-cbdc-484d-807f-f9e3b056a26e,bus
+357a,First South Yorkshire,FSYO,357a,a8b7bffa-cbdc-484d-807f-f9e3b056a26e,bus
+365,First South Yorkshire,FSYO,365,a8b7bffa-cbdc-484d-807f-f9e3b056a26e,bus
+366,First South Yorkshire,FSYO,366,a8b7bffa-cbdc-484d-807f-f9e3b056a26e,bus
+372,First South Yorkshire,FSYO,372,a8b7bffa-cbdc-484d-807f-f9e3b056a26e,bus
+381,First South Yorkshire,FSYO,381,a8b7bffa-cbdc-484d-807f-f9e3b056a26e,bus
+382,First South Yorkshire,FSYO,382,a8b7bffa-cbdc-484d-807f-f9e3b056a26e,bus
+384,First South Yorkshire,FSYO,384,a8b7bffa-cbdc-484d-807f-f9e3b056a26e,bus
+384a,First South Yorkshire,FSYO,384a,a8b7bffa-cbdc-484d-807f-f9e3b056a26e,bus
+387,First South Yorkshire,FSYO,387,a8b7bffa-cbdc-484d-807f-f9e3b056a26e,bus
+387a,First South Yorkshire,FSYO,387a,a8b7bffa-cbdc-484d-807f-f9e3b056a26e,bus
+388,First South Yorkshire,FSYO,388,a8b7bffa-cbdc-484d-807f-f9e3b056a26e,bus
+20,Bee Network,BNGN,20,258cebc3-2fff-43e7-a4ac-85c991fb2ce4,bus
+76,First South Yorkshire,FSYO,76,ac5fbd01-a032-43b6-8068-f88bfd36dd1f,bus
+76a,First South Yorkshire,FSYO,76a,ac5fbd01-a032-43b6-8068-f88bfd36dd1f,bus
+76e,First South Yorkshire,FSYO,76e,ac5fbd01-a032-43b6-8068-f88bfd36dd1f,bus
+7,Bee Network,BNML,7,26026745-170c-4376-9828-dfa3e59cb8fe,bus
+42A,Bee Network,BNML,42A,26026745-170c-4376-9828-dfa3e59cb8fe,bus
+7,Bee Network,BNML,7,1152873f-9982-4f15-8341-da9cab7c8b87,bus
+42A,Bee Network,BNML,42A,1152873f-9982-4f15-8341-da9cab7c8b87,bus
+1,First Bristol Limited,FBRI,1,110f551a-6caa-4ff1-8185-289843cc12fd,bus
+5,First Bristol Limited,FBRI,5,110f551a-6caa-4ff1-8185-289843cc12fd,bus
+20,First Bristol Limited,FBRI,20,110f551a-6caa-4ff1-8185-289843cc12fd,bus
+20,The Big Lemon,LEMB,20,110f551a-6caa-4ff1-8185-289843cc12fd,bus
+U3,First Bristol Limited,FBRI,U3,110f551a-6caa-4ff1-8185-289843cc12fd,bus
+20,First Bristol Limited,FBRI,20,16418391-3c68-48a5-9479-3fb4512f79fd,bus
+20,The Big Lemon,LEMB,20,16418391-3c68-48a5-9479-3fb4512f79fd,bus
+83,Bee Network,BNSM,83,cf398a11-2608-4c86-b412-75c9105f89dd,bus
+84,Bee Network,BNSM,84,cf398a11-2608-4c86-b412-75c9105f89dd,bus
+16,Go Cornwall Bus,TFCN,16,d50c2649-96e7-4287-b457-078487300b13,bus
+287,Go Cornwall Bus,TFCN,287,d50c2649-96e7-4287-b457-078487300b13,bus
+383,Go Cornwall Bus,TFCN,383,d50c2649-96e7-4287-b457-078487300b13,bus
+81,Bee Network,BNSM,81,8b0f9d85-0bab-4c83-a9db-84203109b3cc,bus
+875,Bee Network,BNSM,875,8b0f9d85-0bab-4c83-a9db-84203109b3cc,bus
+57,Stagecoach,SYRK,57,e4036cb8-f5cf-428a-8868-7326b8afe1fc,bus
+59,Stagecoach,SYRK,59,e4036cb8-f5cf-428a-8868-7326b8afe1fc,bus
+59A,Stagecoach,SYRK,59A,e4036cb8-f5cf-428a-8868-7326b8afe1fc,bus
+371,First South Yorkshire,FSYO,371,9cde78cb-0726-4d43-8af0-e20ea4f71d71,bus
+372,First South Yorkshire,FSYO,372,9cde78cb-0726-4d43-8af0-e20ea4f71d71,bus
+X4,First Bristol Limited,FBRI,X4,c9741462-b139-4e3f-9267-ac56e55de4fa,bus
+CS7,Taylors Travel,TYSW,CS7,c7c1f89c-6855-419a-a3bc-b448a320ccc2,bus
+T1,First Bristol Limited,FBRI,T1,c7c1f89c-6855-419a-a3bc-b448a320ccc2,bus
+1,First Bristol Limited,FBRI,1,952a2358-d19e-4ca9-b4af-0699e118b288,bus
+3,First Bristol Limited,FBRI,3,952a2358-d19e-4ca9-b4af-0699e118b288,bus
+4,First Bristol Limited,FBRI,4,952a2358-d19e-4ca9-b4af-0699e118b288,bus
+40,The Big Lemon,LEMB,40,952a2358-d19e-4ca9-b4af-0699e118b288,bus
+76,First Bristol Limited,FBRI,76,952a2358-d19e-4ca9-b4af-0699e118b288,bus
+159,Bee Network,BNDB,159,9942b82c-16bf-4d1e-b35e-bbc56c718ba6,bus
+149,Bee Network,BNSM,149,9942b82c-16bf-4d1e-b35e-bbc56c718ba6,bus
+402,Bee Network,BNSM,402,9942b82c-16bf-4d1e-b35e-bbc56c718ba6,bus
+522,First Bristol Limited,FBRI,522,8b92eff0-cd75-4d5f-b4cd-2921b18d20e8,bus
+522,First Bristol Limited,FBRI,522,8b92eff0-cd75-4d5f-b4cd-2921b18d20e8,bus
+11,Bee Network,BNSM,11,5d6845b5-a7c5-4486-8378-c9e3f8b918ee,bus
+729,Bee Network,BNDB,729,5d6845b5-a7c5-4486-8378-c9e3f8b918ee,bus
+769,Bee Network,BNDB,769,5d6845b5-a7c5-4486-8378-c9e3f8b918ee,bus
+281,Hilton's Travel,HILT,281,f05c2e57-7ad4-4456-aa26-a4ab1b602dcc,bus
+584,Bee Network,BNDB,584,f05c2e57-7ad4-4456-aa26-a4ab1b602dcc,bus
+608,Bee Network,BNGN,608,f05c2e57-7ad4-4456-aa26-a4ab1b602dcc,bus
+P6,Warrington's Own Buses,WBTR,P6,f05c2e57-7ad4-4456-aa26-a4ab1b602dcc,bus
+3A,Arriva Merseyside,AMSY,3A,f3e1e8c8-2b36-4879-8253-73bd7c0e0117,bus
+71,Stagecoach,SSWL,71,709b9002-d2ce-4745-afb6-79a46e0fd438,bus
+106,A2B Travel,A2BV,106,312a3f8f-7709-4d56-8a69-ec9d364a2a03,bus
+107,A2B Travel,A2BV,107,312a3f8f-7709-4d56-8a69-ec9d364a2a03,bus
+370,Bee Network,BNML,370,77773569-efa8-4c89-b009-b92c4d2c4ed1,bus
+746,Bee Network,BNDB,746,77773569-efa8-4c89-b009-b92c4d2c4ed1,bus
+219,Bee Network,BNML,219,0ac2be07-a6de-4e6e-b684-7a98f56eac21,bus
+237,Bee Network,BNML,237,0ac2be07-a6de-4e6e-b684-7a98f56eac21,bus
+237,Bee Network,BNML,237,0ac2be07-a6de-4e6e-b684-7a98f56eac21,bus
+803,Bee Network,BNGN,803,0ac2be07-a6de-4e6e-b684-7a98f56eac21,bus
+283,Bee Network,BNML,283,edd427b8-a75d-4777-bd81-16e11c9a30f8,bus
+752,Bee Network,BNML,752,edd427b8-a75d-4777-bd81-16e11c9a30f8,bus
+755,Bee Network,BNDB,755,edd427b8-a75d-4777-bd81-16e11c9a30f8,bus
+760,Bee Network,BNDB,760,edd427b8-a75d-4777-bd81-16e11c9a30f8,bus
+149,Bee Network,BNSM,149,88f5f418-fd11-4468-9116-4dfaf6393026,bus
+149,Bee Network,BNSM,149,88f5f418-fd11-4468-9116-4dfaf6393026,bus
+159,Bee Network,BNDB,159,88f5f418-fd11-4468-9116-4dfaf6393026,bus
+181,Bee Network,BNSM,181,88f5f418-fd11-4468-9116-4dfaf6393026,bus
+182,Bee Network,BNSM,182,88f5f418-fd11-4468-9116-4dfaf6393026,bus
+2,First Bristol Limited,FBRI,2,7f8ccbe6-ce62-4938-81b4-90054232c54c,bus
+76,First Bristol Limited,FBRI,76,7f8ccbe6-ce62-4938-81b4-90054232c54c,bus
+115,Bee Network,BNSM,115,893c8cf2-ea1d-4379-b1fc-8da3c01a8d67,bus
+116,Bee Network,BNSM,116,893c8cf2-ea1d-4379-b1fc-8da3c01a8d67,bus
+7,Arriva Merseyside,AMSY,7,154209a3-a4eb-4cdf-9dbf-425da22aae69,bus
+8,Arriva Merseyside,AMSY,8,154209a3-a4eb-4cdf-9dbf-425da22aae69,bus
+9,Arriva Merseyside,AMSY,9,154209a3-a4eb-4cdf-9dbf-425da22aae69,bus
+74,First Bristol Limited,FBRI,74,297d05be-d64e-4b70-8f49-ff73e3ba19a1,bus
+512,Eurocoaches (Bristol),EUTX,512,297d05be-d64e-4b70-8f49-ff73e3ba19a1,bus
+A1,First Bristol Limited,FBRI,A1,297d05be-d64e-4b70-8f49-ff73e3ba19a1,bus
+m1,First Bristol Limited,FBRI,m1,297d05be-d64e-4b70-8f49-ff73e3ba19a1,bus
+X91,The Big Lemon,LEMB,X91,297d05be-d64e-4b70-8f49-ff73e3ba19a1,bus
+159,Bee Network,BNDB,159,d7a131da-c91e-4d48-b17b-e616bb78f71c,bus
+21,Stagecoach,SYRK,21,5d7c81d4-4a34-482a-a0f3-147ed259a2da,bus
+1,First Bristol Limited,FBRI,1,e7565107-fcfc-41da-8e9b-841f74f37fc5,bus
+SB7,First Bristol Limited,FBRI,SB7,e7565107-fcfc-41da-8e9b-841f74f37fc5,bus
+19,Stagecoach,SCEM,19,0634dd0d-99b8-4b8e-8e02-a1b67e5250f6,bus
+19A,Stagecoach,SCEM,19A,0634dd0d-99b8-4b8e-8e02-a1b67e5250f6,bus
+207,First South Yorkshire,FSYO,207,a7c6af55-524c-4b67-ba4d-7aa6672cf17d,bus
+81,Arriva Merseyside,AMSY,81,6dd17beb-b9bc-48c6-a937-2a9f75705337,bus
+204,Arriva Merseyside,AMSY,204,6dd17beb-b9bc-48c6-a937-2a9f75705337,bus
+7,Arriva Merseyside,AMSY,7,6dd17beb-b9bc-48c6-a937-2a9f75705337,bus
+7,The Harrogate Bus Compan,HRGT,7,f5ad2799-65f0-44da-8389-94c31aed7dd3,bus
+11,Stagecoach,SYRK,11,05e455a7-dd38-4b7d-a0f9-c9b1337e711a,bus
+81,First South Yorkshire,FSYO,81,b035eb41-d08d-4278-9c40-19540c64efbb,bus
+82,First South Yorkshire,FSYO,82,b035eb41-d08d-4278-9c40-19540c64efbb,bus
+88,Stagecoach,SYRK,88,b035eb41-d08d-4278-9c40-19540c64efbb,bus
+272,First South Yorkshire,FSYO,272,b035eb41-d08d-4278-9c40-19540c64efbb,bus
+3,First Bristol Limited,FBRI,3,c7047dac-fff1-4a4a-8fe5-8189cdd986af,bus
+5,First Bristol Limited,FBRI,5,c7047dac-fff1-4a4a-8fe5-8189cdd986af,bus
+77,First Bristol Limited,FBRI,77,c7047dac-fff1-4a4a-8fe5-8189cdd986af,bus
+U1,First Bristol Limited,FBRI,U1,c7047dac-fff1-4a4a-8fe5-8189cdd986af,bus
+U1N,First Bristol Limited,FBRI,U1N,c7047dac-fff1-4a4a-8fe5-8189cdd986af,bus
+2,First Leeds,FLDS,2,cdce9b54-6fa6-44f4-be30-2a7bb269e0ed,bus
+3,First Leeds,FLDS,3,cdce9b54-6fa6-44f4-be30-2a7bb269e0ed,bus
+3A,First Leeds,FLDS,3A,cdce9b54-6fa6-44f4-be30-2a7bb269e0ed,bus
+12,First Leeds,FLDS,12,cdce9b54-6fa6-44f4-be30-2a7bb269e0ed,bus
+13,First Leeds,FLDS,13,cdce9b54-6fa6-44f4-be30-2a7bb269e0ed,bus
+13A,First Leeds,FLDS,13A,cdce9b54-6fa6-44f4-be30-2a7bb269e0ed,bus
+47,First Leeds,FLDS,47,cdce9b54-6fa6-44f4-be30-2a7bb269e0ed,bus
+51,First Leeds,FLDS,51,cdce9b54-6fa6-44f4-be30-2a7bb269e0ed,bus
+52,First Leeds,FLDS,52,cdce9b54-6fa6-44f4-be30-2a7bb269e0ed,bus
+456,Bee Network,BNFM,456,66387e69-4940-4a11-9e73-9d3a2d54fe6d,bus
+590,First,FHUD,590,66387e69-4940-4a11-9e73-9d3a2d54fe6d,bus
+521,Bee Network,BNDB,521,c38c6e23-efea-46b3-be55-ecc17aa611b3,bus
+907,Bee Network,BNDB,907,c38c6e23-efea-46b3-be55-ecc17aa611b3,bus
+938,Bee Network,BNSM,938,c38c6e23-efea-46b3-be55-ecc17aa611b3,bus
+943,Bee Network,BNSM,943,c38c6e23-efea-46b3-be55-ecc17aa611b3,bus
+512,Bee Network,BNDB,512,7efc07a0-466a-49cc-b503-9eda1dcf0e4b,bus
+889,Bee Network,BNSM,889,7efc07a0-466a-49cc-b503-9eda1dcf0e4b,bus
+352,Arriva,AMSY,352,594bceec-e8b8-4d61-9e05-65ebcaaf95f9,bus
+375,Arriva Merseyside,AMSY,375,594bceec-e8b8-4d61-9e05-65ebcaaf95f9,bus
+245,Bee Network,BNML,245,22b5a54e-f1ec-420b-b48e-2c18aac7a7bd,bus
+759,Bee Network,BNDB,759,22b5a54e-f1ec-420b-b48e-2c18aac7a7bd,bus
+14,Arriva Merseyside,AMSY,14,8325dc64-a582-40fb-9f7a-f74a35f4860b,bus
+14,Stagecoach,SCMY,14,8325dc64-a582-40fb-9f7a-f74a35f4860b,bus
+14A,Stagecoach,SCMY,14A,8325dc64-a582-40fb-9f7a-f74a35f4860b,bus
+19,Stagecoach,SCMY,19,8325dc64-a582-40fb-9f7a-f74a35f4860b,bus
+51,First Leeds,FLDS,51,d68be148-1b16-4f44-853e-ef60ecde7137,bus
+52,First Leeds,FLDS,52,d68be148-1b16-4f44-853e-ef60ecde7137,bus
+55,First Leeds,FLDS,55,d68be148-1b16-4f44-853e-ef60ecde7137,bus
+55C,First Leeds,FLDS,55C,d68be148-1b16-4f44-853e-ef60ecde7137,bus
+PR1,First Leeds,FLDS,PR1,d68be148-1b16-4f44-853e-ef60ecde7137,bus
+237,Bee Network,BNML,237,3a504146-3787-42e7-b579-b0c02f652d27,bus
+387,Bee Network,BNGN,387,3a504146-3787-42e7-b579-b0c02f652d27,bus
+254,Arriva Yorkshire,WRAY,254,8ed3e856-9c05-411b-9bbf-8eb68733c90a,bus
+328,"First Halifax, Calder Valley & Huddersfield",FHUD,328,8ed3e856-9c05-411b-9bbf-8eb68733c90a,bus
+363,"First Halifax, Calder Valley & Huddersfield",FHUD,363,8ed3e856-9c05-411b-9bbf-8eb68733c90a,bus
+X63,"First Halifax, Calder Valley & Huddersfield",FHUD,X63,8ed3e856-9c05-411b-9bbf-8eb68733c90a,bus
+254,Arriva Yorkshire,WRAY,254,8ed3e856-9c05-411b-9bbf-8eb68733c90a,bus
+328,"First Halifax, Calder Valley & Huddersfield",FHUD,328,8ed3e856-9c05-411b-9bbf-8eb68733c90a,bus
+363,"First Halifax, Calder Valley & Huddersfield",FHUD,363,8ed3e856-9c05-411b-9bbf-8eb68733c90a,bus
+X63,"First Halifax, Calder Valley & Huddersfield",FHUD,X63,8ed3e856-9c05-411b-9bbf-8eb68733c90a,bus
+8,Bee Network,BNGN,8,9fb4cb69-4bf4-4ed3-a038-0d0b7e94ff8d,bus
+35,Bee Network,BNGN,35,9fb4cb69-4bf4-4ed3-a038-0d0b7e94ff8d,bus
+37,Bee Network,BNGN,37,9fb4cb69-4bf4-4ed3-a038-0d0b7e94ff8d,bus
+50,Bee Network,BNML,50,9fb4cb69-4bf4-4ed3-a038-0d0b7e94ff8d,bus
+67,Bee Network,BNSM,67,9fb4cb69-4bf4-4ed3-a038-0d0b7e94ff8d,bus
+100,Bee Network,BNSM,100,9fb4cb69-4bf4-4ed3-a038-0d0b7e94ff8d,bus
+V1,Bee Network,BNGN,V1,9fb4cb69-4bf4-4ed3-a038-0d0b7e94ff8d,bus
+V2,Bee Network,BNGN,V2,9fb4cb69-4bf4-4ed3-a038-0d0b7e94ff8d,bus
+1,First Bristol Limited,FBRI,1,668e59f3-e945-4633-b217-86bd810f0c6a,bus
+20,First Bristol Limited,FBRI,20,668e59f3-e945-4633-b217-86bd810f0c6a,bus
+20,The Big Lemon,LEMB,20,668e59f3-e945-4633-b217-86bd810f0c6a,bus
+20,Bee Network,BNGN,20,803095c6-b905-45e6-bc89-9ecce101b3c9,bus
+36,Bee Network,BNGN,36,803095c6-b905-45e6-bc89-9ecce101b3c9,bus
+10,Bee Network,BNGN,10,9ab56aa7-5cf4-48de-9afc-2ea943ac6249,bus
+52,Bee Network,BNSM,52,9ab56aa7-5cf4-48de-9afc-2ea943ac6249,bus
+52,Bee Network,BNSM,52,9ab56aa7-5cf4-48de-9afc-2ea943ac6249,bus
+93,Bee Network,BNSM,93,9ab56aa7-5cf4-48de-9afc-2ea943ac6249,bus
+81,Bee Network,BNSM,81,c696dfa5-3fcb-4f58-acac-009ae0ee778a,bus
+875,Bee Network,BNSM,875,c696dfa5-3fcb-4f58-acac-009ae0ee778a,bus
+43,First Bristol Limited,FBRI,43,856a2bb4-3744-4e1d-a67f-fb1d836bc4b8,bus
+75,First Bristol Limited,FBRI,75,856a2bb4-3744-4e1d-a67f-fb1d836bc4b8,bus
+A1,First Bristol Limited,FBRI,A1,856a2bb4-3744-4e1d-a67f-fb1d836bc4b8,bus
+1,Yorkshire Buses,YYTG,1,c76f9639-c8b0-492a-8217-e82fdc30d4ba,bus
+163,Arriva Yorkshire,WRAY,163,c76f9639-c8b0-492a-8217-e82fdc30d4ba,bus
+164,Arriva Yorkshire,WRAY,164,c76f9639-c8b0-492a-8217-e82fdc30d4ba,bus
+165,Arriva Yorkshire,WRAY,165,c76f9639-c8b0-492a-8217-e82fdc30d4ba,bus
+168,Arriva Yorkshire,WRAY,168,c76f9639-c8b0-492a-8217-e82fdc30d4ba,bus
+200,Arriva Yorkshire,WRAY,200,c76f9639-c8b0-492a-8217-e82fdc30d4ba,bus
+201,Arriva Yorkshire,WRAY,201,c76f9639-c8b0-492a-8217-e82fdc30d4ba,bus
+202,Arriva Yorkshire,WRAY,202,c76f9639-c8b0-492a-8217-e82fdc30d4ba,bus
+203,Arriva Yorkshire,WRAY,203,c76f9639-c8b0-492a-8217-e82fdc30d4ba,bus
+229,Arriva Yorkshire,WRAY,229,c76f9639-c8b0-492a-8217-e82fdc30d4ba,bus
+254,Arriva Yorkshire,WRAY,254,c76f9639-c8b0-492a-8217-e82fdc30d4ba,bus
+255,Arriva Yorkshire,WRAY,255,c76f9639-c8b0-492a-8217-e82fdc30d4ba,bus
+41,Bee Network,BNSM,41,e456c316-94d9-4b88-8d4f-b8e9014a2f1f,bus
+147,Bee Network,BNML,147,e456c316-94d9-4b88-8d4f-b8e9014a2f1f,bus
+763,Bee Network,BNML,763,e456c316-94d9-4b88-8d4f-b8e9014a2f1f,bus
+42A,Bee Network,BNML,42A,446fd150-337a-4b32-9be7-6f5adc791140,bus
+742,Bee Network,BNML,742,446fd150-337a-4b32-9be7-6f5adc791140,bus
+792,Bee Network,BNML,792,446fd150-337a-4b32-9be7-6f5adc791140,bus
+811,Bee Network,BNML,811,446fd150-337a-4b32-9be7-6f5adc791140,bus
+415,Bee Network,BNSM,415,0a447fb3-da13-44b2-a6e0-58bd099ba9e1,bus
+788,Bee Network,BNSM,788,0a447fb3-da13-44b2-a6e0-58bd099ba9e1,bus
+Navy_Line,Metrolink,METL,Navy_Line,a3538a3d-799c-4c7d-ac94-a4128c87be91,tram
+Pink_Line,Metrolink,METL,Pink_Line,a3538a3d-799c-4c7d-ac94-a4128c87be91,tram
+Yellow_Line,Metrolink,METL,Yellow_Line,a3538a3d-799c-4c7d-ac94-a4128c87be91,tram
+16,First Bristol Limited,FBRI,16,6ed35442-5005-490b-839c-f6ee3bd1555d,bus
+17,First Bristol Limited,FBRI,17,6ed35442-5005-490b-839c-f6ee3bd1555d,bus
+SB2,First Bristol Limited,FBRI,SB2,6ed35442-5005-490b-839c-f6ee3bd1555d,bus
+SB5,First Bristol Limited,FBRI,SB5,6ed35442-5005-490b-839c-f6ee3bd1555d,bus
+143,Bee Network,BNML,143,366363b1-5cda-4182-81dd-4fba2acd715c,bus
+43,Bee Network,BNML,43,852bafbd-fa9f-47dd-ac97-f5c008fe83d8,bus
+143,Bee Network,BNML,143,852bafbd-fa9f-47dd-ac97-f5c008fe83d8,bus
+114,Bee Network,BNSM,114,9a3ea3f4-3fec-406e-9455-804c08b6990f,bus
+192,Bee Network,BNSM,192,9a3ea3f4-3fec-406e-9455-804c08b6990f,bus
+719,Bee Network,BNML,719,9a3ea3f4-3fec-406e-9455-804c08b6990f,bus
+X92,Bee Network,BNSM,X92,9a3ea3f4-3fec-406e-9455-804c08b6990f,bus
+1,Bee Network,BNSM,1,588b0d03-37e7-405e-a9f6-b06df3de2d74,bus
+1,Bee Network,BNSM,1,588b0d03-37e7-405e-a9f6-b06df3de2d74,bus
+2,Bee Network,BNSM,2,588b0d03-37e7-405e-a9f6-b06df3de2d74,bus
+2,Bee Network,BNSM,2,588b0d03-37e7-405e-a9f6-b06df3de2d74,bus
+33,Bee Network,BNSM,33,588b0d03-37e7-405e-a9f6-b06df3de2d74,bus
+33B,Bee Network,BNSM,33B,588b0d03-37e7-405e-a9f6-b06df3de2d74,bus
+33B,Bee Network,BNSM,33B,588b0d03-37e7-405e-a9f6-b06df3de2d74,bus
+114,Bee Network,BNSM,114,588b0d03-37e7-405e-a9f6-b06df3de2d74,bus
+201,Bee Network,BNML,201,588b0d03-37e7-405e-a9f6-b06df3de2d74,bus
+376a,First Bristol Limited,FBRI,376a,b75786e4-42f9-404d-a7d8-39d15b1a16bd,bus
+99,The Big Lemon,LEMB,99,53d7c662-9653-4068-a09c-68512429d4eb,bus
+172,First Bristol Limited,FBRI,172,53d7c662-9653-4068-a09c-68512429d4eb,bus
+374,First Bristol Limited,FBRI,374,53d7c662-9653-4068-a09c-68512429d4eb,bus
+375,First Bristol Limited,FBRI,375,53d7c662-9653-4068-a09c-68512429d4eb,bus
+376,First Bristol Limited,FBRI,376,53d7c662-9653-4068-a09c-68512429d4eb,bus
+216,Bee Network,BNML,216,a60be1fb-77f2-47e4-bc47-b9b0eb33a9e3,bus
+237,Bee Network,BNML,237,a60be1fb-77f2-47e4-bc47-b9b0eb33a9e3,bus
+343,Bee Network,BNDB,343,a60be1fb-77f2-47e4-bc47-b9b0eb33a9e3,bus
+348,Bee Network,BNSM,348,a60be1fb-77f2-47e4-bc47-b9b0eb33a9e3,bus
+387,Bee Network,BNGN,387,a60be1fb-77f2-47e4-bc47-b9b0eb33a9e3,bus
+389,Bee Network,BNML,389,a60be1fb-77f2-47e4-bc47-b9b0eb33a9e3,bus
+402,Bee Network,BNSM,402,a6abc95d-452f-4fe0-a110-133df43d17b0,bus
+435,Bee Network,BNFM,435,a6abc95d-452f-4fe0-a110-133df43d17b0,bus
+436,Bee Network,BNFM,436,a6abc95d-452f-4fe0-a110-133df43d17b0,bus
+17,First Bristol Limited,FBRI,17,d4688ea5-6ffe-4ccf-a84c-759c2daf92af,bus
+45,First Bristol Limited,FBRI,45,d4688ea5-6ffe-4ccf-a84c-759c2daf92af,bus
+532,Eurocoaches (Bristol),EUTX,532,d4688ea5-6ffe-4ccf-a84c-759c2daf92af,bus
+534,Eurocoaches (Bristol),EUTX,534,d4688ea5-6ffe-4ccf-a84c-759c2daf92af,bus
+375,Arriva Merseyside,AMSY,375,0b2a4cb2-daea-4fa7-a715-e5690a6b270a,bus
+385,Arriva,AMSY,385,0b2a4cb2-daea-4fa7-a715-e5690a6b270a,bus
+640,Bee Network,BNGN,640,0b2a4cb2-daea-4fa7-a715-e5690a6b270a,bus
+641,Bee Network,BNGN,641,0b2a4cb2-daea-4fa7-a715-e5690a6b270a,bus
+341,Bee Network,BNGN,341,125839d0-65be-4b69-9b2b-7c4543026627,bus
+830,Bee Network,BNGN,830,125839d0-65be-4b69-9b2b-7c4543026627,bus
+97,Bee Network,BNSM,97,2e9ecff8-7261-4468-a03f-d01a76d4cbb5,bus
+889,Bee Network,BNSM,889,2e9ecff8-7261-4468-a03f-d01a76d4cbb5,bus
+890,Bee Network,BNSM,890,2e9ecff8-7261-4468-a03f-d01a76d4cbb5,bus
+435,Bee Network,BNFM,435,71379315-ce0d-4b7b-8cad-8b34bab886c5,bus
+17,Bee Network,BNSM,17,e52cad60-17dd-419f-9be9-d55eb79eb4a8,bus
+18,Bee Network,BNSM,18,e52cad60-17dd-419f-9be9-d55eb79eb4a8,bus
+ML1,Station Coaches,YSTN,ML1,c7ee3e28-5eb5-422f-a43a-f255275b711d,bus
+4,Hornsbys Bus & Coach,HNTS,4,c3c0e0d8-d252-4f2f-a474-7954db66392f,bus
+4C,Hornsbys Bus & Coach,HNTS,4C,c3c0e0d8-d252-4f2f-a474-7954db66392f,bus
+6,Hornsbys Bus & Coach,HNTS,6,c3c0e0d8-d252-4f2f-a474-7954db66392f,bus
+10,Hornsbys Bus & Coach,HNTS,10,c3c0e0d8-d252-4f2f-a474-7954db66392f,bus
+12,Hornsbys Bus & Coach,HNTS,12,c3c0e0d8-d252-4f2f-a474-7954db66392f,bus
+399,Hornsbys Bus & Coach,HNTS,399,c3c0e0d8-d252-4f2f-a474-7954db66392f,bus
+399,Hornsbys Bus & Coach,HNTS,399,c3c0e0d8-d252-4f2f-a474-7954db66392f,bus
+K7,The Keighley Bus Company,KDTR,K7,645fef74-c7f9-4807-b65b-58ec47dd5014,bus
+K15,The Keighley Bus Company,KDTR,K15,645fef74-c7f9-4807-b65b-58ec47dd5014,bus
+B2,The Keighley Bus Company,KDTR,B2,645fef74-c7f9-4807-b65b-58ec47dd5014,bus
+K16,The Keighley Bus Company,KDTR,K16,645fef74-c7f9-4807-b65b-58ec47dd5014,bus
+126,First Bristol Limited,FBRI,126,ec822190-f179-4f15-8756-ef1c0e173693,bus
+X11,First Bristol Limited,FBRI,X11,ec822190-f179-4f15-8756-ef1c0e173693,bus
+3,First Bristol Limited,FBRI,3,8c712903-12e4-44cb-9397-daed09503203,bus
+534,Eurocoaches (Bristol),EUTX,534,44cc18dc-39c6-4b0a-93a5-6cefdf469428,bus
+SB4,First Bristol Limited,FBRI,SB4,44cc18dc-39c6-4b0a-93a5-6cefdf469428,bus
+35,Bee Network,BNGN,35,824625b6-0d11-4640-ab08-e285a0d3b377,bus
+50,Bee Network,BNML,50,824625b6-0d11-4640-ab08-e285a0d3b377,bus
+V1,Bee Network,BNGN,V1,824625b6-0d11-4640-ab08-e285a0d3b377,bus
+60,Arriva Merseyside,AMSY,60,d9f4c445-3800-4f9f-a8a5-de573aef3789,bus
+81,Arriva Merseyside,AMSY,81,d9f4c445-3800-4f9f-a8a5-de573aef3789,bus
+81A,Arriva Merseyside,AMSY,81A,d9f4c445-3800-4f9f-a8a5-de573aef3789,bus
+207,Eurocoaches (Bristol),EUTX,207,61b886de-4707-4b3f-8e95-fe27e03dcc4d,bus
+918,Eurocoaches (Bristol),EUTX,918,61b886de-4707-4b3f-8e95-fe27e03dcc4d,bus
+BG4,Taylors Travel,TYSW,BG4,61b886de-4707-4b3f-8e95-fe27e03dcc4d,bus
+CS7,Taylors Travel,TYSW,CS7,61b886de-4707-4b3f-8e95-fe27e03dcc4d,bus
+T1,First Bristol Limited,FBRI,T1,61b886de-4707-4b3f-8e95-fe27e03dcc4d,bus
+Y2C,KEMPSFORD TRANSPORT UK LTD,KEMT,Y2C,61b886de-4707-4b3f-8e95-fe27e03dcc4d,bus
+126,First Bristol Limited,FBRI,126,451deb7a-e196-46f9-97a8-2c50b80a8399,bus
+X11,First Bristol Limited,FBRI,X11,451deb7a-e196-46f9-97a8-2c50b80a8399,bus
+24,First Bristol Limited,FBRI,24,636d3cc0-7eee-4e58-a3d3-8e6e931e0b89,bus
+D2,First Bristol Limited,FBRI,D2,019ab23e-32c9-4829-bd96-93ef1af1ebae,bus
+D2x,First Bristol Limited,FBRI,D2x,019ab23e-32c9-4829-bd96-93ef1af1ebae,bus
+70B,Go Cornwall Bus,TFCN,70B,1342e8c1-bb7b-44c4-9378-212149a2ac22,bus
+24,First Bristol Limited,FBRI,24,1ca16a87-d132-456a-ad8f-d846d2ccf948,bus
+46,First Bristol Limited,FBRI,46,1ca16a87-d132-456a-ad8f-d846d2ccf948,bus
+47,First Bristol Limited,FBRI,47,1ca16a87-d132-456a-ad8f-d846d2ccf948,bus
+48,First Bristol Limited,FBRI,48,1ca16a87-d132-456a-ad8f-d846d2ccf948,bus
+49,First Bristol Limited,FBRI,49,1ca16a87-d132-456a-ad8f-d846d2ccf948,bus
+50,First Bristol Limited,FBRI,50,1ca16a87-d132-456a-ad8f-d846d2ccf948,bus
+86,Stagecoach,SSWL,86,7b72ab33-3165-4e67-af39-834920b76981,bus
+Y1,First Bristol Limited,FBRI,Y1,7b72ab33-3165-4e67-af39-834920b76981,bus
+Y2,First Bristol Limited,FBRI,Y2,7b72ab33-3165-4e67-af39-834920b76981,bus
+Y6,First Bristol Limited,FBRI,Y6,7b72ab33-3165-4e67-af39-834920b76981,bus
+11,Bee Network,BNSM,11,72e916f7-bcca-4733-948b-4aec6bf39530,bus
+309,Bee Network,BNDB,309,72e916f7-bcca-4733-948b-4aec6bf39530,bus
+310,Bee Network,BNDB,310,72e916f7-bcca-4733-948b-4aec6bf39530,bus
+370,Bee Network,BNML,370,72e916f7-bcca-4733-948b-4aec6bf39530,bus
+811,Bee Network,BNML,811,72e916f7-bcca-4733-948b-4aec6bf39530,bus
+857,Bee Network,BNML,857,72e916f7-bcca-4733-948b-4aec6bf39530,bus
+39,First Bristol Limited,FBRI,39,10d49f8a-fba5-4ad8-8b81-564571dbc36c,bus
+A4,First Bristol Limited,FBRI,A4,10d49f8a-fba5-4ad8-8b81-564571dbc36c,bus
+A4,First Bristol Limited,FBRI,A4,10d49f8a-fba5-4ad8-8b81-564571dbc36c,bus
+X39,First Bristol Limited,FBRI,X39,10d49f8a-fba5-4ad8-8b81-564571dbc36c,bus
+17,Bee Network,BNSM,17,20854a1b-2871-4b9a-953a-1946013604a5,bus
+18,Bee Network,BNSM,18,20854a1b-2871-4b9a-953a-1946013604a5,bus
+56,Bee Network,BNSM,56,20854a1b-2871-4b9a-953a-1946013604a5,bus
+156,Bee Network,BNSM,156,20854a1b-2871-4b9a-953a-1946013604a5,bus
+81,Bee Network,BNSM,81,20854a1b-2871-4b9a-953a-1946013604a5,bus
+112,Bee Network,BNSM,112,20854a1b-2871-4b9a-953a-1946013604a5,bus
+117,Bee Network,BNSM,117,20854a1b-2871-4b9a-953a-1946013604a5,bus
+118,Bee Network,BNSM,118,20854a1b-2871-4b9a-953a-1946013604a5,bus
+119,Bee Network,BNSM,119,20854a1b-2871-4b9a-953a-1946013604a5,bus
+163,Bee Network,BNGN,163,20854a1b-2871-4b9a-953a-1946013604a5,bus
+114,Bee Network,BNSM,114,7fa49406-d791-4977-bb70-bcaf0c461713,bus
+311,Rotala Preston Bus,PBLT,311,ba122c43-887c-442a-9a92-d3022b436940,bus
+632,Bee Network,BNGN,632,ba122c43-887c-442a-9a92-d3022b436940,bus
+132,Bee Network,BNDB,132,baea7e6d-c625-40ba-a7fd-8dbf70c8fee8,bus
+607,Bee Network,BNGN,607,baea7e6d-c625-40ba-a7fd-8dbf70c8fee8,bus
+608,Bee Network,BNGN,608,baea7e6d-c625-40ba-a7fd-8dbf70c8fee8,bus
+983,Bee Network,BNVB,983,baea7e6d-c625-40ba-a7fd-8dbf70c8fee8,bus
+52,Bee Network,BNSM,52,2cf065de-49f1-4975-bcb4-dbe9ff307fe2,bus
+795,Bee Network,BNDB,795,2cf065de-49f1-4975-bcb4-dbe9ff307fe2,bus
+41,Bee Network,BNSM,41,f46a1889-9587-43e1-894e-ce2903a777d2,bus
+41,Bee Network,BNSM,41,f46a1889-9587-43e1-894e-ce2903a777d2,bus
+41,Bee Network,BNSM,41,f46a1889-9587-43e1-894e-ce2903a777d2,bus
+810,Bee Network,BNGN,810,f46a1889-9587-43e1-894e-ce2903a777d2,bus
+810,Bee Network,BNGN,810,f46a1889-9587-43e1-894e-ce2903a777d2,bus
+149,Bee Network,BNSM,149,1e8c3dad-9aef-4eb8-85db-8adb2b103c8c,bus
+183,Bee Network,BNSM,183,1e8c3dad-9aef-4eb8-85db-8adb2b103c8c,bus
+824,Bee Network,BNGN,824,1e8c3dad-9aef-4eb8-85db-8adb2b103c8c,bus
+829,Bee Network,BNSM,829,1e8c3dad-9aef-4eb8-85db-8adb2b103c8c,bus
+201,Bee Network,BNML,201,ce14c06a-66dc-4533-9170-c1dc7bd7f63b,bus
+387,Bee Network,BNGN,387,ce14c06a-66dc-4533-9170-c1dc7bd7f63b,bus
+841,Bee Network,BNGN,841,ce14c06a-66dc-4533-9170-c1dc7bd7f63b,bus
+871,Bee Network,BNGN,871,ce14c06a-66dc-4533-9170-c1dc7bd7f63b,bus
+181,Bee Network,BNSM,181,f4ae2f55-e929-4337-ae58-df892577e256,bus
+182,Bee Network,BNSM,182,f4ae2f55-e929-4337-ae58-df892577e256,bus
+254,Arriva Yorkshire,WRAY,254,16e2b58c-2dc2-4461-b702-ae6334117139,bus
+328,"First Halifax, Calder Valley & Huddersfield",FHUD,328,16e2b58c-2dc2-4461-b702-ae6334117139,bus
+363,"First Halifax, Calder Valley & Huddersfield",FHUD,363,16e2b58c-2dc2-4461-b702-ae6334117139,bus
+X63,"First Halifax, Calder Valley & Huddersfield",FHUD,X63,16e2b58c-2dc2-4461-b702-ae6334117139,bus
+254,Arriva Yorkshire,WRAY,254,16e2b58c-2dc2-4461-b702-ae6334117139,bus
+328,"First Halifax, Calder Valley & Huddersfield",FHUD,328,16e2b58c-2dc2-4461-b702-ae6334117139,bus
+363,"First Halifax, Calder Valley & Huddersfield",FHUD,363,16e2b58c-2dc2-4461-b702-ae6334117139,bus
+X63,"First Halifax, Calder Valley & Huddersfield",FHUD,X63,16e2b58c-2dc2-4461-b702-ae6334117139,bus
+62,Arriva Merseyside,AMSY,62,27233671-1238-48b9-b093-186aba933c3a,bus
+215,Huyton Travel,HUYT,215,27233671-1238-48b9-b093-186aba933c3a,bus
+37,First Bristol Limited,FBRI,37,505caa22-bac7-4832-b1b5-1e77b68c2b9c,bus
+75,First Bristol Limited,FBRI,75,505caa22-bac7-4832-b1b5-1e77b68c2b9c,bus
+SB7,First Bristol Limited,FBRI,SB7,505caa22-bac7-4832-b1b5-1e77b68c2b9c,bus
+17,First Bristol Limited,FBRI,17,139c54df-8b9c-4641-b6c1-0f63a1b74361,bus
+44,First Bristol Limited,FBRI,44,139c54df-8b9c-4641-b6c1-0f63a1b74361,bus
+m1,First Bristol Limited,FBRI,m1,fd5d114b-f354-4c7c-ac71-63f43d69c4e5,bus
+P1,The Big Lemon,LEMB,P1,fd5d114b-f354-4c7c-ac71-63f43d69c4e5,bus
+SB7,First Bristol Limited,FBRI,SB7,fd5d114b-f354-4c7c-ac71-63f43d69c4e5,bus
+512,Eurocoaches (Bristol),EUTX,512,4c887d5c-eeca-46bd-bca1-19dbae0335ef,bus
+A1,First Bristol Limited,FBRI,A1,4c887d5c-eeca-46bd-bca1-19dbae0335ef,bus
+P1,The Big Lemon,LEMB,P1,4c887d5c-eeca-46bd-bca1-19dbae0335ef,bus
+1,First Bristol Limited,FBRI,1,e2f1178c-8710-4125-af81-9fe4653919a9,bus
+3,First Bristol Limited,FBRI,3,e2f1178c-8710-4125-af81-9fe4653919a9,bus
+40,The Big Lemon,LEMB,40,e2f1178c-8710-4125-af81-9fe4653919a9,bus
+76,First Bristol Limited,FBRI,76,e2f1178c-8710-4125-af81-9fe4653919a9,bus
+41,Bee Network,BNSM,41,d8ff2571-e8fa-430c-8106-d323fc2ec345,bus
+56,Bee Network,BNSM,56,d8ff2571-e8fa-430c-8106-d323fc2ec345,bus
+6,First Bristol Limited,FBRI,6,d2616201-f126-40fa-a8cc-3d756517a8d1,bus
+6a,First Bristol Limited,FBRI,6a,d2616201-f126-40fa-a8cc-3d756517a8d1,bus
+534,Eurocoaches (Bristol),EUTX,534,3f24725e-3e84-4c78-8e73-4578fcd5cb6b,bus
+19,First Bristol Limited,FBRI,19,9dd3c7e5-9922-48d3-96d3-1791260c8daf,bus
+42,First Bristol Limited,FBRI,42,9dd3c7e5-9922-48d3-96d3-1791260c8daf,bus
+532,Eurocoaches (Bristol),EUTX,532,9dd3c7e5-9922-48d3-96d3-1791260c8daf,bus
+36,First Bristol Limited,FBRI,36,6c1d3ce7-366e-4487-bf3f-b800a5175adb,bus
+75,First Bristol Limited,FBRI,75,6c1d3ce7-366e-4487-bf3f-b800a5175adb,bus
+505,Stagecoach,SSWL,505,06089b01-1ef2-4e5d-96b0-1166c8562eb0,bus
+6,First Bristol Limited,FBRI,6,196ad222-0bc0-4223-b73e-42792aedff1e,bus
+19,First Bristol Limited,FBRI,19,196ad222-0bc0-4223-b73e-42792aedff1e,bus
+35,Faresaver,FSRV,35,196ad222-0bc0-4223-b73e-42792aedff1e,bus
+SB1,First Bristol Limited,FBRI,SB1,196ad222-0bc0-4223-b73e-42792aedff1e,bus
+SB4,First Bristol Limited,FBRI,SB4,196ad222-0bc0-4223-b73e-42792aedff1e,bus
+16,First Bristol Limited,FBRI,16,49faa494-cdfb-45dd-98d1-c13fef587a6b,bus
+73,First Bristol Limited,FBRI,73,49faa494-cdfb-45dd-98d1-c13fef587a6b,bus
+2,First Bristol Limited,FBRI,2,9a13c999-5125-41e1-a99b-c79c1080695d,bus
+2a,First Bristol Limited,FBRI,2a,9a13c999-5125-41e1-a99b-c79c1080695d,bus
+515,The Big Lemon,LEMB,515,9a13c999-5125-41e1-a99b-c79c1080695d,bus
+410,Arriva Merseyside,AMSY,410,3db212a5-b63a-4890-9b4c-63f3a0b14773,bus
+437,Arriva Merseyside,AMSY,437,3db212a5-b63a-4890-9b4c-63f3a0b14773,bus
+24,First Bristol Limited,FBRI,24,772a8270-030a-405a-9c0d-8521a72d6855,bus
+46,First Bristol Limited,FBRI,46,772a8270-030a-405a-9c0d-8521a72d6855,bus
+47,First Bristol Limited,FBRI,47,772a8270-030a-405a-9c0d-8521a72d6855,bus
+48,First Bristol Limited,FBRI,48,772a8270-030a-405a-9c0d-8521a72d6855,bus
+49,First Bristol Limited,FBRI,49,772a8270-030a-405a-9c0d-8521a72d6855,bus
+50,First Bristol Limited,FBRI,50,772a8270-030a-405a-9c0d-8521a72d6855,bus
+181,A2B Travel,A2BV,181,4e8775e6-64d8-4382-9616-669bdf5bfb16,bus
+471,Arriva Merseyside,AMSY,471,4e8775e6-64d8-4382-9616-669bdf5bfb16,bus
+471,Stagecoach,SCMY,471,4e8775e6-64d8-4382-9616-669bdf5bfb16,bus
+X22,Als Coaches Ltd,ALSC,X22,4e8775e6-64d8-4382-9616-669bdf5bfb16,bus
+41,First Bristol Limited,FBRI,41,e7409aa7-b17e-40ef-a9b2-9cd7cb73e9ba,bus
+U2,First Bristol Limited,FBRI,U2,e7409aa7-b17e-40ef-a9b2-9cd7cb73e9ba,bus
+6,First Bristol Limited,FBRI,6,6ee22fc8-b592-4424-85fe-75313b05c749,bus
+6a,First Bristol Limited,FBRI,6a,6ee22fc8-b592-4424-85fe-75313b05c749,bus
+7,First Bristol Limited,FBRI,7,6ee22fc8-b592-4424-85fe-75313b05c749,bus
+20,The Big Lemon,LEMB,20,6ee22fc8-b592-4424-85fe-75313b05c749,bus
+31,First Bristol Limited,FBRI,31,6ee22fc8-b592-4424-85fe-75313b05c749,bus
+376a,First Bristol Limited,FBRI,376a,6ee22fc8-b592-4424-85fe-75313b05c749,bus
+620,Stagecoach,SCGL,620,6ee22fc8-b592-4424-85fe-75313b05c749,bus
+36,Bee Network,BNGN,36,cabe585b-b265-483a-8150-57aae42282e1,bus
+37,Bee Network,BNGN,37,cabe585b-b265-483a-8150-57aae42282e1,bus
+38,Bee Network,BNML,38,cabe585b-b265-483a-8150-57aae42282e1,bus
+5,First Bristol Limited,FBRI,5,68d7e3b3-fd27-4b2b-83ef-284ed01c7c3b,bus
+6,First Bristol Limited,FBRI,6,68d7e3b3-fd27-4b2b-83ef-284ed01c7c3b,bus
+7,First Bristol Limited,FBRI,7,68d7e3b3-fd27-4b2b-83ef-284ed01c7c3b,bus
+16,First Bristol Limited,FBRI,16,68d7e3b3-fd27-4b2b-83ef-284ed01c7c3b,bus
+41,First Bristol Limited,FBRI,41,68d7e3b3-fd27-4b2b-83ef-284ed01c7c3b,bus
+42,First Bristol Limited,FBRI,42,68d7e3b3-fd27-4b2b-83ef-284ed01c7c3b,bus
+43,First Bristol Limited,FBRI,43,68d7e3b3-fd27-4b2b-83ef-284ed01c7c3b,bus
+44,First Bristol Limited,FBRI,44,68d7e3b3-fd27-4b2b-83ef-284ed01c7c3b,bus
+45,First Bristol Limited,FBRI,45,68d7e3b3-fd27-4b2b-83ef-284ed01c7c3b,bus
+SB7,First Bristol Limited,FBRI,SB7,68d7e3b3-fd27-4b2b-83ef-284ed01c7c3b,bus
+202,Arriva Yorkshire,WRAY,202,12886dc2-420f-4853-80ef-f162d506d55f,bus
+203,Arriva Yorkshire,WRAY,203,12886dc2-420f-4853-80ef-f162d506d55f,bus
+229,Arriva Yorkshire,WRAY,229,12886dc2-420f-4853-80ef-f162d506d55f,bus
+229,Arriva Yorkshire,WRAY,229,12886dc2-420f-4853-80ef-f162d506d55f,bus
+1,Bee Network,BNSM,1,a22607c2-4f98-41f6-94a8-b5b2a50070ab,bus
+1,Bee Network,BNSM,1,a22607c2-4f98-41f6-94a8-b5b2a50070ab,bus
+2,Bee Network,BNSM,2,a22607c2-4f98-41f6-94a8-b5b2a50070ab,bus
+2,Bee Network,BNSM,2,a22607c2-4f98-41f6-94a8-b5b2a50070ab,bus
+140,Arriva Yorkshire,WRAY,140,0c0bdef8-9022-4085-9cb3-45b51ec2c24f,bus
+451,Bee Network,BNFM,451,33e53055-2485-4024-b2f1-d6e288eae2c2,bus
+450,Bee Network,BNFM,450,33e53055-2485-4024-b2f1-d6e288eae2c2,bus
+891,Bee Network,BNSM,891,33e53055-2485-4024-b2f1-d6e288eae2c2,bus
+25,First Bristol Limited,FBRI,25,e4f9a42e-fc8f-4956-9f35-1e77e70791e8,bus
+1,First Bristol Limited,FBRI,1,ed0b749b-88a0-4181-b4d3-8e0e36ff002d,bus
+5,First Bristol Limited,FBRI,5,ed0b749b-88a0-4181-b4d3-8e0e36ff002d,bus
+5a,First Bristol Limited,FBRI,5a,ed0b749b-88a0-4181-b4d3-8e0e36ff002d,bus
+U3,First Bristol Limited,FBRI,U3,ed0b749b-88a0-4181-b4d3-8e0e36ff002d,bus
+5A,Warrington's Own Buses,WBTR,5A,06ab358e-2041-4e33-8bef-faa82eee5447,bus
+248,Bee Network,BNML,248,06ab358e-2041-4e33-8bef-faa82eee5447,bus
+249,Bee Network,BNML,249,06ab358e-2041-4e33-8bef-faa82eee5447,bus
+738,Bee Network,BNML,738,06ab358e-2041-4e33-8bef-faa82eee5447,bus
+762,Bee Network,BNDB,762,06ab358e-2041-4e33-8bef-faa82eee5447,bus
+283,Bee Network,BNML,283,05fb89ed-9086-411c-bd16-26caec2b8388,bus
+284,Bee Network,BNML,284,05fb89ed-9086-411c-bd16-26caec2b8388,bus
+733,Bee Network,BNDB,733,fe25af96-1741-4948-95e4-f7e65d81facc,bus
+7,First Bristol Limited,FBRI,7,c78a3cf5-da95-478a-a03f-c2c79b79dfb3,bus
+17,First Bristol Limited,FBRI,17,c78a3cf5-da95-478a-a03f-c2c79b79dfb3,bus
+19,First Bristol Limited,FBRI,19,c78a3cf5-da95-478a-a03f-c2c79b79dfb3,bus
+6,First Bristol Limited,FBRI,6,f7dca41a-7a78-4c00-8894-5a37595ecfae,bus
+6a,First Bristol Limited,FBRI,6a,f7dca41a-7a78-4c00-8894-5a37595ecfae,bus
+7,First Bristol Limited,FBRI,7,f7dca41a-7a78-4c00-8894-5a37595ecfae,bus
+451,Bee Network,BNFM,451,9fb94c5e-eee5-483d-8954-6db9366664d6,bus
+94,Libra Travel,LTRV,94,aa412da9-e393-461b-ab73-fbc1910c1f8a,bus
+T1,First Bristol Limited,FBRI,T1,a2b721d1-3651-475f-be89-41219dd992b3,bus
+306,"First Halifax, Calder Valley & Huddersfield",FHUD,306,d82a47f0-a084-4bb9-a227-e2d25511904d,bus
+307,"First Halifax, Calder Valley & Huddersfield",FHUD,307,d82a47f0-a084-4bb9-a227-e2d25511904d,bus
+17,First Bristol Limited,FBRI,17,4c205489-0174-4066-afc4-f19ac356ae26,bus
+534,Eurocoaches (Bristol),EUTX,534,4c205489-0174-4066-afc4-f19ac356ae26,bus
+75,First Bristol Limited,FBRI,75,ee16f1d0-e62a-4f95-97ae-28a617f5213b,bus
+m1,First Bristol Limited,FBRI,m1,ee16f1d0-e62a-4f95-97ae-28a617f5213b,bus
+Y6,First Bristol Limited,FBRI,Y6,ee16f1d0-e62a-4f95-97ae-28a617f5213b,bus
+60,Stagecoach,SCGL,60,c300ff22-6cb7-4a40-854d-e85c1849a6a2,bus
+207,Eurocoaches (Bristol),EUTX,207,c300ff22-6cb7-4a40-854d-e85c1849a6a2,bus
+T1,First Bristol Limited,FBRI,T1,c300ff22-6cb7-4a40-854d-e85c1849a6a2,bus
+Y2C,KEMPSFORD TRANSPORT UK LTD,KEMT,Y2C,c300ff22-6cb7-4a40-854d-e85c1849a6a2,bus
+SB6,First Bristol Limited,FBRI,SB6,c0698350-504c-4f2d-b262-0b36f0f7f74e,bus
+Y2,First Bristol Limited,FBRI,Y2,c0698350-504c-4f2d-b262-0b36f0f7f74e,bus
+24,First Bristol Limited,FBRI,24,b5e126bc-5d02-4c3f-ac69-d94eb1356470,bus
+46,First Bristol Limited,FBRI,46,b5e126bc-5d02-4c3f-ac69-d94eb1356470,bus
+47,First Bristol Limited,FBRI,47,b5e126bc-5d02-4c3f-ac69-d94eb1356470,bus
+47x,First Bristol Limited,FBRI,47x,b5e126bc-5d02-4c3f-ac69-d94eb1356470,bus
+48,First Bristol Limited,FBRI,48,b5e126bc-5d02-4c3f-ac69-d94eb1356470,bus
+48x,First Bristol Limited,FBRI,48x,b5e126bc-5d02-4c3f-ac69-d94eb1356470,bus
+49,First Bristol Limited,FBRI,49,b5e126bc-5d02-4c3f-ac69-d94eb1356470,bus
+49x,First Bristol Limited,FBRI,49x,b5e126bc-5d02-4c3f-ac69-d94eb1356470,bus
+50,First Bristol Limited,FBRI,50,b5e126bc-5d02-4c3f-ac69-d94eb1356470,bus
+75,First Bristol Limited,FBRI,75,2fc0e480-b70a-4120-bee9-4556595001d7,bus
+X91,The Big Lemon,LEMB,X91,2fc0e480-b70a-4120-bee9-4556595001d7,bus
+56,First Leeds,FLDS,56,e5e9021d-09a1-4202-9f18-6dace57f5b0f,bus
+62,Gwent Vales Travel Limited,GVTL,62,7aac5333-a56b-4553-90a1-d949ddf820d0,bus
+62,Eurocoaches (Bristol),EUTX,62,7aac5333-a56b-4553-90a1-d949ddf820d0,bus
+918,Eurocoaches (Bristol),EUTX,918,7aac5333-a56b-4553-90a1-d949ddf820d0,bus
+T1,First Bristol Limited,FBRI,T1,7aac5333-a56b-4553-90a1-d949ddf820d0,bus
+A4,First Bristol Limited,FBRI,A4,68d71d54-daf8-4fff-964c-22d42ac17e5e,bus
+A4,First Bristol Limited,FBRI,A4,68d71d54-daf8-4fff-964c-22d42ac17e5e,bus
+19,First Leeds,FLDS,19,9efff474-f9bf-426c-b7ad-4b94ec4ab489,bus
+19A,First Leeds,FLDS,19A,9efff474-f9bf-426c-b7ad-4b94ec4ab489,bus
+27,First Leeds,FLDS,27,9efff474-f9bf-426c-b7ad-4b94ec4ab489,bus
+382,Bee Network,BNML,382,afd1ae9a-7cfe-474a-9515-439ab6076107,bus
+383,Bee Network,BNSM,383,afd1ae9a-7cfe-474a-9515-439ab6076107,bus
+384,Bee Network,BNSM,384,afd1ae9a-7cfe-474a-9515-439ab6076107,bus
+383,Bee Network,BNSM,383,afd1ae9a-7cfe-474a-9515-439ab6076107,bus
+384,Bee Network,BNSM,384,afd1ae9a-7cfe-474a-9515-439ab6076107,bus
+39,First Bristol Limited,FBRI,39,6b7495bf-89c2-4418-85f6-a17ddf76538c,bus
+349,First Bristol Limited,FBRI,349,6b7495bf-89c2-4418-85f6-a17ddf76538c,bus
+522,First Bristol Limited,FBRI,522,6b7495bf-89c2-4418-85f6-a17ddf76538c,bus
+522,First Bristol Limited,FBRI,522,6b7495bf-89c2-4418-85f6-a17ddf76538c,bus
+A4,First Bristol Limited,FBRI,A4,6b7495bf-89c2-4418-85f6-a17ddf76538c,bus
+A4,First Bristol Limited,FBRI,A4,6b7495bf-89c2-4418-85f6-a17ddf76538c,bus
+6,First Bristol Limited,FBRI,6,2d78ec0a-174a-4314-b45b-5aa527e6cbfd,bus
+7,First Bristol Limited,FBRI,7,2d78ec0a-174a-4314-b45b-5aa527e6cbfd,bus
+41,First Bristol Limited,FBRI,41,2d78ec0a-174a-4314-b45b-5aa527e6cbfd,bus
+42,First Bristol Limited,FBRI,42,2d78ec0a-174a-4314-b45b-5aa527e6cbfd,bus
+43,First Bristol Limited,FBRI,43,2d78ec0a-174a-4314-b45b-5aa527e6cbfd,bus
+44,First Bristol Limited,FBRI,44,2d78ec0a-174a-4314-b45b-5aa527e6cbfd,bus
+45,First Bristol Limited,FBRI,45,2d78ec0a-174a-4314-b45b-5aa527e6cbfd,bus
+46,First Bristol Limited,FBRI,46,2d78ec0a-174a-4314-b45b-5aa527e6cbfd,bus
+47,First Bristol Limited,FBRI,47,2d78ec0a-174a-4314-b45b-5aa527e6cbfd,bus
+47x,First Bristol Limited,FBRI,47x,2d78ec0a-174a-4314-b45b-5aa527e6cbfd,bus
+48,First Bristol Limited,FBRI,48,2d78ec0a-174a-4314-b45b-5aa527e6cbfd,bus
+48x,First Bristol Limited,FBRI,48x,2d78ec0a-174a-4314-b45b-5aa527e6cbfd,bus
+49,First Bristol Limited,FBRI,49,2d78ec0a-174a-4314-b45b-5aa527e6cbfd,bus
+49x,First Bristol Limited,FBRI,49x,2d78ec0a-174a-4314-b45b-5aa527e6cbfd,bus
+50,First Bristol Limited,FBRI,50,2d78ec0a-174a-4314-b45b-5aa527e6cbfd,bus
+254,Arriva Yorkshire,WRAY,254,9807c8bc-cc4d-4e28-b0af-bfe42445b09c,bus
+328,"First Halifax, Calder Valley & Huddersfield",FHUD,328,9807c8bc-cc4d-4e28-b0af-bfe42445b09c,bus
+363,"First Halifax, Calder Valley & Huddersfield",FHUD,363,9807c8bc-cc4d-4e28-b0af-bfe42445b09c,bus
+X63,"First Halifax, Calder Valley & Huddersfield",FHUD,X63,9807c8bc-cc4d-4e28-b0af-bfe42445b09c,bus
+254,Arriva Yorkshire,WRAY,254,9807c8bc-cc4d-4e28-b0af-bfe42445b09c,bus
+328,"First Halifax, Calder Valley & Huddersfield",FHUD,328,9807c8bc-cc4d-4e28-b0af-bfe42445b09c,bus
+363,"First Halifax, Calder Valley & Huddersfield",FHUD,363,9807c8bc-cc4d-4e28-b0af-bfe42445b09c,bus
+X63,"First Halifax, Calder Valley & Huddersfield",FHUD,X63,9807c8bc-cc4d-4e28-b0af-bfe42445b09c,bus
+86,Stagecoach,SYRK,86,84771608-127f-4f2d-812b-ec03993ec966,bus
+86,First South Yorkshire,FSYO,86,84771608-127f-4f2d-812b-ec03993ec966,bus
+765,First South Yorkshire,FSYO,765,84771608-127f-4f2d-812b-ec03993ec966,bus
+M92,South Pennine,SPCT,M92,84771608-127f-4f2d-812b-ec03993ec966,bus
+36,First Bristol Limited,FBRI,36,8858f6b7-e5df-439c-b243-6fed6b4eda41,bus
+75,First Bristol Limited,FBRI,75,8858f6b7-e5df-439c-b243-6fed6b4eda41,bus
+301,"First Halifax, Calder Va",FHUD,301,eb9d9cfe-504f-4afa-a4c9-c9154ed66502,bus
+394,Stotts Coaches,ESTS,394,eb9d9cfe-504f-4afa-a4c9-c9154ed66502,bus
+395,Stotts Coaches,ESTS,395,eb9d9cfe-504f-4afa-a4c9-c9154ed66502,bus
+19,First Leeds,FLDS,19,b94ff7fb-24f3-4e7f-905d-fd3d00b5bb1d,bus
+19A,First Leeds,FLDS,19A,b94ff7fb-24f3-4e7f-905d-fd3d00b5bb1d,bus
+49,First Leeds,FLDS,49,b94ff7fb-24f3-4e7f-905d-fd3d00b5bb1d,bus
+50,First Leeds,FLDS,50,b94ff7fb-24f3-4e7f-905d-fd3d00b5bb1d,bus
+50A,First Leeds,FLDS,50A,b94ff7fb-24f3-4e7f-905d-fd3d00b5bb1d,bus
+56,First Leeds,FLDS,56,b94ff7fb-24f3-4e7f-905d-fd3d00b5bb1d,bus
+60,The Keighley Bus Company,KDTR,60,b94ff7fb-24f3-4e7f-905d-fd3d00b5bb1d,bus
+91,First Leeds,FLDS,91,b94ff7fb-24f3-4e7f-905d-fd3d00b5bb1d,bus
+A1,Flyer,FLYE,A1,b94ff7fb-24f3-4e7f-905d-fd3d00b5bb1d,bus
+254,Arriva Yorkshire,WRAY,254,aeb5eb6b-8c09-482b-b6ac-ef9af43334bc,bus
+328,"First Halifax, Calder Valley & Huddersfield",FHUD,328,aeb5eb6b-8c09-482b-b6ac-ef9af43334bc,bus
+363,"First Halifax, Calder Valley & Huddersfield",FHUD,363,aeb5eb6b-8c09-482b-b6ac-ef9af43334bc,bus
+X63,"First Halifax, Calder Valley & Huddersfield",FHUD,X63,aeb5eb6b-8c09-482b-b6ac-ef9af43334bc,bus
+254,Arriva Yorkshire,WRAY,254,aeb5eb6b-8c09-482b-b6ac-ef9af43334bc,bus
+328,"First Halifax, Calder Valley & Huddersfield",FHUD,328,aeb5eb6b-8c09-482b-b6ac-ef9af43334bc,bus
+363,"First Halifax, Calder Valley & Huddersfield",FHUD,363,aeb5eb6b-8c09-482b-b6ac-ef9af43334bc,bus
+X63,"First Halifax, Calder Valley & Huddersfield",FHUD,X63,aeb5eb6b-8c09-482b-b6ac-ef9af43334bc,bus
+477,Bee Network,BNSM,477,3829315c-b23b-41d1-823d-fc5f7c5d84f1,bus
+30,Bee Network,BNML,30,554b3b92-a8cf-4901-81f6-895e84bb8bc5,bus
+1,First Bristol Limited,FBRI,1,aa2b551b-4e15-40e2-b42e-54c8021eb0ce,bus
+5,First Bristol Limited,FBRI,5,aa2b551b-4e15-40e2-b42e-54c8021eb0ce,bus
+5a,First Bristol Limited,FBRI,5a,aa2b551b-4e15-40e2-b42e-54c8021eb0ce,bus
+U3,First Bristol Limited,FBRI,U3,aa2b551b-4e15-40e2-b42e-54c8021eb0ce,bus
+K15,The Keighley Bus Company,KDTR,K15,a3476180-c3cb-4979-adc2-c9837e1840d3,bus
+9,First Bristol Limited,FBRI,9,c86f1fc8-89ce-4b4d-8fbd-820182f9298f,bus
+35,Faresaver,FSRV,35,065d355b-854b-407c-b4f6-a1ee21d7bb79,bus
+B2,Bakers Dolphin,BDOL,B2,4fa61377-7091-4f08-83b4-2f371f2f0582,bus
+47,First Leeds,FLDS,47,290cc7e3-473e-4d80-88f3-07a3467354ca,bus
+47A,First Leeds,FLDS,47A,290cc7e3-473e-4d80-88f3-07a3467354ca,bus
+52,First Leeds,FLDS,52,290cc7e3-473e-4d80-88f3-07a3467354ca,bus
+65,First Leeds,FLDS,65,290cc7e3-473e-4d80-88f3-07a3467354ca,bus
+425,Arriva Yorkshire,WRAY,425,290cc7e3-473e-4d80-88f3-07a3467354ca,bus
+139,First South Yorkshire,FSYO,139,24abd8a3-85aa-44b5-b550-7667f719f4f3,bus
+140,First South Yorkshire,FSYO,140,24abd8a3-85aa-44b5-b550-7667f719f4f3,bus
+1,First Bristol Limited,FBRI,1,7d7fafd2-466c-474b-ac0f-221bb513474d,bus
+B2,Bakers Dolphin,BDOL,B2,7d7fafd2-466c-474b-ac0f-221bb513474d,bus
+48x,First Bristol Limited,FBRI,48x,7e4ce2a3-c959-4cbc-929b-13720e6e11a6,bus
+534,Eurocoaches (Bristol),EUTX,534,7e4ce2a3-c959-4cbc-929b-13720e6e11a6,bus
+SB2,First Bristol Limited,FBRI,SB2,7e4ce2a3-c959-4cbc-929b-13720e6e11a6,bus
+6,First Bristol Limited,FBRI,6,8bb736b6-b708-4331-b0c4-ff1a15f4b2ce,bus
+16,First Bristol Limited,FBRI,16,83b3891a-d14b-4a78-965d-1278875f2dc4,bus
+47,First Bristol Limited,FBRI,47,83b3891a-d14b-4a78-965d-1278875f2dc4,bus
+47x,First Bristol Limited,FBRI,47x,83b3891a-d14b-4a78-965d-1278875f2dc4,bus
+48,First Bristol Limited,FBRI,48,83b3891a-d14b-4a78-965d-1278875f2dc4,bus
+48x,First Bristol Limited,FBRI,48x,83b3891a-d14b-4a78-965d-1278875f2dc4,bus
+49,First Bristol Limited,FBRI,49,83b3891a-d14b-4a78-965d-1278875f2dc4,bus
+19,First Bristol Limited,FBRI,19,154dde1e-f51f-4b73-8701-97b45f45687c,bus
+4,First Bristol Limited,FBRI,4,ab2db00a-dccf-4265-bb03-c97335f0bce2,bus
+8,First Bristol Limited,FBRI,8,ab2db00a-dccf-4265-bb03-c97335f0bce2,bus
+13,First Bristol Limited,FBRI,13,ab2db00a-dccf-4265-bb03-c97335f0bce2,bus
+41,First Bristol Limited,FBRI,41,ab2db00a-dccf-4265-bb03-c97335f0bce2,bus
+171,First Bristol Limited,FBRI,171,ab2db00a-dccf-4265-bb03-c97335f0bce2,bus
+172,First Bristol Limited,FBRI,172,ab2db00a-dccf-4265-bb03-c97335f0bce2,bus
+174,First Bristol Limited,FBRI,174,ab2db00a-dccf-4265-bb03-c97335f0bce2,bus
+768,E-Zec Medical Transport,EZMT,768,ab2db00a-dccf-4265-bb03-c97335f0bce2,bus
+D2,First Bristol Limited,FBRI,D2,ab2db00a-dccf-4265-bb03-c97335f0bce2,bus
+D2x,First Bristol Limited,FBRI,D2x,ab2db00a-dccf-4265-bb03-c97335f0bce2,bus
+425,Arriva Yorkshire,WRAY,425,41bc815c-290a-4ae0-8b66-820c4b4bb6ed,bus
+779,CT Coaches,CTCO,779,6e9d6146-87b0-4265-a1b6-738fb3b9dbbb,bus
+Yellow_Line,Metrolink,METL,Yellow_Line,82d64f8e-bdc8-4754-af36-99153b965611,tram
+8,First Bristol Limited,FBRI,8,321e0ade-71cc-464c-a050-ca0eae3fda9f,bus
+R3,Abus,ABUS,R3,321e0ade-71cc-464c-a050-ca0eae3fda9f,bus
+2V,The Big Lemon,LEMB,2V,159b12ab-295d-4e1a-bc70-1ad480617b86,bus
+768,E-Zec Medical Transport,EZMT,768,159b12ab-295d-4e1a-bc70-1ad480617b86,bus
+609,Bee Network,BNGN,609,b2449ed8-ede4-4ca3-8205-e3c21bf77181,bus
+7,First Bristol Limited,FBRI,7,9d880109-a0b6-4ee3-8eff-da1f9d180ae1,bus
+Blue_Line,Metrolink,METL,Blue_Line,ce44fdff-1b7a-4f03-b2d0-aa579f110e39,tram
+Purple_Line,Metrolink,METL,Purple_Line,ce44fdff-1b7a-4f03-b2d0-aa579f110e39,tram
+Yellow_Line,Metrolink,METL,Yellow_Line,ce44fdff-1b7a-4f03-b2d0-aa579f110e39,tram
+Blue_Line,Metrolink,METL,Blue_Line,d9d8275e-2481-4b72-806b-b13aa742e837,tram
